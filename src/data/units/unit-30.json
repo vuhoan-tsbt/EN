@@ -1,0 +1,764 @@
+{
+  "id": 30,
+  "level": "B1",
+  "title": "Our future world",
+  "titleVi": "Thế giới tương lai – Tổng ôn B1",
+  "objectives": [
+    "Nắm vững từ vựng về các vấn đề toàn cầu, thành phố tương lai, khoa học công nghệ và nghề nghiệp",
+    "Sử dụng chính xác các động từ khuyết thiếu suy đoán ở hiện tại: must, might, could, can't",
+    "Tổng ôn và vận dụng linh hoạt các điểm ngữ pháp trọng tâm trình độ B1: các thì hỗn hợp, câu bị động và câu điều kiện",
+    "Trình bày dự đoán, suy luận và quan điểm cá nhân về thế giới trong tương lai một cách rõ ràng"
+  ],
+  "vocabulary": [
+    {
+      "word": "global",
+      "ipa": "/ˈɡləʊbəl/",
+      "pos": "adjective",
+      "meaning": "toàn cầu",
+      "example": "Climate change is a global problem that needs international cooperation.",
+      "exampleVi": "Biến đổi khí hậu là một vấn đề toàn cầu cần sự hợp tác quốc tế."
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒpjʊˈleɪʃən/",
+      "pos": "noun",
+      "meaning": "dân số",
+      "example": "The world's population is expected to reach nearly ten billion by 2050.",
+      "exampleVi": "Dân số thế giới được dự đoán sẽ đạt gần mười tỷ người vào năm 2050."
+    },
+    {
+      "word": "climate change",
+      "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+      "pos": "noun",
+      "meaning": "biến đổi khí hậu",
+      "example": "Rising sea levels are one of the most serious effects of climate change.",
+      "exampleVi": "Mực nước biển dâng cao là một trong những tác động nghiêm trọng nhất của biến đổi khí hậu."
+    },
+    {
+      "word": "renewable",
+      "ipa": "/rɪˈnjuːəbəl/",
+      "pos": "adjective",
+      "meaning": "có thể tái tạo",
+      "example": "More countries are investing in renewable energy such as wind and solar power.",
+      "exampleVi": "Ngày càng nhiều quốc gia đầu tư vào năng lượng tái tạo như điện gió và điện mặt trời."
+    },
+    {
+      "word": "solar",
+      "ipa": "/ˈsəʊlə/",
+      "pos": "adjective",
+      "meaning": "thuộc về mặt trời",
+      "example": "Many new houses have solar panels on the roof to save electricity.",
+      "exampleVi": "Nhiều ngôi nhà mới có tấm pin mặt trời trên mái để tiết kiệm điện."
+    },
+    {
+      "word": "sustainable",
+      "ipa": "/səˈsteɪnəbəl/",
+      "pos": "adjective",
+      "meaning": "bền vững",
+      "example": "Architects are designing sustainable cities that use less energy and water.",
+      "exampleVi": "Các kiến trúc sư đang thiết kế những thành phố bền vững sử dụng ít năng lượng và nước hơn."
+    },
+    {
+      "word": "pollution",
+      "ipa": "/pəˈluːʃən/",
+      "pos": "noun",
+      "meaning": "sự ô nhiễm",
+      "example": "Electric buses help reduce air pollution in crowded city centres.",
+      "exampleVi": "Xe buýt điện giúp giảm ô nhiễm không khí ở các trung tâm thành phố đông đúc."
+    },
+    {
+      "word": "resource",
+      "ipa": "/rɪˈzɔːs/",
+      "pos": "noun",
+      "meaning": "tài nguyên, nguồn lực",
+      "example": "Fresh water is a precious natural resource that we must protect.",
+      "exampleVi": "Nước ngọt là một nguồn tài nguyên thiên nhiên quý giá mà chúng ta phải bảo vệ."
+    },
+    {
+      "word": "urban",
+      "ipa": "/ˈɜːbən/",
+      "pos": "adjective",
+      "meaning": "thuộc đô thị, thành thị",
+      "example": "Urban planners are adding more parks and cycle lanes to modern cities.",
+      "exampleVi": "Các nhà quy hoạch đô thị đang bổ sung thêm nhiều công viên và làn đường xe đạp cho các thành phố hiện đại."
+    },
+    {
+      "word": "skyscraper",
+      "ipa": "/ˈskaɪskreɪpə/",
+      "pos": "noun",
+      "meaning": "tòa nhà chọc trời",
+      "example": "Some future skyscrapers will have vertical farms growing vegetables inside.",
+      "exampleVi": "Một số tòa nhà chọc trời trong tương lai sẽ có trang trại thẳng đứng trồng rau bên trong."
+    },
+    {
+      "word": "driverless",
+      "ipa": "/ˈdraɪvələs/",
+      "pos": "adjective",
+      "meaning": "không người lái",
+      "example": "Driverless taxis are already being tested in several major cities.",
+      "exampleVi": "Taxi không người lái hiện đã được thử nghiệm ở một số thành phố lớn."
+    },
+    {
+      "word": "automation",
+      "ipa": "/ˌɔːtəˈmeɪʃən/",
+      "pos": "noun",
+      "meaning": "sự tự động hóa",
+      "example": "Automation has made factory production faster and safer.",
+      "exampleVi": "Tự động hóa đã giúp việc sản xuất trong nhà máy nhanh hơn và an toàn hơn."
+    },
+    {
+      "word": "artificial intelligence",
+      "ipa": "/ˌɑːtɪˈfɪʃəl ɪnˈtelɪdʒəns/",
+      "pos": "noun",
+      "meaning": "trí tuệ nhân tạo",
+      "example": "Artificial intelligence can help doctors detect diseases much earlier.",
+      "exampleVi": "Trí tuệ nhân tạo có thể giúp bác sĩ phát hiện bệnh sớm hơn nhiều."
+    },
+    {
+      "word": "robot",
+      "ipa": "/ˈrəʊbɒt/",
+      "pos": "noun",
+      "meaning": "rô-bốt, người máy",
+      "example": "In the future, robots might look after elderly people at home.",
+      "exampleVi": "Trong tương lai, rô-bốt có thể chăm sóc người cao tuổi tại nhà."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "noun",
+      "meaning": "nhà khoa học",
+      "example": "Scientists are working hard to develop cleaner fuels for planes.",
+      "exampleVi": "Các nhà khoa học đang nỗ lực phát triển nhiên liệu sạch hơn cho máy bay."
+    },
+    {
+      "word": "research",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "pos": "noun",
+      "meaning": "sự nghiên cứu",
+      "example": "Medical research has saved millions of lives over the past century.",
+      "exampleVi": "Nghiên cứu y học đã cứu sống hàng triệu người trong thế kỷ qua."
+    },
+    {
+      "word": "discovery",
+      "ipa": "/dɪˈskʌvəri/",
+      "pos": "noun",
+      "meaning": "phát hiện, khám phá",
+      "example": "The discovery of water on Mars excited astronomers around the world.",
+      "exampleVi": "Phát hiện ra nước trên sao Hỏa đã khiến các nhà thiên văn học khắp thế giới phấn khích."
+    },
+    {
+      "word": "breakthrough",
+      "ipa": "/ˈbreɪkθruː/",
+      "pos": "noun",
+      "meaning": "bước đột phá",
+      "example": "Battery technology has made a huge breakthrough in recent years.",
+      "exampleVi": "Công nghệ pin đã đạt được một bước đột phá lớn trong những năm gần đây."
+    },
+    {
+      "word": "innovation",
+      "ipa": "/ˌɪnəˈveɪʃən/",
+      "pos": "noun",
+      "meaning": "sự đổi mới, sáng kiến",
+      "example": "Green innovation is essential for building a cleaner economy.",
+      "exampleVi": "Đổi mới xanh là điều thiết yếu để xây dựng một nền kinh tế sạch hơn."
+    },
+    {
+      "word": "predict",
+      "ipa": "/prɪˈdɪkt/",
+      "pos": "verb",
+      "meaning": "dự đoán",
+      "example": "Experts predict that half of all cars sold in 2035 will be electric.",
+      "exampleVi": "Các chuyên gia dự đoán rằng một nửa số ô tô bán ra vào năm 2035 sẽ là xe điện."
+    },
+    {
+      "word": "replace",
+      "ipa": "/rɪˈpleɪs/",
+      "pos": "verb",
+      "meaning": "thay thế",
+      "example": "Machines may replace some routine jobs, but they cannot replace human creativity.",
+      "exampleVi": "Máy móc có thể thay thế một số công việc lặp đi lặp lại, nhưng chúng không thể thay thế sự sáng tạo của con người."
+    },
+    {
+      "word": "adapt",
+      "ipa": "/əˈdæpt/",
+      "pos": "verb",
+      "meaning": "thích nghi",
+      "example": "Workers will need to learn new skills to adapt to rapid technological change.",
+      "exampleVi": "Người lao động sẽ cần học các kỹ năng mới để thích nghi với sự thay đổi công nghệ nhanh chóng."
+    },
+    {
+      "word": "solve",
+      "ipa": "/sɒlv/",
+      "pos": "verb",
+      "meaning": "giải quyết",
+      "example": "Young engineers are using smart sensors to solve traffic problems.",
+      "exampleVi": "Các kỹ sư trẻ đang sử dụng cảm biến thông minh để giải quyết vấn đề giao thông."
+    },
+    {
+      "word": "challenge",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "pos": "noun",
+      "meaning": "thách thức",
+      "example": "Providing clean energy for everyone is a major challenge for our generation.",
+      "exampleVi": "Cung cấp năng lượng sạch cho mọi người là một thách thức lớn đối với thế hệ chúng ta."
+    },
+    {
+      "word": "opportunity",
+      "ipa": "/ˌɒpəˈtjuːnəti/",
+      "pos": "noun",
+      "meaning": "cơ hội",
+      "example": "Remote work has created new career opportunities for people in smaller towns.",
+      "exampleVi": "Làm việc từ xa đã tạo ra nhiều cơ hội nghề nghiệp mới cho người dân ở các thị trấn nhỏ hơn."
+    },
+    {
+      "word": "generation",
+      "ipa": "/ˌdʒenəˈreɪʃən/",
+      "pos": "noun",
+      "meaning": "thế hệ",
+      "example": "We must protect the planet for future generations.",
+      "exampleVi": "Chúng ta phải bảo vệ hành tinh cho các thế hệ tương lai."
+    },
+    {
+      "word": "remote",
+      "ipa": "/rɪˈməʊt/",
+      "pos": "adjective",
+      "meaning": "từ xa, xa xôi",
+      "example": "High-speed internet allows doctors to help patients in remote villages.",
+      "exampleVi": "Internet tốc độ cao cho phép bác sĩ hỗ trợ bệnh nhân ở các ngôi làng xa xôi."
+    },
+    {
+      "word": "space",
+      "ipa": "/speɪs/",
+      "pos": "noun",
+      "meaning": "không gian, vũ trụ",
+      "example": "Do you think ordinary tourists will travel into space one day?",
+      "exampleVi": "Bạn có nghĩ rằng du khách bình thường một ngày nào đó sẽ du lịch vào vũ trụ không?"
+    }
+  ],
+  "grammar": {
+    "title": "Động từ khuyết thiếu suy đoán & Tổng ôn B1",
+    "intro": "Trong bài học cuối cùng của trình độ B1, chúng ta học cách dùng động từ khuyết thiếu (must, might, could, can't) để suy đoán điều gì đó ở hiện tại dựa trên bằng chứng. Đồng thời, bài này giúp bạn hệ thống lại những mảng ngữ pháp cốt lõi đã học suốt lộ trình B1: các thì hỗn hợp, câu bị động và câu điều kiện.",
+    "sections": [
+      {
+        "heading": "1. Động từ khuyết thiếu suy đoán ở hiện tại (Modals of Deduction)",
+        "explanation": "Khi nhìn thấy dấu hiệu hoặc bằng chứng ở hiện tại, ta dùng must (chắc chắn đúng), might / may / could (có thể đúng) và can't (chắc chắn KHÔNG thể đúng) + động từ nguyên mẫu (hoặc be + V-ing).",
+        "table": [
+          ["Động từ", "Mức độ chắc chắn", "Ví dụ"],
+          ["must + V", "Chắc chắn là đúng (~95%)", "That building has solar panels everywhere — it must be very eco-friendly."],
+          ["might / may / could + V", "Có thể là đúng (~50%)", "The robot isn't moving; its battery might be empty."],
+          ["can't + V", "Chắc chắn KHÔNG đúng (~95%)", "He can't be a driver — that car is completely driverless!"]
+        ],
+        "examples": [
+          { "en": "She has worked on AI research for ten years, so she must know a lot about it.", "vi": "Cô ấy đã làm nghiên cứu AI mười năm rồi, nên chắc chắn cô ấy biết rất nhiều về nó." },
+          { "en": "This machine could be the next big breakthrough in medicine.", "vi": "Chiếc máy này có thể là bước đột phá lớn tiếp theo trong y học." },
+          { "en": "That news can't be true — scientists haven't built a city on Mars yet!", "vi": "Tin đó chắc chắn không thể đúng — các nhà khoa học vẫn chưa xây thành phố trên sao Hỏa!" }
+        ]
+      },
+      {
+        "heading": "2. Tổng ôn các thì quan trọng trình độ B1",
+        "explanation": "Ở mức B1, bạn cần phân biệt rõ thì hiện tại hoàn thành (kinh nghiệm hoặc việc kéo dài tới hiện tại), quá khứ đơn/tiếp diễn/hoàn thành (kể chuyện quá khứ) và will / be going to (dự đoán và kế hoạch tương lai).",
+        "table": [
+          ["Thì", "Cách dùng chính", "Ví dụ"],
+          ["Present perfect", "Từ quá khứ đến hiện tại / kết quả", "Renewable energy has become much cheaper since 2015."],
+          ["Past continuous + Past simple", "Hành động đang diễn ra thì việc khác xen vào", "I was reading about Mars when the power went out."],
+          ["Past perfect", "Hành động xảy ra TRƯỚC một mốc quá khứ", "By 2020, the company had already built five solar plants."],
+          ["will / be going to", "Dự đoán / kế hoạch tương lai", "Experts predict automation will change many jobs."]
+        ],
+        "examples": [
+          { "en": "Scientists have made several discoveries about climate change recently.", "vi": "Gần đây các nhà khoa học đã có nhiều phát hiện về biến đổi khí hậu." },
+          { "en": "Before electric buses arrived, air pollution in the city had been much worse.", "vi": "Trước khi xe buýt điện xuất hiện, ô nhiễm không khí trong thành phố từng tệ hơn nhiều." }
+        ]
+      },
+      {
+        "heading": "3. Tổng ôn Câu bị động (Passive Voice)",
+        "explanation": "Ta dùng câu bị động (be + V3/ed) khi muốn nhấn mạnh hành động hoặc đối tượng chịu tác động hơn là người thực hiện, rất phổ biến trong văn bản khoa học và tin tức.",
+        "table": [
+          ["Thì", "Công thức bị động", "Ví dụ"],
+          ["Present simple", "am / is / are + V3/ed", "Electricity is produced by solar panels."],
+          ["Past simple", "was / were + V3/ed", "The first smartphone was invented decades ago."],
+          ["Future / Modal", "will / can / might + be + V3/ed", "Some routine tasks will be replaced by robots."]
+        ],
+        "examples": [
+          { "en": "Clean water is saved when smart sensors are used on farms.", "vi": "Nước sạch được tiết kiệm khi cảm biến thông minh được sử dụng tại các trang trại." },
+          { "en": "New vaccines were developed in record time.", "vi": "Các loại vắc-xin mới đã được phát triển trong thời gian kỷ lục." }
+        ]
+      },
+      {
+        "heading": "4. Tổng ôn Câu điều kiện loại 1 và loại 2",
+        "explanation": "Dùng câu điều kiện loại 1 cho tình huống CÓ THẬT / có khả năng xảy ra trong tương lai, và loại 2 cho tình huống GIẢ ĐỊNH / ít khả năng xảy ra ở hiện tại hoặc tương lai.",
+        "table": [
+          ["Loại", "Cấu trúc", "Ví dụ"],
+          ["Loại 1 (Có thể xảy ra)", "If + hiện tại đơn, will + V", "If we use more solar power, pollution will drop."],
+          ["Loại 2 (Giả định)", "If + quá khứ đơn, would + V", "If I lived in 2050, I would travel in a driverless car."]
+        ],
+        "examples": [
+          { "en": "If cities plant more trees, urban temperatures will be lower.", "vi": "Nếu các thành phố trồng thêm cây, nhiệt độ đô thị sẽ thấp hơn." },
+          { "en": "If robots did all the housework, people would have more free time.", "vi": "Nếu rô-bốt làm hết việc nhà, con người sẽ có nhiều thời gian rảnh hơn." }
+        ]
+      }
+    ],
+    "tips": [
+      "Đừng dùng mustn't để suy đoán phủ định! Trái nghĩa suy đoán của must là can't: ❌ He mustn't be at home. → ✅ He can't be at home. (Anh ấy chắc chắn không có ở nhà.)",
+      "Trong câu điều kiện, KHÔNG đặt will hoặc would trong mệnh đề If: ❌ If it will rain, we will stay inside. → ✅ If it rains, we will stay inside.",
+      "Nhớ kiểm tra chủ ngữ là chủ động hay bị động trước khi chia động từ: ❌ The robot invented in Japan. → ✅ The robot was invented in Japan.",
+      "Sau động từ khuyết thiếu (must, might, could, can't) luôn dùng động từ nguyên mẫu không 'to': ❌ She must to be a scientist. → ✅ She must be a scientist."
+    ]
+  },
+  "reading": {
+    "title": "Cities of 2050: Challenges and Hopes",
+    "text": "By the year 2050, the global population is expected to approach ten billion, and nearly seventy percent of people will live in urban areas. Looking at crowded streets today, you might wonder how future cities will survive. It can't be easy to house, feed, and transport so many people while also fighting climate change. However, scientists and urban planners believe that green innovation can turn these challenges into exciting opportunities.\n\nFirst, energy and buildings will look very different. In many sustainable cities of the future, electricity will be generated mainly from renewable sources like solar and wind power. Tall skyscrapers won't just be offices or apartments; they will be designed as 'vertical forests' covered in trees that cool the air and reduce pollution. Some skyscrapers already grow fresh vegetables indoors using very little water, which helps save precious natural resources.\n\nTransport is also changing rapidly. Driverless electric buses and shared pods could replace millions of private petrol cars. If cities invest in clean public transport today, traffic jams and air pollution will drop dramatically within twenty years. Imagine how peaceful a city centre would feel if there were no noisy engines or exhaust fumes!\n\nFinally, automation and artificial intelligence will transform the world of work. Routine tasks in factories and offices will certainly be done by robots and smart software. Although some traditional jobs may disappear, new careers in clean energy, medical research, and remote education are already growing fast. Workers who keep learning and adapt to new tools will find plenty of opportunities. Nobody can predict the future with complete certainty, yet one thing must be true: the choices our generation makes today will shape the planet that future generations inherit.",
+    "translation": "Đến năm 2050, dân số toàn cầu dự kiến sẽ tiến gần mốc mười tỷ người, và gần bảy mươi phần trăm dân số sẽ sống ở các khu vực đô thị. Nhìn vào những con đường đông đúc ngày nay, bạn có thể tự hỏi các thành phố tương lai sẽ tồn tại như thế nào. Chắc chắn không hề dễ dàng để cung cấp chỗ ở, lương thực và phương tiện đi lại cho chừng ấy người trong khi vẫn phải chống lại biến đổi khí hậu. Tuy nhiên, các nhà khoa học và nhà quy hoạch đô thị tin rằng đổi mới xanh có thể biến những thách thức này thành các cơ hội đầy hứng khởi.\n\nTrước hết, năng lượng và các tòa nhà sẽ trông rất khác. Tại nhiều thành phố bền vững trong tương lai, điện năng sẽ được tạo ra chủ yếu từ các nguồn tái tạo như năng lượng mặt trời và năng lượng gió. Các tòa nhà chọc trời sẽ không chỉ là văn phòng hay căn hộ; chúng sẽ được thiết kế như những 'khu rừng thẳng đứng' phủ đầy cây xanh giúp làm mát không khí và giảm ô nhiễm. Một số tòa nhà chọc trời hiện đã trồng rau tươi trong nhà bằng rất ít nước, giúp tiết kiệm nguồn tài nguyên thiên nhiên quý giá.\n\nGiao thông vận tải cũng đang thay đổi nhanh chóng. Xe buýt điện không người lái và các khoang chở khách dùng chung có thể thay thế hàng triệu ô tô chạy xăng cá nhân. Nếu các thành phố đầu tư vào giao thông công cộng sạch ngay hôm nay, tình trạng tắc đường và ô nhiễm không khí sẽ giảm mạnh trong vòng hai mươi năm tới. Hãy tưởng tượng trung tâm thành phố sẽ yên bình đến thế nào nếu không còn động cơ ồn ào hay khói thải!\n\nCuối cùng, tự động hóa và trí tuệ nhân tạo sẽ làm thay đổi thế giới việc làm. Những công việc lặp đi lặp lại trong nhà máy và văn phòng chắc chắn sẽ do rô-bốt và phần mềm thông minh đảm nhận. Dù một số nghề truyền thống có thể biến mất, các nghề mới trong lĩnh vực năng lượng sạch, nghiên cứu y học và giáo dục từ xa đã và đang phát triển nhanh chóng. Những người lao động không ngừng học hỏi và thích nghi với công cụ mới sẽ tìm thấy rất nhiều cơ hội. Không ai có thể dự đoán tương lai một cách chắc chắn tuyệt đối, nhưng có một điều chắc chắn đúng: những lựa chọn mà thế hệ chúng ta đưa ra hôm nay sẽ định hình hành tinh mà các thế hệ tương lai thừa hưởng."
+  },
+  "listening": {
+    "title": "At the Future World Expo",
+    "context": "Minh và Sarah đi tham quan triển lãm 'Thế giới năm 2050' và suy đoán về các công nghệ trưng bày.",
+    "lines": [
+      { "speaker": "Sarah", "gender": "female", "text": "Wow, Minh, look at this huge model of a 2050 city! Those skyscrapers are covered in green plants." },
+      { "speaker": "Minh", "gender": "male", "text": "And look at the roofs — they're all glass and blue panels. They must be solar panels!" },
+      { "speaker": "Sarah", "gender": "female", "text": "Definitely. The sign says the whole district is powered by renewable energy." },
+      { "speaker": "Minh", "gender": "male", "text": "Hey, what's that small white vehicle moving along the track? There's nobody inside it." },
+      { "speaker": "Sarah", "gender": "female", "text": "It can't be a normal bus — it's too small. It must be a driverless shuttle for about six passengers." },
+      { "speaker": "Minh", "gender": "male", "text": "If every city had shuttles like that, traffic would be so much quieter and cleaner." },
+      { "speaker": "Sarah", "gender": "female", "text": "True! Come over here, there's a robot making coffee and answering questions." },
+      { "speaker": "Minh", "gender": "male", "text": "Look how fast it works! Do you think robots will replace all café staff in the future?" },
+      { "speaker": "Sarah", "gender": "female", "text": "They might replace some routine jobs, but I don't think they can replace friendly human conversation." },
+      { "speaker": "Minh", "gender": "male", "text": "I agree. What about that hall on the left? A big crowd is waiting outside." },
+      { "speaker": "Sarah", "gender": "female", "text": "It could be the space travel zone, or maybe the artificial intelligence demo." },
+      { "speaker": "Minh", "gender": "male", "text": "Wait, I can see a giant model of Mars through the door. It must be the space exhibition!" },
+      { "speaker": "Sarah", "gender": "female", "text": "Awesome! If we join the queue now, we will get inside before the next talk starts." },
+      { "speaker": "Minh", "gender": "male", "text": "Let's go! This expo has given me so many ideas for our university research project." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short essay (110–140 words) describing what you think your city will be like in 30 years. Mention transport, energy or the environment, and jobs, and explain whether you feel optimistic about the future.",
+    "promptVi": "Viết một bài luận ngắn (110–140 từ) mô tả thành phố của bạn sẽ trông như thế nào sau 30 năm nữa. Đề cập đến giao thông, năng lượng hoặc môi trường, và công việc, đồng thời giải thích bạn có lạc quan về tương lai hay không.",
+    "minWords": 110,
+    "checklist": [
+      "Nêu rõ dự đoán về giao thông và kiến trúc đô thị sau 30 năm",
+      "Đề cập đến năng lượng tái tạo / môi trường và sự thay đổi trong công việc",
+      "Sử dụng kết hợp ngữ pháp B1: động từ suy đoán (must/might/could), câu bị động hoặc câu điều kiện",
+      "Dùng ít nhất 5 từ vựng chủ đề thế giới tương lai trong bài",
+      "Đạt đủ độ dài tối thiểu (110 từ trở lên) và nêu rõ quan điểm cá nhân"
+    ],
+    "usefulPhrases": [
+      "In thirty years, I predict that ...",
+      "Most buildings will be powered by ...",
+      "Driverless vehicles might replace ...",
+      "If we invest in ..., our city will become ...",
+      "Although automation could replace some jobs, ...",
+      "Overall, I feel optimistic because ..."
+    ],
+    "sampleAnswer": "In thirty years, I predict that my city will be much greener and smarter than it is today. Because air pollution is already a serious challenge, petrol motorbikes and old buses will probably be replaced by electric and driverless public transport. Most new skyscrapers and houses will be powered by solar panels and other renewable energy sources, and more urban parks will be built to keep the city cool.\n\nWorking life will also change dramatically. Artificial intelligence and automation might take over many routine office tasks, so people will need to adapt by learning creative and technical skills. Many workers could also choose remote jobs from home. If our generation invests wisely in sustainable innovation today, future generations will inherit a cleaner and healthier city. Overall, I feel optimistic about the future."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Wind and solar power are examples of ___ energy because they never run out.",
+      "options": ["urban", "renewable", "driverless", "remote"],
+      "answer": 1,
+      "explanation": "'Renewable' nghĩa là có thể tái tạo, không bị cạn kiệt như năng lượng gió và mặt trời."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Medical scientists recently announced a major ___ in treating heart disease.",
+      "options": ["breakthrough", "pollution", "skyscraper", "population"],
+      "answer": 0,
+      "explanation": "'Breakthrough' nghĩa là bước đột phá (trong khoa học, y học, công nghệ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Workers will have to learn new digital skills in order to ___ to rapid changes.",
+      "options": ["predict", "solve", "adapt", "replace"],
+      "answer": 2,
+      "explanation": "'Adapt to' nghĩa là thích nghi với sự thay đổi."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "___ taxis use cameras and sensors to navigate streets without a human behind the wheel.",
+      "options": ["Global", "Solar", "Sustainable", "Driverless"],
+      "answer": 3,
+      "explanation": "'Driverless' nghĩa là không người lái."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "We need to protect fresh water and forests because they are vital natural ___.",
+      "options": ["opportunities", "resources", "generations", "challenges"],
+      "answer": 1,
+      "explanation": "'Natural resources' là tài nguyên thiên nhiên."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "High-speed internet allows doctors in big cities to advise patients living in ___ mountain villages.",
+      "options": ["remote", "urban", "global", "solar"],
+      "answer": 0,
+      "explanation": "'Remote' nghĩa là xa xôi, hẻo lánh — phù hợp với 'mountain villages'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Experts ___ that electric cars will become cheaper than petrol cars within ten years.",
+      "answer": "predict",
+      "accept": ["predict"],
+      "hint": "Động từ 'dự đoán' (bắt đầu bằng 'p')",
+      "explanation": "'Predict' nghĩa là dự đoán điều gì sẽ xảy ra trong tương lai."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Robots may ___ some repetitive factory jobs, but new technical careers will appear.",
+      "answer": "replace",
+      "accept": ["replace"],
+      "hint": "Động từ 'thay thế' (bắt đầu bằng 'r')",
+      "explanation": "'Replace' nghĩa là thay thế."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "More than 70% of the world's ___ could live in cities by 2050.",
+      "answer": "population",
+      "accept": ["population"],
+      "hint": "Danh từ 'dân số'",
+      "explanation": "'Population' nghĩa là dân số."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Our ___ (thế hệ) has a responsibility to fight climate change for our children.",
+      "answer": "generation",
+      "accept": ["generation"],
+      "hint": "Danh từ bắt đầu bằng 'g'",
+      "explanation": "'Generation' nghĩa là thế hệ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Look at all those solar panels and electric cars. This eco-town ___ be very modern!",
+      "options": ["can't", "must", "mustn't", "would"],
+      "answer": 1,
+      "explanation": "Dùng 'must' để suy đoán chắc chắn ở hiện tại dựa trên bằng chứng rõ ràng."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "That photo ___ be real — nobody has built a hotel on the Moon yet!",
+      "options": ["must", "might", "can't", "could"],
+      "answer": 2,
+      "explanation": "Dùng 'can't' để suy đoán điều gì đó chắc chắn KHÔNG thể đúng ở hiện tại."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I'm not sure what that machine does. It ___ be a new kind of air purifier.",
+      "options": ["might", "mustn't", "can't", "has to"],
+      "answer": 0,
+      "explanation": "Khi không chắc chắn (khoảng 50%), ta dùng 'might', 'may' hoặc 'could'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "In future sustainable cities, most electricity ___ by wind and solar farms.",
+      "options": ["will produce", "produces", "produced", "will be produced"],
+      "answer": 3,
+      "explanation": "Câu bị động thì tương lai đơn: 'will be + V3/ed' (điện sẽ được sản xuất bởi...)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If governments invest more in public transport, air pollution ___ significantly.",
+      "options": ["would drop", "will drop", "dropped", "has dropped"],
+      "answer": 1,
+      "explanation": "Câu điều kiện loại 1 (tình huống có thật/khả thi ở tương lai): If + hiện tại đơn, will + V."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If I ___ in the year 2050, I would travel to work in a driverless pod.",
+      "options": ["live", "will live", "lived", "have lived"],
+      "answer": 2,
+      "explanation": "Câu điều kiện loại 2 (giả định không có thật ở hiện tại): If + quá khứ đơn ('lived'), would + V."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Solar technology ___ much more affordable since 2015.",
+      "options": ["has become", "became", "becomes", "was becoming"],
+      "answer": 0,
+      "explanation": "Có dấu hiệu 'since 2015' (từ quá khứ kéo dài đến hiện tại) → dùng thì hiện tại hoàn thành ('has become')."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She has published twenty papers on artificial intelligence, so she ___ be a brilliant scientist.",
+      "answer": "must",
+      "accept": ["must"],
+      "hint": "Động từ khuyết thiếu suy đoán chắc chắn đúng",
+      "explanation": "Dựa trên bằng chứng đã công bố 20 bài báo, ta suy đoán chắc chắn: 'must be'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The lights in the lab are completely off. The researchers ___ be inside right now.",
+      "answer": "can't",
+      "accept": ["can't", "cannot"],
+      "hint": "Suy đoán chắc chắn KHÔNG đúng (không dùng mustn't)",
+      "explanation": "Dùng 'can't' để suy đoán phủ định chắc chắn ở hiện tại."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The first electric car ___ (invent) in the nineteenth century, much earlier than most people think.",
+      "answer": "was invented",
+      "accept": ["was invented"],
+      "hint": "Câu bị động thì quá khứ đơn",
+      "explanation": "Chủ ngữ số ít 'The first electric car' + mốc quá khứ 'in the nineteenth century' → 'was invented'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "If everyone ___ (use) less plastic, our oceans will be much cleaner.",
+      "answer": "uses",
+      "accept": ["uses"],
+      "hint": "Câu điều kiện loại 1 — chú ý chủ ngữ 'everyone' là số ít",
+      "explanation": "Trong câu điều kiện loại 1, mệnh đề If chia hiện tại đơn; 'everyone' là chủ ngữ số ít nên dùng 'uses'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "By the time the conference started, the team ___ (already / finish) their robot prototype.",
+      "answer": "had already finished",
+      "accept": ["had already finished", "'d already finished"],
+      "hint": "Thì quá khứ hoàn thành (xảy ra trước một mốc quá khứ)",
+      "explanation": "Hành động hoàn thành mẫu rô-bốt xảy ra trước mốc quá khứ 'started' → dùng quá khứ hoàn thành 'had already finished'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "According to the passage, what percentage of people will live in urban areas by 2050?",
+      "options": [
+        "About twenty percent",
+        "Nearly fifty percent",
+        "Nearly seventy percent",
+        "Over ninety percent"
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 1 nêu rõ: 'nearly seventy percent of people will live in urban areas.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How do 'vertical forest' skyscrapers help future cities?",
+      "options": [
+        "They generate wind energy on every floor.",
+        "They cool the air and reduce pollution.",
+        "They replace all public parks in the city.",
+        "They provide parking for driverless buses."
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 2 viết: 'covered in trees that cool the air and reduce pollution.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What does the passage say will happen if cities invest in clean public transport today?",
+      "options": [
+        "Traffic jams and air pollution will drop dramatically within twenty years.",
+        "Private petrol cars will immediately become illegal.",
+        "The global population will stop growing.",
+        "Every citizen will receive a free electric bicycle."
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 3 ghi: 'If cities invest in clean public transport today, traffic jams and air pollution will drop dramatically within twenty years.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Which new career areas are mentioned as growing fast in the passage?",
+      "options": [
+        "Space tourism, fashion, and film",
+        "Banking, construction, and hotel management",
+        "Journalism, agriculture, and shipping",
+        "Clean energy, medical research, and remote education"
+      ],
+      "answer": 3,
+      "explanation": "Đoạn 4 liệt kê: 'new careers in clean energy, medical research, and remote education are already growing fast.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Some skyscrapers already grow vegetables indoors using very little water.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 2 viết: 'Some skyscrapers already grow fresh vegetables indoors using very little water'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The author believes that automation will eliminate all human jobs in the future.",
+      "answer": false,
+      "explanation": "Sai. Tác giả nói chỉ một số công việc lặp đi lặp lại/truyền thống biến mất, còn nhiều nghề mới đang phát triển cho người biết thích nghi."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Electricity in sustainable future cities will come mainly from renewable sources.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 2 nêu: 'electricity will be generated mainly from renewable sources like solar and wind power.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The passage says experts can now predict the future with complete certainty.",
+      "answer": false,
+      "explanation": "Sai. Đoạn cuối viết rõ: 'Nobody can predict the future with complete certainty'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why does Sarah say the small white vehicle can't be a normal bus?",
+      "options": [
+        "Because it is too small.",
+        "Because it is flying above the street.",
+        "Because it uses petrol.",
+        "Because it is moving too slowly."
+      ],
+      "answer": 0,
+      "explanation": "Sarah nói: 'It can't be a normal bus — it's too small. It must be a driverless shuttle for about six passengers.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What does Sarah think robots CANNOT replace in a café?",
+      "options": [
+        "Making coffee quickly",
+        "Answering basic questions",
+        "Friendly human conversation",
+        "Cleaning the tables"
+      ],
+      "answer": 2,
+      "explanation": "Sarah nói: 'I don't think they can replace friendly human conversation.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How does Minh realise the hall on the left must be the space exhibition?",
+      "options": [
+        "He reads a sign on the wall.",
+        "He sees a giant model of Mars through the door.",
+        "A scientist invites them inside.",
+        "He hears a talk about astronauts."
+      ],
+      "answer": 1,
+      "explanation": "Minh nói: 'I can see a giant model of Mars through the door. It must be the space exhibition!'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "The whole district in the 2050 city model is powered by renewable energy.",
+      "answer": true,
+      "explanation": "Đúng. Sarah nói tấm biển ghi cả khu vực được cung cấp năng lượng từ nguồn tái tạo."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Minh and Sarah decide not to visit the space exhibition because the queue is too long.",
+      "answer": false,
+      "explanation": "Sai. Sarah nói nếu họ xếp hàng ngay bây giờ thì sẽ vào được trước buổi nói chuyện tiếp theo, và Minh đồng ý đi ngay."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "The whole district is powered by renewable energy.",
+      "explanation": "Câu bị động thì hiện tại đơn 'is powered by' kết hợp cụm 'renewable energy' (năng lượng tái tạo)."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "It must be a driverless shuttle for about six passengers.",
+      "explanation": "Động từ suy đoán 'must be' và tính từ 'driverless' (không người lái)."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "They might replace some routine jobs in the future.",
+      "explanation": "Động từ suy đoán khả năng 'might replace' (có thể thay thế)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tòa nhà đó chắc chắn rất thân thiện với môi trường.",
+      "words": ["must", "eco-friendly.", "That", "very", "be", "building"],
+      "answer": "That building must be very eco-friendly.",
+      "explanation": "Cấu trúc suy đoán chắc chắn ở hiện tại: S + must + be + adj."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Điện sẽ được tạo ra bởi các tấm pin mặt trời.",
+      "words": ["be", "solar", "by", "panels.", "produced", "will", "Electricity"],
+      "answer": "Electricity will be produced by solar panels.",
+      "explanation": "Câu bị động thì tương lai đơn: Electricity + will be produced + by solar panels."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nếu chúng ta dùng năng lượng sạch, ô nhiễm sẽ giảm.",
+      "words": ["use", "pollution", "clean", "If", "energy,", "we", "will", "drop."],
+      "answer": "If we use clean energy, pollution will drop.",
+      "explanation": "Câu điều kiện loại 1: If + S + V (hiện tại đơn), S + will + V."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chiếc xe đó chắc chắn không thể là xe buýt bình thường.",
+      "words": ["be", "bus.", "can't", "normal", "That", "a", "vehicle"],
+      "answer": "That vehicle can't be a normal bus.",
+      "explanation": "Suy đoán phủ định chắc chắn ở hiện tại: S + can't + be + danh từ."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy chắc chắn là một nhà khoa học giỏi.",
+      "answer": "She must be a good scientist.",
+      "accept": [
+        "She must be a good scientist.",
+        "She must be a great scientist.",
+        "She must be a brilliant scientist."
+      ],
+      "explanation": "Dùng 'must be' để diễn tả sự suy đoán chắc chắn ở hiện tại."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Trí tuệ nhân tạo có thể giúp giải quyết nhiều thách thức toàn cầu.",
+      "answer": "Artificial intelligence might help solve many global challenges.",
+      "accept": [
+        "Artificial intelligence might help solve many global challenges.",
+        "Artificial intelligence could help solve many global challenges.",
+        "Artificial intelligence may help solve many global challenges.",
+        "Artificial intelligence might help to solve many global challenges.",
+        "Artificial intelligence could help to solve many global challenges.",
+        "AI might help solve many global challenges.",
+        "AI could help solve many global challenges."
+      ],
+      "explanation": "Dùng 'might / could / may' cho khả năng, kết hợp 'artificial intelligence' và 'global challenges'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Nếu tôi sống ở năm 2050, tôi sẽ đi du lịch vào vũ trụ.",
+      "answer": "If I lived in 2050, I would travel into space.",
+      "accept": [
+        "If I lived in 2050, I would travel into space.",
+        "If I lived in 2050, I'd travel into space.",
+        "If I lived in the year 2050, I would travel into space.",
+        "If I lived in 2050, I would travel to space."
+      ],
+      "explanation": "Câu điều kiện loại 2 cho tình huống giả định: If + quá khứ đơn ('lived'), S + would + V."
+    }
+  ]
+}

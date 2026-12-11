@@ -1,0 +1,872 @@
+{
+  "id": 28,
+  "level": "B1",
+  "title": "Dreams and wishes",
+  "titleVi": "Ước mơ & giả định",
+  "objectives": [
+    "Sử dụng từ vựng về ước mơ, mong muốn, tình huống giả định, tiền bạc và lựa chọn lối sống",
+    "Dùng câu điều kiện loại 2 (If + quá khứ đơn, would + động từ nguyên mẫu) để nói về tình huống giả định",
+    "Phân biệt và sử dụng chính xác câu điều kiện loại 1 và loại 2",
+    "Viết đoạn văn trình bày những gì bạn sẽ làm trong một tình huống giả định"
+  ],
+  "vocabulary": [
+    {
+      "word": "dream",
+      "ipa": "/driːm/",
+      "pos": "noun",
+      "meaning": "ước mơ, giấc mơ",
+      "example": "Her biggest dream is to open a small café near the beach.",
+      "exampleVi": "Ước mơ lớn nhất của cô ấy là mở một quán cà phê nhỏ gần bãi biển."
+    },
+    {
+      "word": "wish",
+      "ipa": "/wɪʃ/",
+      "pos": "noun",
+      "meaning": "điều ước, mong muốn",
+      "example": "If you had three wishes, what would you ask for?",
+      "exampleVi": "Nếu bạn có ba điều ước, bạn sẽ ước điều gì?"
+    },
+    {
+      "word": "imagine",
+      "ipa": "/ɪˈmædʒɪn/",
+      "pos": "verb",
+      "meaning": "tưởng tượng",
+      "example": "Can you imagine living without a mobile phone for a whole year?",
+      "exampleVi": "Bạn có thể tưởng tượng việc sống không có điện thoại di động suốt một năm không?"
+    },
+    {
+      "word": "imaginary",
+      "ipa": "/ɪˈmædʒɪnəri/",
+      "pos": "adjective",
+      "meaning": "tưởng tượng, không có thật",
+      "example": "We use the second conditional to talk about imaginary situations.",
+      "exampleVi": "Chúng ta dùng câu điều kiện loại 2 để nói về các tình huống tưởng tượng."
+    },
+    {
+      "word": "ambition",
+      "ipa": "/æmˈbɪʃn/",
+      "pos": "noun",
+      "meaning": "tham vọng, hoài bão",
+      "example": "His lifelong ambition is to write a novel that inspires young people.",
+      "exampleVi": "Hoài bão cả đời của anh ấy là viết một cuốn tiểu thuyết truyền cảm hứng cho giới trẻ."
+    },
+    {
+      "word": "ambitious",
+      "ipa": "/æmˈbɪʃəs/",
+      "pos": "adjective",
+      "meaning": "có tham vọng, giàu hoài bão",
+      "example": "She is very ambitious and wants to start her own company before she turns thirty.",
+      "exampleVi": "Cô ấy rất có tham vọng và muốn mở công ty riêng trước khi bước sang tuổi ba mươi."
+    },
+    {
+      "word": "lottery",
+      "ipa": "/ˈlɒtəri/",
+      "pos": "noun",
+      "meaning": "xổ số, vé số",
+      "example": "If I won the lottery, I would buy a comfortable house for my parents.",
+      "exampleVi": "Nếu tôi trúng số, tôi sẽ mua một ngôi nhà tiện nghi cho bố mẹ tôi."
+    },
+    {
+      "word": "fortune",
+      "ipa": "/ˈfɔːtʃuːn/",
+      "pos": "noun",
+      "meaning": "gia tài, số tiền lớn",
+      "example": "That luxury car costs a fortune, so only very rich people can buy it.",
+      "exampleVi": "Chiếc xe sang trọng đó tốn cả một gia tài, nên chỉ người rất giàu mới mua được."
+    },
+    {
+      "word": "millionaire",
+      "ipa": "/ˌmɪljəˈneə(r)/",
+      "pos": "noun",
+      "meaning": "triệu phú",
+      "example": "Would you stop working if you suddenly became a millionaire?",
+      "exampleVi": "Bạn có nghỉ làm nếu đột nhiên trở thành triệu phú không?"
+    },
+    {
+      "word": "wealthy",
+      "ipa": "/ˈwelθi/",
+      "pos": "adjective",
+      "meaning": "giàu có",
+      "example": "Even if he were wealthy, he would still live a simple life.",
+      "exampleVi": "Ngay cả khi anh ấy giàu có, anh ấy vẫn sẽ sống một cuộc sống giản dị."
+    },
+    {
+      "word": "afford",
+      "ipa": "/əˈfɔːd/",
+      "pos": "verb",
+      "meaning": "đủ khả năng chi trả",
+      "example": "If I earned a higher salary, I could afford to travel abroad every summer.",
+      "exampleVi": "Nếu tôi kiếm được mức lương cao hơn, tôi có thể đủ tiền đi du lịch nước ngoài mỗi mùa hè."
+    },
+    {
+      "word": "invest",
+      "ipa": "/ɪnˈvest/",
+      "pos": "verb",
+      "meaning": "đầu tư",
+      "example": "If I received a large sum of money, I would invest half of it for the future.",
+      "exampleVi": "Nếu tôi nhận được một khoản tiền lớn, tôi sẽ đầu tư một nửa cho tương lai."
+    },
+    {
+      "word": "donate",
+      "ipa": "/dəʊˈneɪt/",
+      "pos": "verb",
+      "meaning": "quyên góp, ủng hộ",
+      "example": "She would donate money to build schools in rural areas if she were rich.",
+      "exampleVi": "Cô ấy sẽ quyên góp tiền để xây trường học ở vùng nông thôn nếu cô ấy giàu."
+    },
+    {
+      "word": "charity",
+      "ipa": "/ˈtʃærəti/",
+      "pos": "noun",
+      "meaning": "tổ chức từ thiện, việc từ thiện",
+      "example": "He gives ten percent of his income to a children's charity.",
+      "exampleVi": "Anh ấy dành mười phần trăm thu nhập cho một tổ chức từ thiện trẻ em."
+    },
+    {
+      "word": "generous",
+      "ipa": "/ˈdʒenərəs/",
+      "pos": "adjective",
+      "meaning": "hào phóng, rộng lượng",
+      "example": "It was very generous of them to pay for everyone's dinner.",
+      "exampleVi": "Họ thật hào phóng khi trả tiền bữa tối cho tất cả mọi người."
+    },
+    {
+      "word": "lifestyle",
+      "ipa": "/ˈlaɪfstaɪl/",
+      "pos": "noun",
+      "meaning": "lối sống",
+      "example": "Many people dream of a quieter lifestyle away from noisy cities.",
+      "exampleVi": "Nhiều người mơ ước một lối sống yên tĩnh hơn, tránh xa những thành phố ồn ào."
+    },
+    {
+      "word": "freedom",
+      "ipa": "/ˈfriːdəm/",
+      "pos": "noun",
+      "meaning": "sự tự do",
+      "example": "Having enough savings gives you the freedom to choose work you truly enjoy.",
+      "exampleVi": "Có đủ tiền tiết kiệm mang lại cho bạn sự tự do lựa chọn công việc bạn thực sự yêu thích."
+    },
+    {
+      "word": "independent",
+      "ipa": "/ˌɪndɪˈpendənt/",
+      "pos": "adjective",
+      "meaning": "độc lập, tự chủ",
+      "example": "She wants to become financially independent by the age of twenty-five.",
+      "exampleVi": "Cô ấy muốn trở nên độc lập về tài chính trước tuổi hai mươi lăm."
+    },
+    {
+      "word": "retire",
+      "ipa": "/rɪˈtaɪə(r)/",
+      "pos": "verb",
+      "meaning": "nghỉ hưu",
+      "example": "If I could retire early, I would spend more time gardening and painting.",
+      "exampleVi": "Nếu tôi có thể nghỉ hưu sớm, tôi sẽ dành nhiều thời gian làm vườn và vẽ tranh hơn."
+    },
+    {
+      "word": "luxury",
+      "ipa": "/ˈlʌkʃəri/",
+      "pos": "noun",
+      "meaning": "sự xa hoa, đồ xa xỉ",
+      "example": "Living in luxury does not always guarantee true happiness.",
+      "exampleVi": "Sống trong sự xa hoa không phải lúc nào cũng đảm bảo hạnh phúc đích thực."
+    },
+    {
+      "word": "mansion",
+      "ipa": "/ˈmænʃn/",
+      "pos": "noun",
+      "meaning": "biệt thự lớn",
+      "example": "I wouldn't buy a huge mansion because it would be too difficult to clean.",
+      "exampleVi": "Tôi sẽ không mua một căn biệt thự khổng lồ vì nó sẽ quá khó để dọn dẹp."
+    },
+    {
+      "word": "island",
+      "ipa": "/ˈaɪlənd/",
+      "pos": "noun",
+      "meaning": "hòn đảo",
+      "example": "If they had enough money, they would spend every winter on a tropical island.",
+      "exampleVi": "Nếu họ có đủ tiền, họ sẽ dành mỗi mùa đông trên một hòn đảo nhiệt đới."
+    },
+    {
+      "word": "adventure",
+      "ipa": "/ədˈventʃə(r)/",
+      "pos": "noun",
+      "meaning": "cuộc phiêu lưu",
+      "example": "Cycling across Vietnam would be an unforgettable adventure.",
+      "exampleVi": "Đạp xe xuyên Việt sẽ là một cuộc phiêu lưu khó quên."
+    },
+    {
+      "word": "opportunity",
+      "ipa": "/ˌɒpəˈtjuːnəti/",
+      "pos": "noun",
+      "meaning": "cơ hội",
+      "example": "If I got the opportunity to live abroad, I would take it immediately.",
+      "exampleVi": "Nếu tôi có cơ hội sống ở nước ngoài, tôi sẽ nắm lấy ngay lập tức."
+    },
+    {
+      "word": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pos": "verb",
+      "meaning": "hối tiếc",
+      "example": "If I didn't try to follow my dream, I would regret it later.",
+      "exampleVi": "Nếu tôi không thử theo đuổi ước mơ của mình, sau này tôi sẽ hối tiếc."
+    },
+    {
+      "word": "realistic",
+      "ipa": "/ˌrɪəˈlɪstɪk/",
+      "pos": "adjective",
+      "meaning": "thực tế",
+      "example": "It is important to set realistic goals that you can actually achieve.",
+      "exampleVi": "Điều quan trọng là đặt ra những mục tiêu thực tế mà bạn thực sự có thể đạt được."
+    },
+    {
+      "word": "come true",
+      "ipa": "/kʌm truː/",
+      "pos": "phrase",
+      "meaning": "trở thành hiện thực",
+      "example": "I hope that all your dreams will come true one day.",
+      "exampleVi": "Tôi hy vọng rằng mọi ước mơ của bạn sẽ trở thành hiện thực vào một ngày nào đó."
+    },
+    {
+      "word": "give up",
+      "ipa": "/ɡɪv ʌp/",
+      "pos": "phrasal verb",
+      "meaning": "từ bỏ",
+      "example": "Even if I won a fortune, I wouldn't give up my job completely.",
+      "exampleVi": "Ngay cả khi tôi thắng được cả một gia tài, tôi cũng sẽ không từ bỏ hoàn toàn công việc của mình."
+    }
+  ],
+  "grammar": {
+    "title": "Câu điều kiện loại 2 (Second conditional) & So sánh với loại 1",
+    "intro": "Câu điều kiện loại 2 dùng để nói về những tình huống giả định, không có thật ở hiện tại hoặc rất khó xảy ra trong tương lai (như trúng số, trở thành triệu phú, hay đặt mình vào vị trí của người khác để cho lời khuyên).",
+    "sections": [
+      {
+        "heading": "1. Cấu trúc câu điều kiện loại 2",
+        "explanation": "Mệnh đề điều kiện (If) chia ở thì quá khứ đơn (V-ed / V2), còn mệnh đề chính dùng 'would / wouldn't + động từ nguyên mẫu'. Lưu ý: tuy dùng quá khứ đơn nhưng ý nghĩa lại nói về HIỆN TẠI hoặc TƯƠNG LAI giả định.",
+        "table": [
+          ["Dạng câu", "Mệnh đề If (Quá khứ đơn)", "Mệnh đề chính (would + V)"],
+          ["Khẳng định", "If I won the lottery,", "I would ('d) buy a house."],
+          ["Phủ định", "If she didn't have a job,", "she wouldn't afford this flat."],
+          ["Nghi vấn", "If you had a million dollars,", "what would you do?"]
+        ],
+        "examples": [
+          {
+            "en": "If I had more free time, I would learn to play the piano.",
+            "vi": "Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ học chơi đàn piano."
+          },
+          {
+            "en": "We would move to the coast if we could work from home.",
+            "vi": "Chúng tôi sẽ chuyển ra vùng biển nếu chúng tôi có thể làm việc tại nhà."
+          },
+          {
+            "en": "If he didn't spend so much on luxury items, he would save a lot of money.",
+            "vi": "Nếu anh ấy không tiêu quá nhiều vào đồ xa xỉ, anh ấy sẽ tiết kiệm được rất nhiều tiền."
+          },
+          {
+            "en": "Would you give up your job if you became wealthy?",
+            "vi": "Bạn có từ bỏ công việc nếu bạn trở nên giàu có không?"
+          }
+        ]
+      },
+      {
+        "heading": "2. Động từ 'to be' trong mệnh đề If và cách cho lời khuyên",
+        "explanation": "Trong câu điều kiện loại 2, ta thường dùng 'were' cho TẤT CẢ các chủ ngữ (I, he, she, it, we, you, they), đặc biệt trong cấu trúc khuyên nhủ 'If I were you, I would...'. Trong văn nói thân mật, 'was' đôi khi được dùng với I/he/she/it, nhưng 'were' luôn chuẩn và an toàn nhất trong bài thi.",
+        "table": [
+          ["Cấu trúc", "Ví dụ"],
+          ["If + I / he / she / it + were ...", "If she were richer, she would donate more to charity."],
+          ["If I were you, I would / wouldn't ...", "If I were you, I would invest part of that money."]
+        ],
+        "examples": [
+          {
+            "en": "If I were you, I wouldn't buy such an expensive car.",
+            "vi": "Nếu tôi là bạn, tôi sẽ không mua một chiếc xe đắt như vậy."
+          },
+          {
+            "en": "If he were more realistic, he would plan his budget carefully.",
+            "vi": "Nếu anh ấy thực tế hơn, anh ấy sẽ lên kế hoạch ngân sách cẩn thận."
+          },
+          {
+            "en": "If my flat were bigger, I would invite all my friends over.",
+            "vi": "Nếu căn hộ của tôi rộng hơn, tôi sẽ mời tất cả bạn bè đến chơi."
+          }
+        ]
+      },
+      {
+        "heading": "3. Dùng 'could' và 'might' thay cho 'would'",
+        "explanation": "Trong mệnh đề chính, ngoài 'would' (sẽ), ta có thể dùng 'could' (có thể - chỉ khả năng) hoặc 'might' (có lẽ - chỉ khả năng không chắc chắn).",
+        "table": [
+          ["Động từ khuyết thiếu", "Ý nghĩa", "Ví dụ"],
+          ["would + V", "sẽ (chắc chắn hơn trong giả định)", "If I won, I would travel around the world."],
+          ["could + V", "có thể (có khả năng/điều kiện)", "If we saved enough, we could retire early."],
+          ["might + V", "có lẽ sẽ (chưa chắc chắn)", "If I had a fortune, I might start a small charity."]
+        ],
+        "examples": [
+          {
+            "en": "If I spoke Spanish fluently, I could work in South America.",
+            "vi": "Nếu tôi nói tiếng Tây Ban Nha trôi chảy, tôi có thể làm việc ở Nam Mỹ."
+          },
+          {
+            "en": "If she got the opportunity, she might move to a quiet island.",
+            "vi": "Nếu cô ấy có cơ hội, cô ấy có lẽ sẽ chuyển đến một hòn đảo yên tĩnh."
+          },
+          {
+            "en": "We could afford a better lifestyle if we lived in a smaller town.",
+            "vi": "Chúng ta có thể chi trả cho một lối sống tốt hơn nếu chúng ta sống ở một thị trấn nhỏ hơn."
+          }
+        ]
+      },
+      {
+        "heading": "4. Phân biệt câu điều kiện loại 1 và loại 2",
+        "explanation": "Điểm khác biệt cốt lõi nằm ở mức độ có thật/khả năng xảy ra theo góc nhìn của người nói. Loại 1 dùng cho tình huống THỰC TẾ, có khả năng xảy ra ở tương lai; loại 2 dùng cho tình huống GIẢ ĐỊNH, không có thật hoặc rất khó xảy ra.",
+        "table": [
+          ["Tiêu chí", "Loại 1 (First conditional)", "Loại 2 (Second conditional)"],
+          ["Cấu trúc", "If + Hiện tại đơn, will + V", "If + Quá khứ đơn, would + V"],
+          ["Khả năng", "Có thật, dễ xảy ra", "Giả định, không có thật / rất khó xảy ra"],
+          ["Ví dụ", "If I get a bonus this month, I will save it.", "If I won the lottery, I would buy an island."]
+        ],
+        "examples": [
+          {
+            "en": "If I find a good job, I will rent my own flat. (Khả năng cao, thực tế)",
+            "vi": "Nếu tôi tìm được công việc tốt, tôi sẽ thuê căn hộ riêng."
+          },
+          {
+            "en": "If I became a millionaire, I would build a school. (Giả định, khó xảy ra)",
+            "vi": "Nếu tôi trở thành triệu phú, tôi sẽ xây một ngôi trường."
+          },
+          {
+            "en": "If it rains tomorrow, we will stay at home. (Thực tế)",
+            "vi": "Nếu ngày mai trời mưa, chúng tôi sẽ ở nhà."
+          },
+          {
+            "en": "If I had a time machine, I would visit ancient Vietnam. (Tưởng tượng)",
+            "vi": "Nếu tôi có cỗ máy thời gian, tôi sẽ đến thăm Việt Nam cổ đại."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "KHÔNG bao giờ dùng 'would' trong mệnh đề If: ❌ If I would win the lottery, I would travel → ✅ If I won the lottery, I would travel.",
+      "Sau 'would / could / might' luôn là động từ nguyên mẫu không 'to': ❌ I would bought / I would to buy → ✅ I would buy.",
+      "Đừng bị đánh lừa bởi thì quá khứ đơn trong mệnh đề If: 'If I had a car' nghĩa là 'Nếu bây giờ tôi có ô tô' (thực tế là không có), KHÔNG phải chuyện đã xảy ra hôm qua.",
+      "Nhớ dấu phẩy khi mệnh đề 'If' đứng trước ('If I were you, I would go.'), và KHÔNG dùng dấu phẩy khi 'If' đứng giữa ('I would go if I were you.')."
+    ]
+  },
+  "reading": {
+    "title": "What Would You Do With a Million Dollars?",
+    "text": "Almost everyone has imagined winning the lottery at least once. If you suddenly received a million dollars tomorrow, how would your life change? People's answers often reveal what they value most: luxury, security, adventure, or freedom.\n\nIn a recent survey, about half of the participants said that they would first pay off debts and buy a comfortable home for their family. Many people admitted that they wouldn't buy a huge mansion or expensive sports cars because maintaining them costs a fortune. Instead, they would invest most of the money carefully so that they could become financially independent. Some respondents also mentioned that they would donate part of their prize to a local charity that supports education or healthcare.\n\nInterestingly, most people said they would not give up working completely, even if they were wealthy enough to retire early. Without daily goals, they worried that life might feel empty. However, having money would give them the freedom to choose a healthier lifestyle. For example, one teacher explained, \"If I didn't have to worry about bills, I would work part-time and spend the rest of the week writing children's books.\" Another young designer said he would take a year off to travel across Asia before starting his own studio.\n\nOf course, winning a huge prize is unlikely, so it is important to stay realistic. If you save a small amount every month and build useful skills, you will still improve your future step by step. Dreams may not always come true overnight, yet imagining what we would do helps us understand the kind of life we truly want.",
+    "translation": "Hầu như ai cũng đã từng ít nhất một lần tưởng tượng cảnh mình trúng số. Nếu ngày mai bạn đột nhiên nhận được một triệu đô la, cuộc sống của bạn sẽ thay đổi như thế nào? Câu trả lời của mọi người thường tiết lộ điều họ trân trọng nhất: sự xa hoa, sự an toàn, cuộc phiêu lưu hay sự tự do.\n\nTrong một cuộc khảo sát gần đây, khoảng một nửa số người tham gia nói rằng trước tiên họ sẽ trả hết nợ và mua một ngôi nhà tiện nghi cho gia đình. Nhiều người thừa nhận rằng họ sẽ không mua một căn biệt thự khổng lồ hay những chiếc xe thể thao đắt tiền vì việc bảo dưỡng chúng tốn cả một gia tài. Thay vào đó, họ sẽ đầu tư cẩn thận phần lớn số tiền để có thể trở nên độc lập về tài chính. Một số người trả lời cũng đề cập rằng họ sẽ quyên góp một phần giải thưởng cho một tổ chức từ thiện địa phương hỗ trợ giáo dục hoặc y tế.\n\nThật thú vị là hầu hết mọi người nói rằng họ sẽ không từ bỏ công việc hoàn toàn, ngay cả khi họ đủ giàu để nghỉ hưu sớm. Không có mục tiêu hằng ngày, họ lo rằng cuộc sống có thể trở nên trống rỗng. Tuy nhiên, có tiền sẽ mang lại cho họ sự tự do để lựa chọn một lối sống lành mạnh hơn. Ví dụ, một giáo viên giải thích: \"Nếu tôi không phải lo về các hóa đơn, tôi sẽ làm việc bán thời gian và dành phần còn lại của tuần để viết sách cho trẻ em.\" Một nhà thiết kế trẻ khác nói anh sẽ nghỉ một năm để du lịch khắp châu Á trước khi mở xưởng thiết kế riêng.\n\nTất nhiên, việc trúng một giải thưởng lớn là điều khó xảy ra, vì vậy điều quan trọng là phải giữ sự thực tế. Nếu bạn tiết kiệm một khoản nhỏ mỗi tháng và rèn luyện những kỹ năng hữu ích, bạn vẫn sẽ cải thiện tương lai của mình từng bước một. Ước mơ có thể không phải lúc nào cũng thành hiện thực chỉ sau một đêm, nhưng việc tưởng tượng mình sẽ làm gì giúp chúng ta hiểu rõ kiểu cuộc sống mà mình thực sự mong muốn."
+  },
+  "listening": {
+    "title": "If We Won the Lottery",
+    "context": "Nam và Sophie trò chuyện trong quán cà phê về việc họ sẽ làm gì nếu trúng giải độc đắc xổ số.",
+    "lines": [
+      {
+        "speaker": "Nam",
+        "gender": "male",
+        "text": "Sophie, look at this news story. Someone in our city just won two million dollars in the lottery!"
+      },
+      {
+        "speaker": "Sophie",
+        "gender": "female",
+        "text": "Wow, two million dollars! Imagine getting that much money overnight. What would you do if you won?"
+      },
+      {
+        "speaker": "Nam",
+        "gender": "male",
+        "text": "First, I'd take my whole family on a big holiday. Then I'd travel around South America for a year because I've always wanted an adventure."
+      },
+      {
+        "speaker": "Sophie",
+        "gender": "female",
+        "text": "That sounds amazing! Would you give up your job completely?"
+      },
+      {
+        "speaker": "Nam",
+        "gender": "male",
+        "text": "No, I wouldn't retire at twenty-eight! I'd invest most of the money so I could have financial freedom, and then I'd start my own small tech company."
+      },
+      {
+        "speaker": "Sophie",
+        "gender": "female",
+        "text": "That's a very ambitious plan. What about a luxury car or a huge mansion?"
+      },
+      {
+        "speaker": "Nam",
+        "gender": "male",
+        "text": "Honestly, I'm not interested in luxury. If I bought a mansion, I'd spend all my weekends cleaning it! What about you, Sophie?"
+      },
+      {
+        "speaker": "Sophie",
+        "gender": "female",
+        "text": "If I were a millionaire, I'd first pay off my parents' house so they could retire comfortably."
+      },
+      {
+        "speaker": "Nam",
+        "gender": "male",
+        "text": "That's really generous of you. And what would you do for yourself?"
+      },
+      {
+        "speaker": "Sophie",
+        "gender": "female",
+        "text": "I'd donate twenty percent to an animal charity. After that, I'd move to a peaceful coastal town and open a small bookshop with a café inside."
+      },
+      {
+        "speaker": "Nam",
+        "gender": "male",
+        "text": "A bookshop by the sea? That really suits your lifestyle! You'd be so happy there."
+      },
+      {
+        "speaker": "Sophie",
+        "gender": "female",
+        "text": "Yes, it's been my dream for years. If I didn't try to make it come true one day, I'd definitely regret it."
+      },
+      {
+        "speaker": "Nam",
+        "gender": "male",
+        "text": "Well, if we both work hard and save carefully, we'll get closer to our goals even without winning the lottery."
+      },
+      {
+        "speaker": "Sophie",
+        "gender": "female",
+        "text": "True! Let's be realistic—starting with finishing our work for this afternoon!"
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a paragraph (110–140 words) about what you would do if you won a large amount of money or could design your ideal lifestyle. Explain how you would spend, save, or share the money, and whether you would keep working.",
+    "promptVi": "Viết một đoạn văn (110–140 từ) về những gì bạn sẽ làm nếu bạn trúng một số tiền lớn hoặc có thể tự thiết kế lối sống lý tưởng của mình. Giải thích cách bạn sẽ chi tiêu, tiết kiệm hoặc chia sẻ số tiền đó, và liệu bạn có tiếp tục làm việc không.",
+    "minWords": 110,
+    "checklist": [
+      "Nêu tình huống giả định (ví dụ: trúng số hoặc trở thành triệu phú)",
+      "Trình bày ít nhất 2–3 việc bạn sẽ làm cho gia đình, bản thân hoặc cộng đồng",
+      "Giải thích lý do bạn sẽ hoặc sẽ không từ bỏ công việc hiện tại",
+      "Sử dụng chính xác ít nhất 3 câu điều kiện loại 2 (If + quá khứ đơn, would/could/might + V)"
+    ],
+    "usefulPhrases": [
+      "If I won a large amount of money, I would ...",
+      "First of all, I would ... for my family.",
+      "I wouldn't spend a fortune on ... because ...",
+      "I would invest part of it so that I could ...",
+      "I would also donate some money to a charity that ...",
+      "Even if I were wealthy, I wouldn't give up ..."
+    ],
+    "sampleAnswer": "If I won a large amount of money in the lottery, I would plan carefully instead of spending it all on luxury items. First of all, I would buy a comfortable house with a garden for my parents so they could retire peacefully. Next, I would invest half of the fortune to become financially independent and build a secure future. I would also donate ten percent to a charity that provides scholarships for students in remote villages. For myself, I wouldn't buy a huge mansion, because I prefer a simple lifestyle. However, I would take six months off to travel to new countries and enjoy an unforgettable adventure. Even if I were wealthy, I wouldn't give up working completely; instead, I would open a small community library where people could read and learn together."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "That designer watch costs a ___, so very few people can buy it.",
+      "options": ["charity", "fortune", "freedom", "lifestyle"],
+      "answer": 1,
+      "explanation": "Cụm 'cost a fortune' nghĩa là tốn cả một gia tài / rất đắt đỏ."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "If I won a million dollars, I would ___ part of the money to a children's hospital.",
+      "options": ["donate", "retire", "regret", "afford"],
+      "answer": 0,
+      "explanation": "'donate ... to ...' nghĩa là quyên góp, ủng hộ cho tổ chức nào đó."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "She is very ___ and hopes to run her own international business one day.",
+      "options": ["imaginary", "generous", "ambitious", "wealthy"],
+      "answer": 2,
+      "explanation": "'ambitious' nghĩa là có tham vọng, giàu hoài bão."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "We cannot ___ to buy a house in the city centre because prices are too high.",
+      "options": ["invest", "imagine", "retire", "afford"],
+      "answer": 3,
+      "explanation": "'afford to do something' nghĩa là đủ khả năng tài chính để làm gì."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Moving to the countryside gave them a healthier, more relaxed ___.",
+      "options": ["lifestyle", "lottery", "mansion", "wish"],
+      "answer": 0,
+      "explanation": "'lifestyle' nghĩa là lối sống (a healthier, more relaxed lifestyle)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "If you don't take this great job offer, you might ___ it later.",
+      "options": ["donate", "regret", "invest", "afford"],
+      "answer": 1,
+      "explanation": "'regret' nghĩa là hối tiếc."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I hope that all your dreams will ___ (trở thành hiện thực) one day.",
+      "answer": "come true",
+      "accept": ["come true"],
+      "hint": "Cụm từ gồm 2 từ, bắt đầu bằng 'c'",
+      "explanation": "'come true' nghĩa là trở thành hiện thực."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Even if he became a millionaire, he wouldn't ___ (từ bỏ) his teaching job.",
+      "answer": "give up",
+      "accept": ["give up"],
+      "hint": "Cụm động từ gồm 2 từ, nghĩa là từ bỏ",
+      "explanation": "'give up' nghĩa là từ bỏ."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "She wants to become financially ___ (độc lập) before she turns twenty-five.",
+      "answer": "independent",
+      "accept": ["independent"],
+      "hint": "Tính từ bắt đầu bằng 'i'",
+      "explanation": "'financially independent' nghĩa là độc lập về tài chính."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "It was very ___ (hào phóng) of him to pay for his friend's plane ticket.",
+      "answer": "generous",
+      "accept": ["generous"],
+      "hint": "Tính từ bắt đầu bằng 'g'",
+      "explanation": "'generous' nghĩa là hào phóng, rộng lượng."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If I ___ the lottery, I would buy a house by the sea.",
+      "options": ["win", "won", "will win", "would win"],
+      "answer": 1,
+      "explanation": "Câu điều kiện loại 2: mệnh đề If chia thì quá khứ đơn ('won' là quá khứ của 'win')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If I ___ you, I would invest half of the money instead of spending it all.",
+      "options": ["am", "will be", "were", "would be"],
+      "answer": 2,
+      "explanation": "Cấu trúc khuyên nhủ trong câu điều kiện loại 2: 'If I were you, I would...'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "What ___ you do if you suddenly had a year of free time?",
+      "options": ["will", "did", "do", "would"],
+      "answer": 3,
+      "explanation": "Mệnh đề If dùng quá khứ đơn ('had'), nên mệnh đề chính dùng 'would' ở câu điều kiện loại 2."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If we lived closer to the beach, we ___ go swimming every morning.",
+      "options": ["could", "can", "will", "did"],
+      "answer": 0,
+      "explanation": "Trong câu điều kiện loại 2, dùng 'could' (thay cho 'can') để chỉ khả năng giả định."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If I get a promotion next month, I ___ celebrate with my family. (tình huống thực tế)",
+      "options": ["would", "will", "could", "did"],
+      "answer": 1,
+      "explanation": "Đây là tình huống thực tế có khả năng xảy ra ở tương lai (mệnh đề If chia hiện tại đơn 'get'), nên dùng câu điều kiện loại 1 với 'will'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She ___ so stressed if she didn't work sixty hours a week.",
+      "options": ["isn't", "won't be", "wouldn't be", "wasn't"],
+      "answer": 2,
+      "explanation": "Mệnh đề If chia quá khứ đơn phủ định ('didn't work'), nên mệnh đề chính dùng 'wouldn't be'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Which sentence is grammatically CORRECT?",
+      "options": [
+        "If I would have more money, I would travel to Japan.",
+        "If I had more money, I would to travel to Japan.",
+        "If I have more money, I would travel to Japan.",
+        "If I had more money, I would travel to Japan."
+      ],
+      "answer": 3,
+      "explanation": "Câu điều kiện loại 2 chuẩn: If + S + V2/ed, S + would + V nguyên mẫu (không dùng 'would' trong mệnh đề If và không có 'to' sau 'would')."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "If he ___ (have) enough savings, he would open his own coffee shop.",
+      "answer": "had",
+      "accept": ["had"],
+      "hint": "Quá khứ đơn của 'have'",
+      "explanation": "Mệnh đề If của câu điều kiện loại 2 chia quá khứ đơn: 'had'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I ___ (not / buy) a huge mansion even if I were a millionaire.",
+      "answer": "wouldn't buy",
+      "accept": ["wouldn't buy", "would not buy"],
+      "hint": "Phủ định của 'would + V'",
+      "explanation": "Mệnh đề chính câu điều kiện loại 2 dạng phủ định: 'wouldn't buy' / 'would not buy'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "If she ___ (speak) English more confidently, she could apply for that international job.",
+      "answer": "spoke",
+      "accept": ["spoke"],
+      "hint": "Quá khứ đơn của 'speak'",
+      "explanation": "Mệnh đề If của câu điều kiện loại 2 dùng quá khứ đơn bất quy tắc 'spoke'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "If it rains this weekend, we ___ (stay) home and watch films. (loại 1)",
+      "answer": "will stay",
+      "accept": ["will stay", "'ll stay"],
+      "hint": "Câu điều kiện loại 1 (tình huống có thật)",
+      "explanation": "Mệnh đề If ở hiện tại đơn ('rains') → câu điều kiện loại 1 dùng 'will stay'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "If they ___ (not / live) so far away, we would visit them every weekend.",
+      "answer": "didn't live",
+      "accept": ["didn't live", "did not live"],
+      "hint": "Quá khứ đơn phủ định của 'live'",
+      "explanation": "Mệnh đề If câu điều kiện loại 2 phủ định: 'didn't live' / 'did not live'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "In the survey, what did about half of the participants say they would do FIRST?",
+      "options": [
+        "Buy an expensive sports car",
+        "Pay off debts and buy a comfortable home for their family",
+        "Retire immediately and move to an island",
+        "Start a design studio"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 2 nêu rõ: 'about half of the participants said that they would first pay off debts and buy a comfortable home for their family.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did many people say they wouldn't buy a huge mansion or sports cars?",
+      "options": [
+        "Because they prefer living in noisy cities.",
+        "Because their families wouldn't allow them to.",
+        "Because maintaining them costs a fortune.",
+        "Because they want to donate all their money."
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 2 viết: 'they wouldn't buy a huge mansion or expensive sports cars because maintaining them costs a fortune.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why wouldn't most people give up working completely?",
+      "options": [
+        "They worried life might feel empty without daily goals.",
+        "They wanted to become famous millionaires.",
+        "They were afraid of losing their friends.",
+        "They did not know how to invest money."
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 3 viết: 'Without daily goals, they worried that life might feel empty.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What would the teacher in the passage do if they didn't have to worry about bills?",
+      "options": [
+        "Travel across Asia for a year",
+        "Open a design studio",
+        "Retire immediately",
+        "Work part-time and write children's books"
+      ],
+      "answer": 3,
+      "explanation": "Đoạn 3 trích lời giáo viên: 'I would work part-time and spend the rest of the week writing children's books.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What advice does the writer give in the final paragraph?",
+      "options": [
+        "Buy more lottery tickets every week.",
+        "Save a small amount every month and build useful skills.",
+        "Stop imagining your dreams completely.",
+        "Quit your job to find true freedom."
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 4 viết: 'If you save a small amount every month and build useful skills, you will still improve your future step by step.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Some people in the survey would donate part of their prize to a local charity.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 2 viết: 'Some respondents also mentioned that they would donate part of their prize to a local charity that supports education or healthcare.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The young designer said he would travel across Europe before starting his own studio.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 3 nói anh ấy sẽ du lịch khắp châu Á ('travel across Asia'), không phải châu Âu."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "According to the writer, imagining what we would do can help us understand the life we truly want.",
+      "answer": true,
+      "explanation": "Đúng. Câu cuối bài đọc viết: 'imagining what we would do helps us understand the kind of life we truly want.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How much money did the lottery winner in their city win?",
+      "options": [
+        "One million dollars",
+        "Two million dollars",
+        "Five million dollars",
+        "Twenty million dollars"
+      ],
+      "answer": 1,
+      "explanation": "Nam nói: 'Someone in our city just won two million dollars in the lottery!'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why wouldn't Nam buy a huge mansion?",
+      "options": [
+        "Because he thinks it would take all his weekends to clean it.",
+        "Because his family prefers living in a small flat.",
+        "Because mansions are too far from the city.",
+        "Because he wants to donate all his money to charity."
+      ],
+      "answer": 0,
+      "explanation": "Nam đùa: 'If I bought a mansion, I'd spend all my weekends cleaning it!'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What business does Sophie dream of opening by the sea?",
+      "options": [
+        "A small tech company",
+        "A seaside hotel",
+        "A small bookshop with a café inside",
+        "An animal shelter"
+      ],
+      "answer": 2,
+      "explanation": "Sophie nói: 'I'd move to a peaceful coastal town and open a small bookshop with a café inside.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Nam says he would retire immediately at twenty-eight if he won the lottery.",
+      "answer": false,
+      "explanation": "Sai. Nam nói rõ: 'No, I wouldn't retire at twenty-eight!' Anh muốn đầu tư và mở công ty công nghệ nhỏ."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Sophie would donate twenty percent of the money to an animal charity.",
+      "answer": true,
+      "explanation": "Đúng. Sophie nói: 'I'd donate twenty percent to an animal charity.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "What would you do if you won the lottery?",
+      "explanation": "Câu hỏi mẫu tiêu biểu của câu điều kiện loại 2."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "If I were a millionaire, I would pay off my parents' house.",
+      "explanation": "Câu điều kiện loại 2 dùng 'If I were...' và từ vựng 'millionaire'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I would invest most of the money to have financial freedom.",
+      "explanation": "Câu chứa từ vựng trọng tâm 'invest' và 'freedom'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nếu tôi có nhiều tiền hơn, tôi sẽ đi du lịch vòng quanh thế giới.",
+      "words": ["travel", "I", "world.", "had", "If", "would", "money,", "the", "I", "around", "more"],
+      "answer": "If I had more money, I would travel around the world.",
+      "explanation": "Cấu trúc câu điều kiện loại 2: If + S + V2 (had), S + would + V (travel)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nếu tôi là bạn, tôi sẽ không từ bỏ công việc của mình.",
+      "words": ["you,", "give", "If", "your", "were", "I", "wouldn't", "up", "I", "job."],
+      "answer": "If I were you, I wouldn't give up your job.",
+      "explanation": "Cấu trúc lời khuyên 'If I were you, I wouldn't...' kết hợp cụm động từ 'give up'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy sẽ quyên góp tiền cho tổ chức từ thiện nếu cô ấy giàu có.",
+      "words": ["charity", "if", "money", "were", "She", "to", "she", "donate", "would", "wealthy."],
+      "answer": "She would donate money to charity if she were wealthy.",
+      "explanation": "Khi mệnh đề 'if' đứng sau, không cần dấu phẩy giữa hai mệnh đề."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn sẽ sống ở đâu nếu bạn có thể chọn bất kỳ quốc gia nào?",
+      "words": ["choose", "could", "Where", "if", "live", "you", "country?", "you", "any", "would"],
+      "answer": "Where would you live if you could choose any country?",
+      "explanation": "Câu hỏi điều kiện loại 2: Từ để hỏi + would + S + V + if + S + could + V."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Nếu tôi trúng số, tôi sẽ mua một ngôi nhà cho bố mẹ tôi.",
+      "answer": "If I won the lottery, I would buy a house for my parents.",
+      "accept": [
+        "If I won the lottery, I would buy a house for my parents.",
+        "If I won the lottery, I'd buy a house for my parents.",
+        "If I won the lottery, I would buy my parents a house.",
+        "If I won the lottery, I'd buy my parents a house."
+      ],
+      "explanation": "Câu điều kiện loại 2: 'If I won the lottery, I would/I'd buy...'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Nếu tôi là bạn, tôi sẽ đầu tư một phần số tiền đó.",
+      "answer": "If I were you, I would invest part of that money.",
+      "accept": [
+        "If I were you, I would invest part of that money.",
+        "If I were you, I'd invest part of that money.",
+        "If I were you, I would invest some of that money.",
+        "If I were you, I'd invest some of that money."
+      ],
+      "explanation": "Dùng 'If I were you, I would / I'd invest...' để đưa ra lời khuyên."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Nếu chúng tôi có đủ tiền, chúng tôi có thể nghỉ hưu sớm.",
+      "answer": "If we had enough money, we could retire early.",
+      "accept": [
+        "If we had enough money, we could retire early.",
+        "We could retire early if we had enough money."
+      ],
+      "explanation": "Dùng 'If we had...' kết hợp 'could retire early' để nói về khả năng giả định."
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "id": 13,
+  "level": "A2",
+  "title": "Shopping",
+  "titleVi": "Mua sắm & tiền bạc",
+  "objectives": [
+    "Sử dụng từ vựng về cửa hàng, tiền bạc, giá cả, kích cỡ và việc mua quần áo",
+    "So sánh sự vật và địa điểm bằng so sánh hơn, so sánh nhất và cấu trúc as...as",
+    "Giao tiếp khi thử đồ, hỏi giá và phàn nàn lịch sự khi sản phẩm bị lỗi",
+    "Viết đoạn văn ngắn so sánh hai địa điểm mua sắm quen thuộc"
+  ],
+  "vocabulary": [
+    {
+      "word": "department store",
+      "ipa": "/dɪˈpɑːtmənt stɔː/",
+      "pos": "noun",
+      "meaning": "cửa hàng bách hóa",
+      "example": "You can buy clothes, shoes, and bags in that department store.",
+      "exampleVi": "Bạn có thể mua quần áo, giày dép và túi xách ở cửa hàng bách hóa đó."
+    },
+    {
+      "word": "shopping centre",
+      "ipa": "/ˈʃɒpɪŋ sentə/",
+      "pos": "noun",
+      "meaning": "trung tâm mua sắm",
+      "example": "The new shopping centre is bigger than the old one.",
+      "exampleVi": "Trung tâm mua sắm mới lớn hơn trung tâm cũ."
+    },
+    {
+      "word": "market",
+      "ipa": "/ˈmɑːkɪt/",
+      "pos": "noun",
+      "meaning": "chợ",
+      "example": "Clothes at the street market are usually cheaper than in shops.",
+      "exampleVi": "Quần áo ở chợ đường phố thường rẻ hơn trong các cửa hàng."
+    },
+    {
+      "word": "cashier",
+      "ipa": "/kæˈʃɪə/",
+      "pos": "noun",
+      "meaning": "nhân viên thu ngân",
+      "example": "Please pay the cashier at the front desk.",
+      "exampleVi": "Vui lòng thanh toán cho nhân viên thu ngân ở quầy phía trước."
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌstəmə/",
+      "pos": "noun",
+      "meaning": "khách hàng",
+      "example": "The shop was full of customers on Saturday afternoon.",
+      "exampleVi": "Cửa hàng chật kín khách hàng vào chiều thứ Bảy."
+    },
+    {
+      "word": "shop assistant",
+      "ipa": "/ˈʃɒp əsɪstənt/",
+      "pos": "noun",
+      "meaning": "nhân viên bán hàng",
+      "example": "The shop assistant helped me find a larger size.",
+      "exampleVi": "Nhân viên bán hàng đã giúp tôi tìm một cỡ lớn hơn."
+    },
+    {
+      "word": "price",
+      "ipa": "/praɪs/",
+      "pos": "noun",
+      "meaning": "giá cả",
+      "example": "What is the price of this blue shirt?",
+      "exampleVi": "Giá của chiếc áo sơ mi màu xanh này là bao nhiêu?"
+    },
+    {
+      "word": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "pos": "noun",
+      "meaning": "mức giảm giá",
+      "example": "Students get a 15% discount at this bookshop.",
+      "exampleVi": "Học sinh, sinh viên được giảm giá 15% ở hiệu sách này."
+    },
+    {
+      "word": "sale",
+      "ipa": "/seɪl/",
+      "pos": "noun",
+      "meaning": "đợt giảm giá",
+      "example": "I bought these trainers in the winter sale.",
+      "exampleVi": "Tôi đã mua đôi giày thể thao này trong đợt giảm giá mùa đông."
+    },
+    {
+      "word": "bargain",
+      "ipa": "/ˈbɑːɡɪn/",
+      "pos": "noun",
+      "meaning": "món hời (mua rẻ)",
+      "example": "This warm coat was only 20 dollars — what a bargain!",
+      "exampleVi": "Chiếc áo khoác ấm này chỉ có 20 đô la — thật là một món hời!"
+    },
+    {
+      "word": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pos": "noun",
+      "meaning": "hóa đơn",
+      "example": "Always keep your receipt in case you want to return an item.",
+      "exampleVi": "Hãy luôn giữ hóa đơn phòng khi bạn muốn trả lại món đồ."
+    },
+    {
+      "word": "cash",
+      "ipa": "/kæʃ/",
+      "pos": "noun",
+      "meaning": "tiền mặt",
+      "example": "Sorry, we only take cash at this small stall.",
+      "exampleVi": "Xin lỗi, chúng tôi chỉ nhận tiền mặt ở gian hàng nhỏ này."
+    },
+    {
+      "word": "credit card",
+      "ipa": "/ˈkredɪt kɑːd/",
+      "pos": "noun",
+      "meaning": "thẻ tín dụng",
+      "example": "Can I pay by credit card here?",
+      "exampleVi": "Tôi có thể thanh toán bằng thẻ tín dụng ở đây không?"
+    },
+    {
+      "word": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pos": "noun",
+      "meaning": "tiền thối, tiền lẻ",
+      "example": "Here is your receipt and your change.",
+      "exampleVi": "Đây là hóa đơn và tiền thối của bạn."
+    },
+    {
+      "word": "refund",
+      "ipa": "/ˈriːfʌnd/",
+      "pos": "noun",
+      "meaning": "tiền hoàn lại",
+      "example": "The shoes were too small, so I asked for a refund.",
+      "exampleVi": "Đôi giày quá chật nên tôi đã yêu cầu hoàn tiền."
+    },
+    {
+      "word": "size",
+      "ipa": "/saɪz/",
+      "pos": "noun",
+      "meaning": "kích cỡ",
+      "example": "Do you have this dress in a smaller size?",
+      "exampleVi": "Bạn có chiếc váy này cỡ nhỏ hơn không?"
+    },
+    {
+      "word": "fitting room",
+      "ipa": "/ˈfɪtɪŋ ruːm/",
+      "pos": "noun",
+      "meaning": "phòng thử đồ",
+      "example": "The fitting rooms are at the back of the shop.",
+      "exampleVi": "Các phòng thử đồ ở phía cuối cửa hàng."
+    },
+    {
+      "word": "try on",
+      "ipa": "/traɪ ɒn/",
+      "pos": "phrasal verb",
+      "meaning": "mặc thử, đi thử",
+      "example": "Can I try on these jeans, please?",
+      "exampleVi": "Tôi có thể mặc thử chiếc quần bò này không?"
+    },
+    {
+      "word": "fit",
+      "ipa": "/fɪt/",
+      "pos": "verb",
+      "meaning": "vừa vặn (kích cỡ)",
+      "example": "This medium T-shirt fits me very well.",
+      "exampleVi": "Chiếc áo phông cỡ M này rất vừa với tôi."
+    },
+    {
+      "word": "suit",
+      "ipa": "/suːt/",
+      "pos": "verb",
+      "meaning": "hợp (về kiểu dáng, màu sắc)",
+      "example": "Green really suits you!",
+      "exampleVi": "Màu xanh lá rất hợp với bạn!"
+    },
+    {
+      "word": "pay",
+      "ipa": "/peɪ/",
+      "pos": "verb",
+      "meaning": "trả tiền, thanh toán",
+      "example": "I paid 40 dollars for this backpack.",
+      "exampleVi": "Tôi đã trả 40 đô la cho chiếc ba lô này."
+    },
+    {
+      "word": "spend",
+      "ipa": "/spend/",
+      "pos": "verb",
+      "meaning": "tiêu tiền",
+      "example": "My sister spends a lot of money on shoes.",
+      "exampleVi": "Chị gái tôi tiêu rất nhiều tiền vào giày dép."
+    },
+    {
+      "word": "save",
+      "ipa": "/seɪv/",
+      "pos": "verb",
+      "meaning": "tiết kiệm (tiền)",
+      "example": "I want to save money for a new laptop.",
+      "exampleVi": "Tôi muốn tiết kiệm tiền để mua một chiếc máy tính xách tay mới."
+    },
+    {
+      "word": "afford",
+      "ipa": "/əˈfɔːd/",
+      "pos": "verb",
+      "meaning": "đủ tiền mua",
+      "example": "That designer bag is nice, but I can't afford it.",
+      "exampleVi": "Chiếc túi hàng hiệu đó đẹp, nhưng tôi không đủ tiền mua nó."
+    },
+    {
+      "word": "cheap",
+      "ipa": "/tʃiːp/",
+      "pos": "adjective",
+      "meaning": "rẻ",
+      "example": "The market is the cheapest place to buy fresh fruit.",
+      "exampleVi": "Chợ là nơi rẻ nhất để mua trái cây tươi."
+    },
+    {
+      "word": "expensive",
+      "ipa": "/ɪkˈspensɪv/",
+      "pos": "adjective",
+      "meaning": "đắt",
+      "example": "The black coat is more expensive than the grey one.",
+      "exampleVi": "Chiếc áo khoác màu đen đắt hơn chiếc màu xám."
+    },
+    {
+      "word": "comfortable",
+      "ipa": "/ˈkʌmftəbl/",
+      "pos": "adjective",
+      "meaning": "thoải mái, êm ái",
+      "example": "These trainers are the most comfortable shoes I own.",
+      "exampleVi": "Đôi giày thể thao này là đôi giày êm nhất mà tôi có."
+    },
+    {
+      "word": "damaged",
+      "ipa": "/ˈdæmɪdʒd/",
+      "pos": "adjective",
+      "meaning": "bị hỏng, bị lỗi",
+      "example": "I returned the shirt because one button was damaged.",
+      "exampleVi": "Tôi đã trả lại chiếc áo sơ mi vì một chiếc cúc bị hỏng."
+    }
+  ],
+  "grammar": {
+    "title": "So sánh hơn, so sánh nhất & cấu trúc as...as",
+    "intro": "Khi đi mua sắm, chúng ta thường xuyên so sánh giá cả, chất lượng và kích cỡ của các món đồ. Tiếng Anh có ba dạng so sánh chính với tính từ: so sánh hơn (so sánh 2 đối tượng), so sánh nhất (so sánh từ 3 đối tượng trở lên) và so sánh bằng (as...as).",
+    "sections": [
+      {
+        "heading": "1. So sánh hơn (Comparative adjectives)",
+        "explanation": "Dùng để so sánh hai người, hai vật hoặc hai địa điểm, luôn đi kèm với 'than'. Với tính từ ngắn (1 âm tiết hoặc 2 âm tiết kết thúc bằng -y), ta thêm '-er'. Với tính từ dài (từ 2 âm tiết trở lên), ta thêm 'more' phía trước.",
+        "table": [
+          ["Loại tính từ", "Tính từ gốc", "So sánh hơn", "Quy tắc chính tả"],
+          ["Ngắn (1 âm tiết)", "cheap / small", "cheaper / smaller", "Thêm -er"],
+          ["Kết thúc bằng -e", "nice / large", "nicer / larger", "Chỉ thêm -r"],
+          ["Phụ âm + nguyên âm + phụ âm", "big / hot", "bigger / hotter", "Gấp đôi phụ âm cuối + -er"],
+          ["2 âm tiết kết thúc bằng -y", "busy / pretty", "busier / prettier", "Đổi -y thành -ier"],
+          ["Dài (2+ âm tiết)", "expensive / comfortable", "more expensive / more comfortable", "more + tính từ"]
+        ],
+        "examples": [
+          { "en": "The market is cheaper than the shopping centre.", "vi": "Chợ rẻ hơn trung tâm mua sắm." },
+          { "en": "Do you have a bigger size than medium?", "vi": "Bạn có cỡ nào lớn hơn cỡ M không?" },
+          { "en": "This leather bag is more expensive than the cotton one.", "vi": "Chiếc túi da này đắt hơn chiếc túi vải." }
+        ]
+      },
+      {
+        "heading": "2. So sánh nhất (Superlative adjectives)",
+        "explanation": "Dùng để nói một người hay vật là nhất trong một nhóm từ ba đối tượng trở lên. Luôn có 'the' đứng trước dạng so sánh nhất. Với tính từ ngắn ta thêm '-est', còn tính từ dài dùng 'the most + tính từ'.",
+        "table": [
+          ["Loại tính từ", "Tính từ gốc", "So sánh nhất", "Ví dụ"],
+          ["Ngắn (1 âm tiết)", "cheap", "the cheapest", "the cheapest shop in town"],
+          ["Kết thúc bằng -e", "large", "the largest", "the largest department store"],
+          ["Phụ âm + nguyên âm + phụ âm", "big", "the biggest", "the biggest sale of the year"],
+          ["2 âm tiết kết thúc bằng -y", "busy", "the busiest", "the busiest day of the week"],
+          ["Dài (2+ âm tiết)", "comfortable", "the most comfortable", "the most comfortable trainers"]
+        ],
+        "examples": [
+          { "en": "Saturday is the busiest day at the shopping centre.", "vi": "Thứ Bảy là ngày đông đúc nhất ở trung tâm mua sắm." },
+          { "en": "That is the cheapest jacket in the shop.", "vi": "Đó là chiếc áo khoác rẻ nhất trong cửa hàng." },
+          { "en": "These are the most comfortable shoes I have.", "vi": "Đây là đôi giày thoải mái nhất mà tôi có." }
+        ]
+      },
+      {
+        "heading": "3. Tính từ bất quy tắc (Irregular adjectives)",
+        "explanation": "Một số tính từ rất phổ biến không theo quy tắc thêm -er/-est hay more/most. Bạn cần học thuộc ba dạng của chúng.",
+        "table": [
+          ["Tính từ gốc", "So sánh hơn", "So sánh nhất"],
+          ["good (tốt)", "better", "the best"],
+          ["bad (tệ)", "worse", "the worst"],
+          ["far (xa)", "further / farther", "the furthest / the farthest"]
+        ],
+        "examples": [
+          { "en": "The quality here is better than at the street market.", "vi": "Chất lượng ở đây tốt hơn ở chợ đường phố." },
+          { "en": "This is the best bargain of the day!", "vi": "Đây là món hời tuyệt nhất trong ngày!" },
+          { "en": "Yesterday's service was worse than today's.", "vi": "Dịch vụ hôm qua tệ hơn hôm nay." }
+        ]
+      },
+      {
+        "heading": "4. So sánh bằng với as ... as",
+        "explanation": "Dùng 'as + tính từ (nguyên mẫu) + as' để nói hai vật giống nhau ở một đặc điểm nào đó. Dạng phủ định 'not as + tính từ + as' có nghĩa là 'không ... bằng' — rất hữu ích để so sánh nhẹ nhàng, lịch sự.",
+        "table": [
+          ["Cấu trúc", "Ý nghĩa", "Ví dụ"],
+          ["as + adj + as", "bằng, như nhau", "The blue shirt is as expensive as the white one."],
+          ["not as + adj + as", "không ... bằng", "The market is not as comfortable as the mall."]
+        ],
+        "examples": [
+          { "en": "This coat is as warm as that expensive one.", "vi": "Chiếc áo khoác này ấm ngang với chiếc đắt tiền kia." },
+          { "en": "The small shop isn't as busy as the department store.", "vi": "Cửa hàng nhỏ không đông đúc bằng cửa hàng bách hóa." },
+          { "en": "Online prices are often not as high as shop prices.", "vi": "Giá mua trên mạng thường không cao bằng giá ở cửa hàng." }
+        ]
+      }
+    ],
+    "tips": [
+      "Không bao giờ dùng cả 'more' và '-er' cùng lúc: ❌ more cheaper → ✅ cheaper.",
+      "Đừng quên 'the' trước so sánh nhất: ❌ It is cheapest shop → ✅ It is the cheapest shop.",
+      "Không dùng 'more good' hay 'the most good': ❌ more good → ✅ better; ❌ the most good → ✅ the best.",
+      "Sau 'as ... as', luôn giữ nguyên tính từ gốc, không thêm -er: ❌ as cheaper as → ✅ as cheap as."
+    ]
+  },
+  "reading": {
+    "title": "Smart Shopping on a Budget",
+    "text": "Last Saturday, Minh needed a warm jacket and a pair of comfortable trainers for winter. He wanted to save money, so he compared three different places before he paid for anything.\n\nFirst, Minh visited the biggest department store in the city centre. The store was clean and quiet, and the shop assistants were very polite. He tried on a dark blue jacket in the fitting room. It fitted him well and the blue colour suited him, but the price was 120 dollars. Minh could not afford it.\n\nNext, he walked to the local street market. The market was much busier and noisier than the department store, and there were no fitting rooms. However, the prices were much lower. He found a warm grey jacket for only 35 dollars. It was not as stylish as the blue jacket, but it was a great bargain! He paid in cash and checked the jacket carefully because market stalls rarely give a refund.\n\nFinally, Minh checked an online shop for trainers. There was a 30% discount in the autumn sale, so the trainers were cheaper than in any shop in town. Minh paid by credit card and saved the email receipt. At the end of the day, Minh spent less money than he planned and bought the best items for his budget.",
+    "translation": "Thứ Bảy tuần trước, Minh cần một chiếc áo khoác ấm và một đôi giày thể thao thoải mái cho mùa đông. Cậu ấy muốn tiết kiệm tiền nên đã so sánh ba nơi khác nhau trước khi trả tiền mua bất cứ thứ gì.\n\nĐầu tiên, Minh đến cửa hàng bách hóa lớn nhất ở trung tâm thành phố. Cửa hàng sạch sẽ và yên tĩnh, còn các nhân viên bán hàng thì rất lịch sự. Cậu ấy mặc thử một chiếc áo khoác xanh đậm trong phòng thử đồ. Chiếc áo rất vừa với cậu và màu xanh rất hợp, nhưng giá lên tới 120 đô la. Minh không đủ tiền mua nó.\n\nTiếp theo, cậu đi bộ ra khu chợ địa phương. Chợ đông đúc và ồn ào hơn nhiều so với cửa hàng bách hóa, và không có phòng thử đồ. Tuy nhiên, giá cả lại thấp hơn nhiều. Cậu tìm thấy một chiếc áo khoác màu xám ấm áp với giá chỉ 35 đô la. Nó không thời trang bằng chiếc áo xanh, nhưng đó là một món hời tuyệt vời! Cậu trả bằng tiền mặt và kiểm tra áo cẩn thận vì các gian hàng ở chợ hiếm khi hoàn tiền.\n\nCuối cùng, Minh xem một cửa hàng trực tuyến để mua giày thể thao. Có mức giảm giá 30% trong đợt giảm giá mùa thu, nên đôi giày rẻ hơn bất kỳ cửa hàng nào trong thành phố. Minh thanh toán bằng thẻ tín dụng và lưu lại hóa đơn qua email. Cuối ngày, Minh tiêu ít tiền hơn dự định và mua được những món đồ tốt nhất trong ngân sách của mình."
+  },
+  "listening": {
+    "title": "Returning a Damaged Jacket",
+    "context": "Lan quay lại một cửa hàng quần áo để phàn nàn lịch sự về chiếc áo khoác bị lỗi và đổi sang chiếc khác.",
+    "lines": [
+      { "speaker": "Alex", "gender": "male", "text": "Good morning! Welcome to City Style. How can I help you today?" },
+      { "speaker": "Lan", "gender": "female", "text": "Good morning. I bought this green jacket here yesterday, but I have a small problem." },
+      { "speaker": "Alex", "gender": "male", "text": "Oh, I'm sorry to hear that. What's wrong with it?" },
+      { "speaker": "Lan", "gender": "female", "text": "Look at the pocket. The zip is damaged and I can't close it." },
+      { "speaker": "Alex", "gender": "male", "text": "You're right, it is broken. Do you have your receipt with you?" },
+      { "speaker": "Lan", "gender": "female", "text": "Yes, here it is. I paid 50 dollars by credit card." },
+      { "speaker": "Alex", "gender": "male", "text": "Thank you. Would you like a refund, or would you like to change it for another jacket?" },
+      { "speaker": "Lan", "gender": "female", "text": "I really like this style, so I'd like another one, please. Actually, this medium size is a bit tight. Do you have a larger size?" },
+      { "speaker": "Alex", "gender": "male", "text": "Let me check. Yes, we have a large in green, and we also have a black one." },
+      { "speaker": "Lan", "gender": "female", "text": "Can I try on the large green jacket first?" },
+      { "speaker": "Alex", "gender": "male", "text": "Of course! The fitting rooms are over there on the left." },
+      { "speaker": "Lan", "gender": "female", "text": "Thanks! ... This large size is much more comfortable than the medium, and the zip works fine." },
+      { "speaker": "Alex", "gender": "male", "text": "Great! It suits you very well. It's the same price, so you don't need to pay anything extra." },
+      { "speaker": "Lan", "gender": "female", "text": "Wonderful. Thank you for being so helpful!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Compare two places where you like to shop (for example, a local market and a shopping centre, or a shop and an online store). Say what you buy there, compare their prices and quality, and say which one is better for you.",
+    "promptVi": "Hãy so sánh hai nơi bạn thích mua sắm (ví dụ: chợ địa phương và trung tâm mua sắm, hoặc cửa hàng truyền thống và mua sắm trực tuyến). Nêu những thứ bạn mua ở đó, so sánh giá cả và chất lượng, và cho biết nơi nào tốt hơn với bạn.",
+    "minWords": 70,
+    "checklist": [
+      "Giới thiệu rõ hai địa điểm mua sắm bạn muốn so sánh",
+      "Dùng ít nhất 2 câu so sánh hơn (ví dụ: cheaper than, more comfortable than)",
+      "Dùng ít nhất 1 câu so sánh nhất (ví dụ: the best, the cheapest) hoặc as...as",
+      "Sử dụng ít nhất 4 từ vựng về mua sắm trong bài (price, discount, try on, cash, bargain...)",
+      "Kết luận nơi nào phù hợp với bạn hơn và giải thích lý do"
+    ],
+    "usefulPhrases": [
+      "I usually shop at ... and ...",
+      "... is cheaper / more expensive than ...",
+      "... is not as busy as ...",
+      "The best thing about ... is ...",
+      "You can try on clothes in the fitting room.",
+      "I prefer ... because ..."
+    ],
+    "sampleAnswer": "I usually shop at my local street market and the big shopping centre near my house. At the market, I often buy T-shirts, bags, and fruit. The prices at the market are much cheaper than in the shopping centre, and I sometimes find a great bargain. However, the shopping centre is cleaner and more comfortable than the market. It has air conditioning and nice fitting rooms, so I can try on clothes easily. Also, the quality in the shopping centre is usually better, and I can pay by credit card. For me, the shopping centre is the best place to buy shoes and jackets, but the market is better for everyday things."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You need to show your ___ if you want to return something to the shop.",
+      "options": ["cashier", "receipt", "fitting room", "size"],
+      "answer": 1,
+      "explanation": "'receipt' nghĩa là hóa đơn — bạn cần xuất trình hóa đơn khi muốn trả hàng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "These jeans look nice! Where is the ___ so I can try them on?",
+      "options": ["fitting room", "department store", "credit card", "refund"],
+      "answer": 0,
+      "explanation": "'fitting room' là phòng thử đồ."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I love that leather coat, but it's 300 dollars. I can't ___ it.",
+      "options": ["save", "suit", "afford", "fit"],
+      "answer": 2,
+      "explanation": "'afford' nghĩa là đủ khả năng tài chính để mua ('can't afford it' = không đủ tiền mua)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "That yellow dress really ___ you. The colour looks great with your hair!",
+      "options": ["pays", "spends", "costs", "suits"],
+      "answer": 3,
+      "explanation": "'suit' nghĩa là hợp với ai đó về màu sắc hoặc kiểu dáng (khác với 'fit' là vừa về kích cỡ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "This sweater was only 10 dollars in the winter sale. What a ___!",
+      "options": ["customer", "bargain", "change", "cash"],
+      "answer": 1,
+      "explanation": "'bargain' nghĩa là món hời (mua được đồ tốt với giá rất rẻ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The cup was ___ when I opened the box, so I took it back to the shop.",
+      "options": ["damaged", "comfortable", "cheap", "expensive"],
+      "answer": 0,
+      "explanation": "'damaged' nghĩa là bị hỏng, bị lỗi."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Students get a 20% ___ at this bookshop.",
+      "answer": "discount",
+      "accept": ["discount"],
+      "hint": "mức giảm giá",
+      "explanation": "'discount' là mức giảm giá (ví dụ: a 20% discount)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The shirt didn't fit me, so the shop gave me a ___.",
+      "answer": "refund",
+      "accept": ["refund"],
+      "hint": "tiền hoàn lại",
+      "explanation": "'refund' là tiền hoàn lại khi trả hàng."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Can I ___ on this jacket in size large, please?",
+      "answer": "try",
+      "accept": ["try"],
+      "hint": "cụm động từ 'mặc thử' = ___ on",
+      "explanation": "'try on' là cụm động từ mang nghĩa mặc thử hoặc đi thử."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I don't have any ___, so can I pay by credit card?",
+      "answer": "cash",
+      "accept": ["cash"],
+      "hint": "tiền mặt",
+      "explanation": "'cash' là tiền mặt."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The street market is ___ than the shopping centre.",
+      "options": ["more cheap", "cheaper", "cheapest", "the cheaper"],
+      "answer": 1,
+      "explanation": "'cheap' là tính từ 1 âm tiết nên so sánh hơn là 'cheaper' (không dùng 'more cheap')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "This is ___ department store in our city.",
+      "options": ["bigger", "the bigger", "biggest", "the biggest"],
+      "answer": 3,
+      "explanation": "So sánh nhất luôn cần 'the' và tính từ 'big' gấp đôi phụ âm cuối → 'the biggest'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "These leather shoes are ___ than those plastic sandals.",
+      "options": ["more expensive", "expensiver", "most expensive", "the most expensive"],
+      "answer": 0,
+      "explanation": "'expensive' là tính từ dài (3 âm tiết) nên so sánh hơn dùng 'more expensive'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The quality at this shop is ___ than at the market.",
+      "options": ["more good", "gooder", "better", "best"],
+      "answer": 2,
+      "explanation": "'good' là tính từ bất quy tắc, dạng so sánh hơn là 'better'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Saturday afternoon is ___ time to go shopping.",
+      "options": ["busier", "the busier", "busiest", "the busiest"],
+      "answer": 3,
+      "explanation": "Tính từ 2 âm tiết kết thúc bằng '-y' (busy) đổi thành '-iest' ở so sánh nhất, kèm 'the' → 'the busiest'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The green shirt isn't as ___ as the blue shirt.",
+      "options": ["cheap", "cheaper", "cheapest", "more cheap"],
+      "answer": 0,
+      "explanation": "Trong cấu trúc 'as ... as' / 'not as ... as', luôn dùng tính từ ở dạng nguyên mẫu ('cheap')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Yesterday's customer service was the ___ I ever had.",
+      "options": ["baddest", "worse", "worst", "most bad"],
+      "answer": 2,
+      "explanation": "'bad' là tính từ bất quy tắc: bad → worse → the worst."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "These trainers are ___ (comfortable) than my old boots.",
+      "answer": "more comfortable",
+      "accept": ["more comfortable"],
+      "hint": "so sánh hơn của tính từ dài 'comfortable'",
+      "explanation": "'comfortable' là tính từ dài nên so sánh hơn là 'more comfortable'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Do you have a ___ (large) size? This one is too small.",
+      "answer": "larger",
+      "accept": ["larger"],
+      "hint": "so sánh hơn của 'large'",
+      "explanation": "'large' kết thúc bằng '-e' nên chỉ cần thêm '-r' → 'larger'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "That online shop has ___ (good) prices in town.",
+      "answer": "the best",
+      "accept": ["the best"],
+      "hint": "so sánh nhất của 'good' (nhớ có 'the')",
+      "explanation": "So sánh nhất của tính từ bất quy tắc 'good' là 'the best'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The market is not ___ quiet as the department store.",
+      "answer": "as",
+      "accept": ["as"],
+      "hint": "cấu trúc so sánh không bằng: not ___ + adj + as",
+      "explanation": "Cấu trúc so sánh không bằng là 'not as + tính từ + as'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "This black coat is ___ (expensive) item in the whole shop.",
+      "answer": "the most expensive",
+      "accept": ["the most expensive"],
+      "hint": "so sánh nhất của 'expensive'",
+      "explanation": "'expensive' là tính từ dài nên so sánh nhất là 'the most expensive'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did Minh not buy the dark blue jacket at the department store?",
+      "options": ["It did not fit him.", "He could not afford it.", "The colour did not suit him.", "The shop assistants were rude."],
+      "answer": 1,
+      "explanation": "Trong bài đọc: chiếc áo vừa và hợp với Minh, nhưng giá 120 đô la và 'Minh could not afford it'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How much did Minh pay for the grey jacket at the market?",
+      "options": ["120 dollars", "30 dollars", "35 dollars", "50 dollars"],
+      "answer": 2,
+      "explanation": "Bài đọc viết: 'He found a warm grey jacket for only 35 dollars.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did Minh check the grey jacket carefully at the market?",
+      "options": ["Because market stalls rarely give a refund.", "Because it was damaged.", "Because there were no shop assistants.", "Because he paid by credit card."],
+      "answer": 0,
+      "explanation": "Bài đọc nêu rõ: 'checked the jacket carefully because market stalls rarely give a refund.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where did Minh buy his trainers?",
+      "options": ["At the biggest department store", "At the local street market", "At a shoe shop in the city centre", "At an online shop"],
+      "answer": 3,
+      "explanation": "Đoạn cuối viết: 'Finally, Minh checked an online shop for trainers... Minh paid by credit card and saved the email receipt.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh tried on the dark blue jacket in the fitting room at the department store.",
+      "answer": true,
+      "explanation": "Đúng — đoạn 2 viết: 'He tried on a dark blue jacket in the fitting room.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The street market was quieter than the department store.",
+      "answer": false,
+      "explanation": "Sai — bài đọc nói khu chợ 'was much busier and noisier than the department store'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh got a 30% discount on his trainers in the autumn sale.",
+      "answer": true,
+      "explanation": "Đúng — đoạn cuối viết: 'There was a 30% discount in the autumn sale'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh spent more money than he planned.",
+      "answer": false,
+      "explanation": "Sai — câu cuối bài đọc nói: 'Minh spent less money than he planned'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is the problem with Lan's green jacket?",
+      "options": ["It is the wrong colour.", "The pocket zip is damaged.", "It is too expensive.", "One button is missing."],
+      "answer": 1,
+      "explanation": "Lan nói: 'Look at the pocket. The zip is damaged and I can't close it.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How did Lan pay for the jacket yesterday?",
+      "options": ["By credit card", "In cash", "With a student discount", "Online"],
+      "answer": 0,
+      "explanation": "Lan nói: 'I paid 50 dollars by credit card.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why does Lan ask for a large size?",
+      "options": ["Because the shop has no medium jackets left.", "Because the large jacket is cheaper.", "Because the medium size is a bit tight.", "Because she is buying it for her sister."],
+      "answer": 2,
+      "explanation": "Lan nói: 'Actually, this medium size is a bit tight. Do you have a larger size?'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Lan forgot to bring her receipt to the shop.",
+      "answer": false,
+      "explanation": "Sai — khi Alex hỏi 'Do you have your receipt with you?', Lan trả lời 'Yes, here it is.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Lan has to pay extra money for the large green jacket.",
+      "answer": false,
+      "explanation": "Sai — Alex nói: 'It's the same price, so you don't need to pay anything extra.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Do you have your receipt with you?",
+      "explanation": "Câu hỏi lịch sự nhân viên bán hàng thường dùng khi khách đổi trả đồ: 'Bạn có mang theo hóa đơn không?'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Can I try on the large green jacket first?",
+      "explanation": "Cách hỏi lịch sự khi muốn mặc thử đồ với 'Can I try on ...?'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "This large size is much more comfortable than the medium.",
+      "explanation": "Câu dùng so sánh hơn với tính từ dài 'much more comfortable than'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chiếc áo khoác này đắt hơn chiếc áo sơ mi kia.",
+      "words": ["expensive", "jacket", "than", "shirt.", "This", "more", "is", "that"],
+      "answer": "This jacket is more expensive than that shirt.",
+      "explanation": "Cấu trúc so sánh hơn với tính từ dài: S + be + more + adj + than + N."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Đây là cửa hàng rẻ nhất trong thị trấn.",
+      "words": ["shop", "in", "cheapest", "is", "the", "town.", "This"],
+      "answer": "This is the cheapest shop in town.",
+      "explanation": "So sánh nhất với tính từ ngắn: This is + the + adj-est + danh từ + in town."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chợ không yên tĩnh bằng trung tâm mua sắm.",
+      "words": ["as", "shopping", "The", "not", "is", "quiet", "as", "market", "the", "centre."],
+      "answer": "The market is not as quiet as the shopping centre.",
+      "explanation": "Cấu trúc so sánh không bằng: S1 + be + not as + adj + as + S2."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi có thể thanh toán bằng thẻ tín dụng không?",
+      "words": ["credit", "by", "I", "pay", "card?", "Can"],
+      "answer": "Can I pay by credit card?",
+      "explanation": "Câu hỏi lịch sự khi thanh toán: 'Can I pay by credit card?'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Đôi giày này thoải mái hơn đôi giày cũ của tôi.",
+      "answer": "These shoes are more comfortable than my old shoes.",
+      "accept": [
+        "These shoes are more comfortable than my old shoes.",
+        "These shoes are more comfortable than my old ones."
+      ],
+      "explanation": "So sánh hơn của 'comfortable' là 'more comfortable than'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bạn có cỡ lớn hơn không?",
+      "answer": "Do you have a larger size?",
+      "accept": [
+        "Do you have a larger size?",
+        "Do you have a bigger size?"
+      ],
+      "explanation": "Khi hỏi cỡ lớn hơn ở cửa hàng, dùng 'Do you have a larger/bigger size?'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Chiếc túi này là món hời tốt nhất trong ngày.",
+      "answer": "This bag is the best bargain of the day.",
+      "accept": [
+        "This bag is the best bargain of the day.",
+        "This bag's the best bargain of the day."
+      ],
+      "explanation": "So sánh nhất của 'good' là 'the best', 'món hời' là 'bargain'."
+    }
+  ]
+}

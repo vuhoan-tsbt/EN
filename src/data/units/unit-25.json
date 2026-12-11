@@ -1,0 +1,748 @@
+{
+  "id": 25,
+  "level": "B1",
+  "title": "Work and careers",
+  "titleVi": "Công việc & sự nghiệp",
+  "objectives": [
+    "Sử dụng từ vựng B1 về đơn xin việc, phỏng vấn, kỹ năng nơi làm việc và định hướng sự nghiệp",
+    "Phân biệt và sử dụng chính xác danh động từ (V-ing) và động từ nguyên mẫu có 'to' (to + V)",
+    "Sử dụng cấu trúc động từ / tính từ + giới từ + V-ing trong giao tiếp công việc",
+    "Đọc hiểu câu chuyện phát triển sự nghiệp và nghe hiểu cuộc hội thoại chuẩn bị phỏng vấn",
+    "Viết một đoạn văn khoảng 110–140 từ về công việc mơ ước và kế hoạch sự nghiệp của bản thân"
+  ],
+  "vocabulary": [
+    {
+      "word": "application",
+      "ipa": "/ˌæplɪˈkeɪʃn/",
+      "pos": "noun",
+      "meaning": "đơn xin việc, hồ sơ ứng tuyển",
+      "example": "She sent her job application before the Friday deadline.",
+      "exampleVi": "Cô ấy đã gửi đơn xin việc trước hạn chót ngày thứ Sáu."
+    },
+    {
+      "word": "apply for",
+      "ipa": "/əˈplaɪ fɔː/",
+      "pos": "phrasal verb",
+      "meaning": "nộp đơn xin (việc làm, học bổng)",
+      "example": "I am planning to apply for a marketing position next month.",
+      "exampleVi": "Tôi đang dự định nộp đơn xin vị trí tiếp thị vào tháng tới."
+    },
+    {
+      "word": "CV",
+      "ipa": "/ˌsiː ˈviː/",
+      "pos": "noun",
+      "meaning": "sơ yếu lý lịch (tóm tắt học vấn và kinh nghiệm)",
+      "example": "Remember to check your CV carefully for spelling mistakes.",
+      "exampleVi": "Hãy nhớ kiểm tra CV của bạn cẩn thận để tránh lỗi chính tả."
+    },
+    {
+      "word": "candidate",
+      "ipa": "/ˈkændɪdət/",
+      "pos": "noun",
+      "meaning": "ứng viên",
+      "example": "Over fifty candidates applied for the same role.",
+      "exampleVi": "Hơn năm mươi ứng viên đã nộp đơn cho cùng một vị trí."
+    },
+    {
+      "word": "interview",
+      "ipa": "/ˈɪntəvjuː/",
+      "pos": "noun",
+      "meaning": "buổi phỏng vấn",
+      "example": "He felt nervous before his first job interview.",
+      "exampleVi": "Anh ấy cảm thấy lo lắng trước buổi phỏng vấn xin việc đầu tiên."
+    },
+    {
+      "word": "employer",
+      "ipa": "/ɪmˈplɔɪə/",
+      "pos": "noun",
+      "meaning": "nhà tuyển dụng, chủ lao động",
+      "example": "A good employer always listens to staff feedback.",
+      "exampleVi": "Một nhà tuyển dụng tốt luôn lắng nghe phản hồi của nhân viên."
+    },
+    {
+      "word": "employee",
+      "ipa": "/ɪmˈplɔɪiː/",
+      "pos": "noun",
+      "meaning": "nhân viên, người lao động",
+      "example": "The company has more than two hundred employees in Vietnam.",
+      "exampleVi": "Công ty có hơn hai trăm nhân viên tại Việt Nam."
+    },
+    {
+      "word": "colleague",
+      "ipa": "/ˈkɒliːɡ/",
+      "pos": "noun",
+      "meaning": "đồng nghiệp",
+      "example": "I enjoy having lunch with my colleagues every day.",
+      "exampleVi": "Tôi thích ăn trưa cùng các đồng nghiệp mỗi ngày."
+    },
+    {
+      "word": "qualification",
+      "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "pos": "noun",
+      "meaning": "bằng cấp, trình độ chuyên môn",
+      "example": "You need a teaching qualification to work at this school.",
+      "exampleVi": "Bạn cần có bằng cấp sư phạm để làm việc tại ngôi trường này."
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pos": "noun",
+      "meaning": "kinh nghiệm làm việc",
+      "example": "She has three years of experience in customer service.",
+      "exampleVi": "Cô ấy có ba năm kinh nghiệm trong lĩnh vực chăm sóc khách hàng."
+    },
+    {
+      "word": "salary",
+      "ipa": "/ˈsæləri/",
+      "pos": "noun",
+      "meaning": "tiền lương (theo tháng hoặc năm)",
+      "example": "They offered him a much higher salary at the new bank.",
+      "exampleVi": "Họ đề nghị mức lương cao hơn nhiều cho anh ấy tại ngân hàng mới."
+    },
+    {
+      "word": "promotion",
+      "ipa": "/prəˈməʊʃn/",
+      "pos": "noun",
+      "meaning": "sự thăng chức",
+      "example": "After two years of hard work, Linh finally got a promotion.",
+      "exampleVi": "Sau hai năm làm việc chăm chỉ, Linh cuối cùng cũng được thăng chức."
+    },
+    {
+      "word": "career",
+      "ipa": "/kəˈrɪə/",
+      "pos": "noun",
+      "meaning": "sự nghiệp",
+      "example": "He wants to build a long career in software engineering.",
+      "exampleVi": "Anh ấy muốn xây dựng một sự nghiệp lâu dài trong ngành kỹ thuật phần mềm."
+    },
+    {
+      "word": "full-time",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "pos": "adjective",
+      "meaning": "toàn thời gian",
+      "example": "She is looking for a full-time job after graduation.",
+      "exampleVi": "Cô ấy đang tìm một công việc toàn thời gian sau khi tốt nghiệp."
+    },
+    {
+      "word": "part-time",
+      "ipa": "/ˌpɑːt ˈtaɪm/",
+      "pos": "adjective",
+      "meaning": "bán thời gian",
+      "example": "Many university students work part-time in cafés.",
+      "exampleVi": "Nhiều sinh viên đại học làm việc bán thời gian tại các quán cà phê."
+    },
+    {
+      "word": "temporary",
+      "ipa": "/ˈtemprəri/",
+      "pos": "adjective",
+      "meaning": "tạm thời, thời vụ",
+      "example": "It is only a temporary contract for six months.",
+      "exampleVi": "Đó chỉ là hợp đồng tạm thời trong sáu tháng."
+    },
+    {
+      "word": "permanent",
+      "ipa": "/ˈpɜːmənənt/",
+      "pos": "adjective",
+      "meaning": "lâu dài, chính thức",
+      "example": "He hopes to get a permanent position next year.",
+      "exampleVi": "Anh ấy hy vọng sẽ có được một vị trí chính thức vào năm tới."
+    },
+    {
+      "word": "self-employed",
+      "ipa": "/ˌself ɪmˈplɔɪd/",
+      "pos": "adjective",
+      "meaning": "tự kinh doanh, làm việc tự do",
+      "example": "My uncle is self-employed and runs his own design studio.",
+      "exampleVi": "Chú tôi làm việc tự do và điều hành xưởng thiết kế riêng."
+    },
+    {
+      "word": "unemployed",
+      "ipa": "/ˌʌnɪmˈplɔɪd/",
+      "pos": "adjective",
+      "meaning": "thất nghiệp",
+      "example": "He was unemployed for four months before finding this role.",
+      "exampleVi": "Anh ấy đã thất nghiệp bốn tháng trước khi tìm được vị trí này."
+    },
+    {
+      "word": "resign",
+      "ipa": "/rɪˈzaɪn/",
+      "pos": "verb",
+      "meaning": "từ chức, xin nghỉ việc",
+      "example": "She decided to resign because the commute was too long.",
+      "exampleVi": "Cô ấy quyết định xin nghỉ việc vì quãng đường đi làm quá xa."
+    },
+    {
+      "word": "retire",
+      "ipa": "/rɪˈtaɪə/",
+      "pos": "verb",
+      "meaning": "nghỉ hưu",
+      "example": "My father plans to retire at the age of sixty.",
+      "exampleVi": "Bố tôi dự định nghỉ hưu ở tuổi sáu mươi."
+    },
+    {
+      "word": "hire",
+      "ipa": "/ˈhaɪə/",
+      "pos": "verb",
+      "meaning": "thuê, tuyển dụng",
+      "example": "The studio is going to hire two junior photographers.",
+      "exampleVi": "Xưởng ảnh sắp tuyển dụng hai nhiếp ảnh gia mới vào nghề."
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "pos": "noun",
+      "meaning": "kỹ năng",
+      "example": "Good communication skills are essential in any office.",
+      "exampleVi": "Kỹ năng giao tiếp tốt là điều thiết yếu ở bất kỳ văn phòng nào."
+    },
+    {
+      "word": "responsibility",
+      "ipa": "/rɪˌspɒnsəˈbɪləti/",
+      "pos": "noun",
+      "meaning": "trách nhiệm",
+      "example": "Her main responsibility is managing the company website.",
+      "exampleVi": "Trách nhiệm chính của cô ấy là quản lý trang web của công ty."
+    },
+    {
+      "word": "overtime",
+      "ipa": "/ˈəʊvətaɪm/",
+      "pos": "noun",
+      "meaning": "giờ làm thêm, tăng ca",
+      "example": "We had to work overtime to finish the report.",
+      "exampleVi": "Chúng tôi đã phải làm thêm giờ để hoàn thành bản báo cáo."
+    },
+    {
+      "word": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pos": "noun",
+      "meaning": "hạn chót",
+      "example": "It is important to meet every project deadline.",
+      "exampleVi": "Việc hoàn thành đúng mọi hạn chót của dự án rất quan trọng."
+    },
+    {
+      "word": "teamwork",
+      "ipa": "/ˈtiːmwɜːk/",
+      "pos": "noun",
+      "meaning": "làm việc nhóm",
+      "example": "Employers value teamwork and a positive attitude.",
+      "exampleVi": "Các nhà tuyển dụng đánh giá cao tinh thần làm việc nhóm và thái độ tích cực."
+    },
+    {
+      "word": "in charge of",
+      "ipa": "/ɪn ˈtʃɑːdʒ əv/",
+      "pos": "phrase",
+      "meaning": "phụ trách, chịu trách nhiệm về",
+      "example": "She is in charge of training all new employees.",
+      "exampleVi": "Cô ấy phụ trách việc đào tạo tất cả nhân viên mới."
+    }
+  ],
+  "grammar": {
+    "title": "Danh động từ (V-ing) và Động từ nguyên mẫu có 'to' (to + V)",
+    "intro": "Trong tiếng Anh, khi hai động từ đứng liền nhau hoặc khi động từ đi sau tính từ, giới từ hay làm chủ ngữ, ta phải chọn dạng V-ing (gerund) hoặc to + V (infinitive). Việc dùng đúng hai dạng này giúp bạn diễn đạt kế hoạch, sở thích, mục đích và kỹ năng công việc một cách tự nhiên ở trình độ B1.",
+    "sections": [
+      {
+        "heading": "1. Danh động từ (Gerund: V-ing)",
+        "explanation": "Ta dùng V-ing sau một số động từ nhất định (enjoy, finish, mind, avoid, suggest, keep, give up, practise), sau mọi giới từ (in, on, at, about, of, without, before, after, look forward to) và khi động từ đóng vai trò chủ ngữ của câu.",
+        "table": [
+          ["Trường hợp dùng V-ing", "Cấu trúc / Từ thường gặp", "Ví dụ"],
+          ["Sau một số động từ", "enjoy, finish, mind, avoid, suggest, keep, practise, give up", "I enjoy working with my colleagues."],
+          ["Sau giới từ", "interested in, good at, think about, look forward to, in charge of", "She is good at solving problems."],
+          ["Làm chủ ngữ của câu", "V-ing + động từ số ít", "Finding a permanent job takes time."]
+        ],
+        "examples": [
+          { "en": "She suggested updating my CV before Friday.", "vi": "Cô ấy gợi ý tôi cập nhật CV trước thứ Sáu." },
+          { "en": "I don't mind working overtime occasionally.", "vi": "Tôi không ngại thỉnh thoảng làm thêm giờ." },
+          { "en": "He is looking forward to starting his new career.", "vi": "Anh ấy đang mong chờ bắt đầu sự nghiệp mới của mình." },
+          { "en": "Working in a team helps you learn new skills.", "vi": "Làm việc theo nhóm giúp bạn học thêm nhiều kỹ năng mới." }
+        ]
+      },
+      {
+        "heading": "2. Động từ nguyên mẫu có 'to' (Infinitive: to + V)",
+        "explanation": "Ta dùng to + V sau nhiều động từ chỉ ý định, quyết định hoặc kế hoạch (want, decide, hope, plan, promise, offer, agree, manage, refuse, afford, learn, expect), sau các tính từ (happy, easy, difficult, important, ready) và để diễn đạt mục đích (để làm gì).",
+        "table": [
+          ["Trường hợp dùng to + V", "Cấu trúc / Từ thường gặp", "Ví dụ"],
+          ["Sau một số động từ", "want, decide, hope, plan, promise, offer, manage, refuse, learn", "He decided to resign from his job."],
+          ["Sau tính từ", "It is + adj + to + V / S + be + adj + to + V", "It is important to arrive on time."],
+          ["Chỉ mục đích", "to + V (= để làm gì)", "She took a course to improve her skills."]
+        ],
+        "examples": [
+          { "en": "We hope to hire two new employees this month.", "vi": "Chúng tôi hy vọng sẽ tuyển được hai nhân viên mới trong tháng này." },
+          { "en": "They managed to finish the project before the deadline.", "vi": "Họ đã xoay xở hoàn thành dự án trước hạn chót." },
+          { "en": "It is not easy to prepare for a difficult interview.", "vi": "Không dễ để chuẩn bị cho một buổi phỏng vấn khó." },
+          { "en": "I stayed late to check all the applications.", "vi": "Tôi ở lại muộn để kiểm tra tất cả các đơn xin việc." }
+        ]
+      },
+      {
+        "heading": "3. Dạng phủ định & Động từ đổi nghĩa khi dùng V-ing hay to + V",
+        "explanation": "Để phủ định, ta đặt 'not' ngay trước V-ing hoặc trước 'to + V' (not working, not to resign). Một số động từ như remember, stop, try có thể đi với cả hai dạng nhưng nghĩa sẽ khác nhau rõ rệt.",
+        "table": [
+          ["Động từ", "+ V-ing", "+ to + V"],
+          ["remember", "nhớ việc đã làm trong quá khứ", "nhớ phải làm việc gì đó"],
+          ["stop", "dừng hẳn việc đang làm", "dừng lại để làm việc khác"],
+          ["try", "thử một cách làm mới xem kết quả ra sao", "cố gắng, nỗ lực làm việc khó"]
+        ],
+        "examples": [
+          { "en": "He decided not to apply for the temporary role.", "vi": "Anh ấy quyết định không nộp đơn cho vị trí tạm thời đó." },
+          { "en": "Remember to bring a printed copy of your CV.", "vi": "Hãy nhớ mang theo một bản in CV của bạn." },
+          { "en": "I remember feeling nervous during my first interview.", "vi": "Tôi nhớ đã cảm thấy lo lắng trong buổi phỏng vấn đầu tiên." },
+          { "en": "She stopped working at 6 p.m. to have dinner.", "vi": "Cô ấy dừng làm việc lúc 6 giờ tối để ăn tối." }
+        ]
+      }
+    ],
+    "tips": [
+      "Trong cụm 'look forward to', từ 'to' là giới từ nên PHẢI đi với V-ing: ❌ I look forward to hear from you. → ✅ I look forward to hearing from you.",
+      "Người Việt hay dùng 'to + V' sau 'enjoy', 'suggest', 'finish', 'avoid', 'mind': ❌ I enjoy to work here. → ✅ I enjoy working here.",
+      "Khi dùng động từ làm chủ ngữ, hãy dùng V-ing chứ không dùng động từ nguyên mẫu: ❌ Get a promotion is my goal. → ✅ Getting a promotion is my goal.",
+      "Đừng nhầm vị trí của 'not' ở dạng phủ định: ❌ She decided to not resign. → ✅ She decided not to resign."
+    ]
+  },
+  "reading": {
+    "title": "From Café Shift to Marketing Manager",
+    "text": "Five years ago, Minh was a final-year university student in Ho Chi Minh City. To pay for her living costs, she worked part-time at a busy café near her campus. She did not mind waking up early, and she enjoyed talking to customers every morning. However, she dreamed of building a career in digital marketing.\n\nBefore graduating, Minh decided to prepare carefully for the job market. She spent two months taking free online courses to improve her design and writing skills. Then she asked a former teacher to check her CV. After sending out twelve applications, she felt disappointed because most employers did not reply. Still, she refused to give up. Finally, a small advertising agency invited her to an interview for a temporary six-month position.\n\nMinh remembers feeling very nervous on the morning of the interview. She arrived fifteen minutes early to avoid being late, and she practised answering common questions about teamwork and deadlines. The manager was impressed by her positive attitude and her part-time experience, so the agency agreed to hire her.\n\nAt first, learning to use new software was challenging, and Minh sometimes had to work overtime. However, her colleagues were friendly and always offered to help. She kept asking questions and gradually became good at managing social media campaigns. At the end of her temporary contract, the employer offered her a permanent full-time role with a higher salary.\n\nLast month, Minh received her first promotion. Now she is in charge of a team of four junior employees. Looking back, she believes that staying patient and continuing to learn were the keys to her success.",
+    "translation": "Năm năm trước, Minh là sinh viên năm cuối đại học ở Thành phố Hồ Chí Minh. Để trang trải chi phí sinh hoạt, cô làm việc bán thời gian tại một quán cà phê đông khách gần trường. Cô không ngại dậy sớm, và cô thích trò chuyện với khách hàng mỗi sáng. Tuy nhiên, cô mơ ước xây dựng một sự nghiệp trong ngành tiếp thị số.\n\nTrước khi tốt nghiệp, Minh quyết định chuẩn bị thật kỹ cho thị trường việc làm. Cô dành hai tháng tham gia các khóa học trực tuyến miễn phí để cải thiện kỹ năng thiết kế và viết lách. Sau đó, cô nhờ một giáo viên cũ kiểm tra CV của mình. Sau khi gửi đi mười hai đơn xin việc, cô cảm thấy thất vọng vì hầu hết các nhà tuyển dụng không phản hồi. Dù vậy, cô vẫn không chịu bỏ cuộc. Cuối cùng, một công ty quảng cáo nhỏ đã mời cô đến phỏng vấn cho một vị trí tạm thời kéo dài sáu tháng.\n\nMinh nhớ đã cảm thấy rất lo lắng vào buổi sáng đi phỏng vấn. Cô đến sớm mười lăm phút để tránh bị trễ, và cô đã luyện tập trả lời các câu hỏi phổ biến về làm việc nhóm và hạn chót. Người quản lý ấn tượng với thái độ tích cực cùng kinh nghiệm làm bán thời gian của cô, nên công ty đã đồng ý tuyển cô.\n\nBan đầu, việc học cách sử dụng phần mềm mới khá thử thách, và Minh đôi khi phải làm thêm giờ. Tuy nhiên, các đồng nghiệp của cô rất thân thiện và luôn sẵn sàng giúp đỡ. Cô liên tục đặt câu hỏi và dần trở nên giỏi trong việc quản lý các chiến dịch mạng xã hội. Khi hết hợp đồng tạm thời, nhà tuyển dụng đã đề nghị cho cô một vị trí toàn thời gian chính thức với mức lương cao hơn.\n\nTháng trước, Minh nhận được đợt thăng chức đầu tiên. Giờ đây, cô phụ trách một nhóm gồm bốn nhân viên trẻ. Nhìn lại chặng đường đã qua, cô tin rằng việc giữ sự kiên nhẫn và không ngừng học hỏi chính là chìa khóa dẫn đến thành công của mình."
+  },
+  "listening": {
+    "title": "Preparing for a Job Interview",
+    "context": "Nam sắp đi phỏng vấn xin việc toàn thời gian và xin lời khuyên từ chị gái là Linh, một quản lý nhân sự.",
+    "lines": [
+      { "speaker": "Nam", "gender": "male", "text": "Linh, do you have a minute? I got an email from a tech company! They want to interview me on Thursday." },
+      { "speaker": "Linh", "gender": "female", "text": "That's wonderful news, Nam! Is it for the full-time junior developer position?" },
+      { "speaker": "Nam", "gender": "male", "text": "Yes, it is. I'm really excited, but I'm also worried about making a bad impression." },
+      { "speaker": "Linh", "gender": "female", "text": "Don't worry. Preparing well will help you feel confident. Have you read the job description carefully?" },
+      { "speaker": "Nam", "gender": "male", "text": "Yes, I read it twice. They are looking for someone with good teamwork skills and a willingness to learn." },
+      { "speaker": "Linh", "gender": "female", "text": "Great. Employers love hearing real examples. Try to talk about your university projects and your part-time experience." },
+      { "speaker": "Nam", "gender": "male", "text": "Good idea. Should I bring a printed copy of my CV and my qualifications?" },
+      { "speaker": "Linh", "gender": "female", "text": "Definitely. Always remember to bring two copies of your CV, just in case. And avoid arriving late!" },
+      { "speaker": "Nam", "gender": "male", "text": "Of course. I plan to leave home an hour early to avoid traffic." },
+      { "speaker": "Linh", "gender": "female", "text": "Smart move. Also, expect them to ask why you want to work for their company." },
+      { "speaker": "Nam", "gender": "male", "text": "I've already checked their website. I really admire their new education app, so I'm looking forward to mentioning that." },
+      { "speaker": "Linh", "gender": "female", "text": "Perfect. What about asking questions at the end? Do you have any ready?" },
+      { "speaker": "Nam", "gender": "male", "text": "I thought about asking about the salary immediately, or is that too soon?" },
+      { "speaker": "Linh", "gender": "female", "text": "I suggest waiting until they bring it up. Instead, ask about your main responsibilities and opportunities for training." },
+      { "speaker": "Nam", "gender": "male", "text": "Thanks, Linh! I feel much more ready to face the interview now." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a paragraph (110–140 words) about your dream job and your career plans for the next five years. Use gerunds (V-ing) and infinitives (to + V).",
+    "promptVi": "Viết một đoạn văn (110–140 từ) về công việc mơ ước và kế hoạch sự nghiệp của bạn trong năm năm tới. Sử dụng danh động từ (V-ing) và động từ nguyên mẫu có 'to' (to + V).",
+    "minWords": 110,
+    "checklist": [
+      "Nêu rõ công việc mơ ước của bạn là gì và tại sao bạn thích công việc đó",
+      "Mô tả kỹ năng, bằng cấp hoặc kinh nghiệm bạn cần chuẩn bị",
+      "Sử dụng ít nhất 4 từ vựng chủ đề bài 25 (ví dụ: career, skill, experience, full-time, salary, promotion)",
+      "Sử dụng chính xác cả V-ing (enjoy, good at, look forward to...) và to + V (want, plan, hope, to + mục đích)"
+    ],
+    "usefulPhrases": [
+      "My dream job is to become ...",
+      "I enjoy working with / solving ...",
+      "I am interested in building a career in ...",
+      "To prepare for this role, I plan to ...",
+      "I hope to gain experience in ...",
+      "In five years, I look forward to being in charge of ..."
+    ],
+    "sampleAnswer": "My dream job is to become a project manager at an international technology company. I enjoy working with different colleagues and solving practical problems every day. I am also good at organising schedules and meeting tight deadlines. To prepare for this career, I plan to take a project management course this year and practise speaking English more fluently. Right now, I am working in a full-time junior role to gain real workplace experience. I do not mind working overtime occasionally because I want to learn as much as possible from my employer. In the next five years, I hope to earn a promotion and receive a higher salary. Most of all, I look forward to being in charge of my own team and leading exciting projects."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "More than forty ___ sent their CVs for the marketing job.",
+      "options": ["employers", "candidates", "deadlines", "promotions"],
+      "answer": 1,
+      "explanation": "'candidates' (ứng viên) là những người nộp CV ứng tuyển cho công việc."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My contract is only for three months, so it is a ___ job.",
+      "options": ["permanent", "full-time", "temporary", "self-employed"],
+      "answer": 2,
+      "explanation": "'temporary' nghĩa là tạm thời, thời vụ (hợp đồng chỉ kéo dài 3 tháng)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "After working hard for three years, Mai got a ___ and became team leader.",
+      "options": ["qualification", "application", "overtime", "promotion"],
+      "answer": 3,
+      "explanation": "'promotion' (sự thăng chức) phù hợp với ngữ cảnh trở thành trưởng nhóm."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "He was very unhappy with his boss, so he decided to ___ from his job.",
+      "options": ["resign", "hire", "retire", "apply"],
+      "answer": 0,
+      "explanation": "'resign' (từ chức, xin nghỉ việc) phù hợp khi không hài lòng với công việc hiện tại."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A person who works for a company and receives a salary is an ___.",
+      "options": ["employer", "employee", "interview", "experience"],
+      "answer": 1,
+      "explanation": "'employee' là nhân viên (người làm công ăn lương), còn 'employer' là chủ/nhà tuyển dụng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Lan is ___ training all the new staff in our department.",
+      "options": ["apply for", "self-employed", "in charge of", "part-time"],
+      "answer": 2,
+      "explanation": "'be in charge of + V-ing/N' nghĩa là phụ trách, chịu trách nhiệm về việc gì."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I am going to ___ for a job at a local hotel next week.",
+      "answer": "apply",
+      "accept": ["apply"],
+      "hint": "nộp đơn (đi với 'for')",
+      "explanation": "Cụm động từ 'apply for a job' nghĩa là nộp đơn xin việc."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We had to work ___ until 9 p.m. to finish the urgent report.",
+      "answer": "overtime",
+      "accept": ["overtime"],
+      "hint": "giờ làm thêm, tăng ca",
+      "explanation": "'work overtime' nghĩa là làm thêm giờ, tăng ca."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My grandfather is 65 and he is going to ___ next month.",
+      "answer": "retire",
+      "accept": ["retire"],
+      "hint": "nghỉ hưu",
+      "explanation": "'retire' nghĩa là nghỉ hưu khi đến tuổi."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Please submit your report before Friday because that is the final ___.",
+      "answer": "deadline",
+      "accept": ["deadline"],
+      "hint": "hạn chót",
+      "explanation": "'deadline' nghĩa là hạn chót phải hoàn thành công việc."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I really enjoy ___ with creative people in this office.",
+      "options": ["work", "to work", "working", "worked"],
+      "answer": 2,
+      "explanation": "Sau động từ 'enjoy' luôn dùng danh động từ (V-ing): enjoy working."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She decided ___ for the permanent position in Da Nang.",
+      "options": ["to apply", "applying", "apply", "applied"],
+      "answer": 0,
+      "explanation": "Sau động từ 'decide' luôn dùng động từ nguyên mẫu có 'to': decide to apply."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We are looking forward to ___ you at the interview on Monday.",
+      "options": ["meet", "met", "to meet", "meeting"],
+      "answer": 3,
+      "explanation": "Trong 'look forward to', 'to' là giới từ nên động từ theo sau phải ở dạng V-ing: meeting."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "It is very important ___ polite during a job interview.",
+      "options": ["being", "to be", "be", "been"],
+      "answer": 1,
+      "explanation": "Sau cấu trúc 'It is + tính từ' ta dùng 'to + V': It is important to be polite."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My manager suggested ___ a short meeting before the deadline.",
+      "options": ["to have", "have", "having", "had"],
+      "answer": 2,
+      "explanation": "Sau 'suggest' ta dùng V-ing: suggest having."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "He took an English course ___ his communication skills.",
+      "options": ["to improve", "improving", "improve", "improved"],
+      "answer": 0,
+      "explanation": "Dùng 'to + V' (to improve) để diễn đạt mục đích (để cải thiện kỹ năng giao tiếp)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Please remember ___ your CV before you leave home!",
+      "options": ["printing", "print", "printed", "to print"],
+      "answer": 3,
+      "explanation": "'remember to do' nghĩa là nhớ phải làm một việc gì đó chưa làm."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She is very good at ___ (solve) difficult customer problems.",
+      "answer": "solving",
+      "accept": ["solving"],
+      "hint": "Sau giới từ 'at'",
+      "explanation": "Sau giới từ 'at' ta dùng V-ing: good at solving."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "They managed ___ (finish) the project two days before the deadline.",
+      "answer": "to finish",
+      "accept": ["to finish"],
+      "hint": "Sau động từ 'manage'",
+      "explanation": "Cấu trúc 'manage + to + V' nghĩa là xoay xở thành công làm việc gì."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ (find) a well-paid job takes patience and good preparation.",
+      "answer": "Finding",
+      "accept": ["Finding"],
+      "hint": "Động từ làm chủ ngữ",
+      "explanation": "Khi động từ làm chủ ngữ của câu, ta dùng danh động từ (V-ing): Finding."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "He doesn't mind ___ (work) on Saturdays if he gets Monday off.",
+      "answer": "working",
+      "accept": ["working"],
+      "hint": "Sau động từ 'mind'",
+      "explanation": "Sau 'mind' luôn dùng V-ing: doesn't mind working."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "After thinking carefully, Linh decided ___ (not / resign) from the agency.",
+      "answer": "not to resign",
+      "accept": ["not to resign"],
+      "hint": "Phủ định của 'to + V'",
+      "explanation": "Dạng phủ định của 'decide to + V' là 'decide not to + V': decided not to resign."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did Minh work part-time at a café during university?",
+      "options": [
+        "To pay for her living costs",
+        "To meet a digital marketing manager",
+        "Because her teacher suggested it",
+        "To practise designing websites"
+      ],
+      "answer": 0,
+      "explanation": "Bài đọc nêu rõ: 'To pay for her living costs, she worked part-time at a busy café near her campus.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How did Minh improve her design and writing skills before graduating?",
+      "options": [
+        "She paid for an expensive class",
+        "She worked full-time at an agency",
+        "She took free online courses for two months",
+        "She asked her colleagues to teach her"
+      ],
+      "answer": 2,
+      "explanation": "Bài đọc viết: 'She spent two months taking free online courses to improve her design and writing skills.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did Minh feel disappointed after sending twelve applications?",
+      "options": [
+        "Her CV had many spelling mistakes",
+        "Most employers did not reply to her",
+        "The salaries were too low",
+        "She missed the application deadlines"
+      ],
+      "answer": 1,
+      "explanation": "Bài đọc nêu: 'After sending out twelve applications, she felt disappointed because most employers did not reply.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What kind of position did the advertising agency first offer Minh?",
+      "options": [
+        "A permanent full-time manager role",
+        "A part-time café job",
+        "A self-employed design contract",
+        "A temporary six-month position"
+      ],
+      "answer": 3,
+      "explanation": "Công ty quảng cáo nhỏ đã mời cô phỏng vấn cho 'a temporary six-month position'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is Minh's role now after her promotion?",
+      "options": [
+        "She manages a team of four junior employees",
+        "She works part-time while studying",
+        "She teaches online marketing courses",
+        "She runs her own advertising company"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn cuối viết: 'Now she is in charge of a team of four junior employees.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh hated waking up early for her café shifts.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: 'She did not mind waking up early, and she enjoyed talking to customers every morning.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh arrived fifteen minutes early for her interview at the advertising agency.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc ghi: 'She arrived fifteen minutes early to avoid being late'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh's colleagues at the agency were unfriendly and refused to help her.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc ghi: 'However, her colleagues were friendly and always offered to help.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "When is Nam's job interview?",
+      "options": ["On Monday", "On Tuesday", "On Thursday", "On Friday"],
+      "answer": 2,
+      "explanation": "Nam nói: 'They want to interview me on Thursday.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How many printed copies of his CV does Linh advise Nam to bring?",
+      "options": ["One copy", "Two copies", "Three copies", "None, because he emailed it"],
+      "answer": 1,
+      "explanation": "Linh khuyên: 'Always remember to bring two copies of your CV, just in case.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What does Linh suggest Nam ask about at the end of the interview?",
+      "options": [
+        "His starting salary immediately",
+        "The company's holiday rules",
+        "His main responsibilities and training opportunities",
+        "How much overtime he must work"
+      ],
+      "answer": 2,
+      "explanation": "Linh nói: 'Instead, ask about your main responsibilities and opportunities for training.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Nam is applying for a part-time junior developer position.",
+      "answer": false,
+      "explanation": "Sai. Linh hỏi 'Is it for the full-time junior developer position?' và Nam trả lời 'Yes, it is.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Nam plans to leave home an hour early so he does not get stuck in traffic.",
+      "answer": true,
+      "explanation": "Đúng. Nam nói: 'I plan to leave home an hour early to avoid traffic.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Always remember to bring two copies of your CV.",
+      "explanation": "Lưu ý cấu trúc 'remember to bring' và cụm 'two copies of your CV'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I plan to leave home an hour early to avoid traffic.",
+      "explanation": "Chú ý hai cụm 'plan to leave' và 'to avoid traffic'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I am looking forward to starting my new career.",
+      "explanation": "Nhớ dùng V-ing ('starting') sau cụm giới từ 'look forward to'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy thích làm việc với các đồng nghiệp thân thiện.",
+      "words": ["with", "enjoys", "friendly", "colleagues.", "She", "working"],
+      "answer": "She enjoys working with friendly colleagues.",
+      "explanation": "Sau 'enjoys' dùng V-ing ('working'): She enjoys working with friendly colleagues."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi đang mong chờ được gặp nhà tuyển dụng.",
+      "words": ["meeting", "to", "looking", "the", "am", "forward", "I", "employer."],
+      "answer": "I am looking forward to meeting the employer.",
+      "explanation": "Cấu trúc 'look forward to + V-ing': I am looking forward to meeting the employer."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh ấy quyết định không xin nghỉ việc trong năm nay.",
+      "words": ["not", "year.", "He", "resign", "to", "this", "decided"],
+      "answer": "He decided not to resign this year.",
+      "explanation": "Phủ định của 'decide to + V' là 'decide not to + V': He decided not to resign this year."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Việc tìm một công việc toàn thời gian cần có sự kiên nhẫn.",
+      "words": ["job", "Finding", "takes", "full-time", "patience.", "a"],
+      "answer": "Finding a full-time job takes patience.",
+      "explanation": "Danh động từ 'Finding a full-time job' làm chủ ngữ số ít đi với động từ 'takes'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi dự định nộp đơn xin việc vào tháng tới.",
+      "answer": "I plan to apply for a job next month.",
+      "accept": [
+        "I plan to apply for a job next month.",
+        "I am planning to apply for a job next month.",
+        "I'm planning to apply for a job next month."
+      ],
+      "explanation": "Dùng 'plan to + V' và cụm động từ 'apply for a job'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy không ngại làm thêm giờ để kịp hạn chót.",
+      "answer": "She does not mind working overtime to meet the deadline.",
+      "accept": [
+        "She does not mind working overtime to meet the deadline.",
+        "She doesn't mind working overtime to meet the deadline.",
+        "She does not mind working overtime to finish before the deadline.",
+        "She doesn't mind working overtime to finish before the deadline."
+      ],
+      "explanation": "Dùng 'not mind + V-ing' (working overtime) và 'to + V' chỉ mục đích (to meet the deadline)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Hãy nhớ kiểm tra CV của bạn trước buổi phỏng vấn.",
+      "answer": "Remember to check your CV before the interview.",
+      "accept": [
+        "Remember to check your CV before the interview.",
+        "Please remember to check your CV before the interview.",
+        "Remember to check your CV before the job interview."
+      ],
+      "explanation": "Dùng câu mệnh lệnh với 'Remember to + V' (nhớ phải làm gì)."
+    }
+  ]
+}

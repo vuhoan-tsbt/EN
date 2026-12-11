@@ -1,0 +1,755 @@
+{
+  "id": 12,
+  "level": "A2",
+  "title": "Travel stories",
+  "titleVi": "Chuyện du lịch",
+  "objectives": [
+    "Sử dụng thành thạo các động từ bất quy tắc phổ biến ở thì quá khứ đơn (went, took, flew, lost, bought...)",
+    "Đặt câu phủ định và câu hỏi (Yes/No và Wh-) ở thì quá khứ đơn với did / didn't",
+    "Phân biệt cách dùng did/didn't với động từ thường và was/were với động từ to be",
+    "Kể lại một chuyến du lịch và trao đổi về các sự cố thường gặp ở sân bay, khách sạn"
+  ],
+  "vocabulary": [
+    {
+      "word": "holiday",
+      "ipa": "/ˈhɒlədeɪ/",
+      "pos": "noun",
+      "meaning": "kỳ nghỉ",
+      "example": "We had a great holiday in Da Nang last summer.",
+      "exampleVi": "Chúng tôi đã có một kỳ nghỉ tuyệt vời ở Đà Nẵng mùa hè năm ngoái."
+    },
+    {
+      "word": "trip",
+      "ipa": "/trɪp/",
+      "pos": "noun",
+      "meaning": "chuyến đi",
+      "example": "How was your weekend trip to Sapa?",
+      "exampleVi": "Chuyến đi cuối tuần tới Sa Pa của bạn thế nào?"
+    },
+    {
+      "word": "journey",
+      "ipa": "/ˈdʒɜːni/",
+      "pos": "noun",
+      "meaning": "hành trình, chuyến đi dài",
+      "example": "The train journey from Hanoi to Hue took fourteen hours.",
+      "exampleVi": "Hành trình tàu hỏa từ Hà Nội đến Huế mất mười bốn tiếng."
+    },
+    {
+      "word": "flight",
+      "ipa": "/flaɪt/",
+      "pos": "noun",
+      "meaning": "chuyến bay",
+      "example": "Our flight to Singapore left at seven in the morning.",
+      "exampleVi": "Chuyến bay của chúng tôi đi Singapore cất cánh lúc bảy giờ sáng."
+    },
+    {
+      "word": "airport",
+      "ipa": "/ˈeəpɔːt/",
+      "pos": "noun",
+      "meaning": "sân bay",
+      "example": "We took a taxi to the airport two hours early.",
+      "exampleVi": "Chúng tôi đã đi taxi đến sân bay sớm hai tiếng."
+    },
+    {
+      "word": "passport",
+      "ipa": "/ˈpɑːspɔːt/",
+      "pos": "noun",
+      "meaning": "hộ chiếu",
+      "example": "Did you remember to put your passport in your bag?",
+      "exampleVi": "Bạn có nhớ bỏ hộ chiếu vào túi không?"
+    },
+    {
+      "word": "boarding pass",
+      "ipa": "/ˈbɔːdɪŋ pɑːs/",
+      "pos": "noun",
+      "meaning": "thẻ lên máy bay",
+      "example": "The officer checked my passport and boarding pass at the gate.",
+      "exampleVi": "Nhân viên đã kiểm tra hộ chiếu và thẻ lên máy bay của tôi ở cổng."
+    },
+    {
+      "word": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pos": "noun",
+      "meaning": "hành lý",
+      "example": "We didn't take much luggage on the short trip.",
+      "exampleVi": "Chúng tôi không mang nhiều hành lý trong chuyến đi ngắn."
+    },
+    {
+      "word": "suitcase",
+      "ipa": "/ˈsuːtkeɪs/",
+      "pos": "noun",
+      "meaning": "va-li",
+      "example": "The airline lost my blue suitcase at the airport.",
+      "exampleVi": "Hãng hàng không đã làm thất lạc chiếc va-li màu xanh của tôi ở sân bay."
+    },
+    {
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "pos": "noun",
+      "meaning": "vé",
+      "example": "She bought two train tickets online yesterday.",
+      "exampleVi": "Hôm qua cô ấy đã mua hai vé tàu hỏa trực tuyến."
+    },
+    {
+      "word": "hotel",
+      "ipa": "/həʊˈtel/",
+      "pos": "noun",
+      "meaning": "khách sạn",
+      "example": "We stayed at a small hotel near the beach.",
+      "exampleVi": "Chúng tôi đã ở một khách sạn nhỏ gần bãi biển."
+    },
+    {
+      "word": "reception",
+      "ipa": "/rɪˈsepʃn/",
+      "pos": "noun",
+      "meaning": "quầy lễ tân",
+      "example": "I left my room key at reception before breakfast.",
+      "exampleVi": "Tôi đã gửi chìa khóa phòng ở quầy lễ tân trước bữa sáng."
+    },
+    {
+      "word": "tourist",
+      "ipa": "/ˈtʊərɪst/",
+      "pos": "noun",
+      "meaning": "khách du lịch",
+      "example": "Many tourists visited the old town in the evening.",
+      "exampleVi": "Nhiều khách du lịch đã tham quan phố cổ vào buổi tối."
+    },
+    {
+      "word": "souvenir",
+      "ipa": "/ˌsuːvəˈnɪə/",
+      "pos": "noun",
+      "meaning": "quà lưu niệm",
+      "example": "He bought some lovely souvenirs for his family.",
+      "exampleVi": "Anh ấy đã mua vài món quà lưu niệm dễ thương cho gia đình."
+    },
+    {
+      "word": "ferry",
+      "ipa": "/ˈferi/",
+      "pos": "noun",
+      "meaning": "phà",
+      "example": "We took a ferry to the island on Tuesday morning.",
+      "exampleVi": "Chúng tôi đã đi phà ra đảo vào sáng thứ Ba."
+    },
+    {
+      "word": "coach",
+      "ipa": "/kəʊtʃ/",
+      "pos": "noun",
+      "meaning": "xe khách đường dài",
+      "example": "They travelled to Da Lat by night coach.",
+      "exampleVi": "Họ đã đi Đà Lạt bằng xe khách giường nằm ban đêm."
+    },
+    {
+      "word": "book",
+      "ipa": "/bʊk/",
+      "pos": "verb",
+      "meaning": "đặt trước (vé, phòng)",
+      "example": "Did you book the hotel room last week?",
+      "exampleVi": "Tuần trước bạn đã đặt phòng khách sạn chưa?"
+    },
+    {
+      "word": "pack",
+      "ipa": "/pæk/",
+      "pos": "verb",
+      "meaning": "đóng gói hành lý",
+      "example": "I packed my suitcase on Friday night.",
+      "exampleVi": "Tôi đã đóng gói va-li vào tối thứ Sáu."
+    },
+    {
+      "word": "check in",
+      "ipa": "/tʃek ɪn/",
+      "pos": "phrasal verb",
+      "meaning": "làm thủ tục nhận phòng / lên máy bay",
+      "example": "We checked in at the hotel at three o'clock.",
+      "exampleVi": "Chúng tôi đã làm thủ tục nhận phòng khách sạn lúc ba giờ."
+    },
+    {
+      "word": "take off",
+      "ipa": "/teɪk ɒf/",
+      "pos": "phrasal verb",
+      "meaning": "cất cánh",
+      "example": "The plane took off thirty minutes late.",
+      "exampleVi": "Máy bay đã cất cánh trễ ba mươi phút."
+    },
+    {
+      "word": "land",
+      "ipa": "/lænd/",
+      "pos": "verb",
+      "meaning": "hạ cánh",
+      "example": "Our plane landed in Bangkok at half past nine.",
+      "exampleVi": "Máy bay của chúng tôi đã hạ cánh ở Băng Cốc lúc chín giờ rưỡi."
+    },
+    {
+      "word": "miss",
+      "ipa": "/mɪs/",
+      "pos": "verb",
+      "meaning": "lỡ (chuyến bay, xe buýt...)",
+      "example": "Because of heavy traffic, he missed his train.",
+      "exampleVi": "Vì giao thông đông đúc, anh ấy đã lỡ chuyến tàu."
+    },
+    {
+      "word": "lose",
+      "ipa": "/luːz/",
+      "pos": "verb",
+      "meaning": "làm mất",
+      "example": "She lost her sunglasses on the beach.",
+      "exampleVi": "Cô ấy đã làm mất kính râm trên bãi biển."
+    },
+    {
+      "word": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "noun",
+      "meaning": "sự chậm trễ, sự hoãn chuyến",
+      "example": "There was a two-hour delay because of the storm.",
+      "exampleVi": "Đã có sự chậm trễ kéo dài hai tiếng vì cơn bão."
+    },
+    {
+      "word": "delayed",
+      "ipa": "/dɪˈleɪd/",
+      "pos": "adjective",
+      "meaning": "bị hoãn, bị trễ",
+      "example": "Our flight was delayed, so we waited at the airport.",
+      "exampleVi": "Chuyến bay của chúng tôi bị hoãn nên chúng tôi đã đợi ở sân bay."
+    },
+    {
+      "word": "cancelled",
+      "ipa": "/ˈkænsəld/",
+      "pos": "adjective",
+      "meaning": "bị hủy",
+      "example": "The ferry was cancelled because of strong winds.",
+      "exampleVi": "Chuyến phà đã bị hủy vì gió lớn."
+    },
+    {
+      "word": "abroad",
+      "ipa": "/əˈbrɔːd/",
+      "pos": "adverb",
+      "meaning": "ở nước ngoài, ra nước ngoài",
+      "example": "My sister went abroad for the first time last year.",
+      "exampleVi": "Chị gái tôi đã ra nước ngoài lần đầu tiên vào năm ngoái."
+    },
+    {
+      "word": "sightseeing",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "pos": "noun",
+      "meaning": "việc tham quan, ngắm cảnh",
+      "example": "We went sightseeing around the city on Monday.",
+      "exampleVi": "Chúng tôi đã đi tham quan quanh thành phố vào thứ Hai."
+    }
+  ],
+  "grammar": {
+    "title": "Thì quá khứ đơn: Động từ bất quy tắc, Phủ định & Nghi vấn (did / didn't)",
+    "intro": "Nhiều động từ thông dụng trong tiếng Anh là động từ bất quy tắc — chúng không thêm -ed ở thì quá khứ đơn mà biến đổi sang một dạng riêng. Trong bài này, bạn sẽ học các động từ bất quy tắc phổ biến khi kể chuyện du lịch, cùng cách đặt câu phủ định và câu hỏi với trợ động từ did / didn't.",
+    "sections": [
+      {
+        "heading": "1. Động từ bất quy tắc (Irregular verbs)",
+        "explanation": "Động từ bất quy tắc có dạng quá khứ đơn (cột V2) riêng và dùng giống nhau cho tất cả các chủ ngữ (I, you, he, she, it, we, they). Bạn cần học thuộc các động từ bất quy tắc hay gặp nhất dưới đây.",
+        "table": [
+          ["Nguyên mẫu (V1)", "Quá khứ đơn (V2)", "Nghĩa", "Ví dụ"],
+          ["go", "went", "đi", "We went to Phu Quoc last month."],
+          ["take", "took", "đi (phương tiện), chụp ảnh, mất (thời gian)", "She took a taxi to the hotel."],
+          ["fly", "flew", "bay", "They flew to Bangkok on Sunday."],
+          ["have", "had", "có, ăn", "We had a wonderful holiday."],
+          ["buy", "bought", "mua", "I bought a souvenir for my mum."],
+          ["see", "saw", "thấy, xem", "He saw many tourists at the temple."],
+          ["eat", "ate", "ăn", "We ate fresh seafood by the sea."],
+          ["leave", "left", "rời đi, để quên", "The flight left at 8 a.m."],
+          ["lose", "lost", "làm mất", "I lost my suitcase at the airport."],
+          ["find", "found", "tìm thấy", "The staff found my bag the next day."],
+          ["get", "got", "nhận được, đến", "We got to the hotel at midnight."],
+          ["spend", "spent", "dành (thời gian), tiêu (tiền)", "They spent five days in Japan."]
+        ],
+        "examples": [
+          { "en": "We flew to Thailand and stayed in a lovely hotel.", "vi": "Chúng tôi đã bay sang Thái Lan và ở một khách sạn dễ thương." },
+          { "en": "He left his passport at home and missed his flight.", "vi": "Anh ấy để quên hộ chiếu ở nhà và bị lỡ chuyến bay." },
+          { "en": "I bought some gifts and ate local street food.", "vi": "Tôi đã mua vài món quà và ăn đồ ăn đường phố địa phương." }
+        ]
+      },
+      {
+        "heading": "2. Thể phủ định với didn't",
+        "explanation": "Để nói một việc KHÔNG xảy ra trong quá khứ (với cả động từ có quy tắc và bất quy tắc), ta dùng did not (viết tắt: didn't) + động từ NGUYÊN MẪU (V1). Không chia động từ chính sau didn't.",
+        "table": [
+          ["Chủ ngữ", "Trợ động từ phủ định", "Động từ nguyên mẫu (V1)", "Ví dụ"],
+          ["I / You / He / She / It / We / They", "did not (didn't)", "go / stay / buy / take", "I didn't go abroad last year."]
+        ],
+        "examples": [
+          { "en": "We didn't book a tour; we travelled by ourselves.", "vi": "Chúng tôi không đặt tour; chúng tôi tự đi du lịch." },
+          { "en": "She didn't lose her passport, she lost her boarding pass.", "vi": "Cô ấy không làm mất hộ chiếu, cô ấy làm mất thẻ lên máy bay." },
+          { "en": "They didn't take the ferry because of the rain.", "vi": "Họ đã không đi phà vì trời mưa." }
+        ]
+      },
+      {
+        "heading": "3. Câu hỏi Yes/No với Did",
+        "explanation": "Để đặt câu hỏi Có/Không ở quá khứ đơn cho động từ thường, đặt Did lên đầu câu và giữ động từ chính ở dạng NGUYÊN MẪU (V1). Trả lời ngắn dùng did hoặc didn't.",
+        "table": [
+          ["Câu hỏi", "Trả lời Có", "Trả lời Không"],
+          ["Did + S + V1 ...?", "Yes, S + did.", "No, S + didn't."]
+        ],
+        "examples": [
+          { "en": "Did you enjoy your trip to Hue? — Yes, I did.", "vi": "Bạn có thích chuyến đi Huế không? — Có, mình rất thích." },
+          { "en": "Did the plane take off on time? — No, it didn't.", "vi": "Máy bay có cất cánh đúng giờ không? — Không, nó không đúng giờ." },
+          { "en": "Did they stay at a hotel near the airport? — Yes, they did.", "vi": "Họ có ở khách sạn gần sân bay không? — Có." }
+        ]
+      },
+      {
+        "heading": "4. Câu hỏi có từ để hỏi (Wh- questions)",
+        "explanation": "Đặt từ để hỏi (Where, When, What, Who, How, Why...) trước did, sau đó đến chủ ngữ và động từ nguyên mẫu (V1). Lưu ý: không dùng did khi câu hỏi dùng động từ to be (was/were).",
+        "table": [
+          ["Từ để hỏi", "did", "Chủ ngữ", "Động từ nguyên mẫu (V1)"],
+          ["Where", "did", "you", "go on holiday?"],
+          ["When", "did", "the flight", "land?"],
+          ["What", "did", "she", "buy at the market?"],
+          ["How", "did", "they", "get to the island?"]
+        ],
+        "examples": [
+          { "en": "Where did you stay in Da Nang?", "vi": "Bạn đã ở đâu tại Đà Nẵng?" },
+          { "en": "How long did the journey take?", "vi": "Hành trình mất bao lâu?" },
+          { "en": "Why did he miss the coach?", "vi": "Tại sao anh ấy bị lỡ xe khách?" }
+        ]
+      }
+    ],
+    "tips": [
+      "Lỗi sai phổ biến nhất: vẫn chia động từ ở quá khứ sau did / didn't: ❌ I didn't went / Did you saw...? → ✅ I didn't go / Did you see...?",
+      "Không dùng did với động từ to be: ❌ Did you be tired? / I didn't be there → ✅ Were you tired? / I wasn't there.",
+      "Phân biệt miss và lose: dùng miss cho phương tiện (miss a flight / train / bus), dùng lose cho đồ vật (lose a passport / suitcase).",
+      "Danh từ luggage là danh từ không đếm được, không thêm -s: ❌ two luggages → ✅ two suitcases hoặc a lot of luggage."
+    ]
+  },
+  "reading": {
+    "title": "A Crazy Trip to Phu Quoc",
+    "text": "Last month, my friend Khoa and I went on a four-day holiday to Phu Quoc Island. We booked our flights and a small hotel near the beach two months before the trip, and we packed our suitcases carefully.\n\nHowever, our journey did not start well. On Friday afternoon, we arrived at the airport early and checked in without any problems. Then we heard an announcement: our flight was delayed for three hours because of bad weather. The plane finally took off at nine o'clock and landed at ten.\n\nWhen we got to the luggage area, Khoa found his bag quickly, but my suitcase was not there! I went to the airline desk and filled in a form. We took a taxi to our hotel and checked in at midnight. I was tired and I didn't have any clean clothes for the next morning, so I bought two T-shirts at a shop near the hotel.\n\nLuckily, the next afternoon, the hotel reception called my room. The airline found my suitcase and sent it to our hotel! After that, we had an amazing time. We went sightseeing, took a ferry to a quiet island, ate delicious fresh seafood, and bought souvenirs for our families. We didn't want to leave!",
+    "translation": "Tháng trước, bạn tôi là Khoa và tôi đã có một kỳ nghỉ bốn ngày đến đảo Phú Quốc. Chúng tôi đã đặt vé máy bay và một khách sạn nhỏ gần bãi biển từ hai tháng trước chuyến đi, và đóng gói va-li rất cẩn thận.\n\nTuy nhiên, hành trình của chúng tôi đã không bắt đầu suôn sẻ. Vào chiều thứ Sáu, chúng tôi đến sân bay sớm và làm thủ tục mà không gặp vấn đề gì. Sau đó chúng tôi nghe một thông báo: chuyến bay của chúng tôi bị hoãn ba tiếng vì thời tiết xấu. Cuối cùng máy bay cũng cất cánh lúc chín giờ và hạ cánh lúc mười giờ.\n\nKhi chúng tôi ra khu vực lấy hành lý, Khoa tìm thấy túi của cậu ấy rất nhanh, nhưng va-li của tôi không có ở đó! Tôi đến quầy của hãng hàng không và điền vào một tờ khai. Chúng tôi bắt taxi về khách sạn và nhận phòng lúc nửa đêm. Tôi rất mệt và không có quần áo sạch cho sáng hôm sau, nên tôi đã mua hai chiếc áo phông ở một cửa hàng gần khách sạn.\n\nMay mắn thay, chiều hôm sau quầy lễ tân khách sạn gọi lên phòng tôi. Hãng hàng không đã tìm thấy va-li của tôi và gửi tới khách sạn! Sau đó, chúng tôi đã có một khoảng thời gian tuyệt vời. Chúng tôi đi tham quan, đi phà ra một hòn đảo yên tĩnh, ăn hải sản tươi ngon và mua quà lưu niệm cho gia đình. Chúng tôi chẳng muốn rời đi chút nào!"
+  },
+  "listening": {
+    "title": "Back from Thailand",
+    "context": "Lan hỏi thăm David về chuyến du lịch Thái Lan tuần trước và những rắc rối ở sân bay.",
+    "lines": [
+      { "speaker": "Lan", "gender": "female", "text": "Welcome back, David! Did you have a good holiday in Thailand?" },
+      { "speaker": "David", "gender": "male", "text": "Thanks, Lan! Yes, I did. It was my first time abroad, and I loved it." },
+      { "speaker": "Lan", "gender": "female", "text": "Where did you go? Did you only stay in Bangkok?" },
+      { "speaker": "David", "gender": "male", "text": "No, I didn't. I spent three days in Bangkok and four days in Chiang Mai." },
+      { "speaker": "Lan", "gender": "female", "text": "How did you travel from Bangkok to Chiang Mai? Did you take a coach?" },
+      { "speaker": "David", "gender": "male", "text": "I wanted to take the night train, but I didn't book early, so there were no tickets. In the end, I flew there." },
+      { "speaker": "Lan", "gender": "female", "text": "Oh, that's fast! Did everything go smoothly?" },
+      { "speaker": "David", "gender": "male", "text": "Almost! On the way home, my flight was delayed for two hours, so I waited at the airport for a long time." },
+      { "speaker": "Lan", "gender": "female", "text": "Oh no! Did you miss your bus from the airport too?" },
+      { "speaker": "David", "gender": "male", "text": "Yes, I did! I took a taxi home instead." },
+      { "speaker": "Lan", "gender": "female", "text": "What a long journey! What did you enjoy most about the trip?" },
+      { "speaker": "David", "gender": "male", "text": "Definitely the food and the temples. I went sightseeing every morning and ate amazing street food every night." },
+      { "speaker": "Lan", "gender": "female", "text": "Did you buy any souvenirs?" },
+      { "speaker": "David", "gender": "male", "text": "Yes! I bought some Thai tea and a small elephant keyring. Actually, I got a bag of tea for you too!" },
+      { "speaker": "Lan", "gender": "female", "text": "Really? Thank you so much, David!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short travel story about a holiday or trip you took in the past. Mention where you went, how you travelled, what you did, and one problem you had (or something you didn't do).",
+    "promptVi": "Viết một câu chuyện du lịch ngắn về một kỳ nghỉ hoặc chuyến đi bạn từng trải qua. Nêu rõ bạn đã đi đâu, đi bằng phương tiện gì, làm những gì và một rắc rối bạn gặp phải (hoặc một việc bạn đã không làm).",
+    "minWords": 75,
+    "checklist": [
+      "Nêu địa điểm, thời gian và người đi cùng",
+      "Dùng ít nhất 4 động từ bất quy tắc ở quá khứ đơn (went, took, flew, ate, bought, saw, had...)",
+      "Dùng ít nhất 1 câu phủ định với didn't",
+      "Sử dụng từ vựng chủ đề du lịch (flight, hotel, suitcase, sightseeing, souvenirs...)"
+    ],
+    "usefulPhrases": [
+      "Last summer / Last year, I went to ...",
+      "We flew to ... / We took a train / coach to ...",
+      "We booked a hotel near ...",
+      "Unfortunately, our flight was delayed / I lost ...",
+      "We didn't have time to ...",
+      "We went sightseeing and ate ...",
+      "I bought some souvenirs for ..."
+    ],
+    "sampleAnswer": "Last summer, I went to Da Nang with my family for three days. We flew from Hanoi on Friday morning, and the flight took about one hour. We booked a nice hotel near My Khe Beach and checked in at noon. Unfortunately, it rained heavily on the first afternoon, so we didn't go to the beach. Instead, we took a taxi to the city centre, visited a museum, and ate delicious local noodles. On Saturday, the weather was sunny. We went sightseeing at Marble Mountains, swam in the sea, and bought some souvenirs for our friends. We had a wonderful trip!"
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You need to show your ___ when you travel to another country.",
+      "options": ["souvenir", "passport", "reception", "ferry"],
+      "answer": 1,
+      "explanation": "passport (hộ chiếu) là giấy tờ bắt buộc khi đi du lịch nước ngoài."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The plane ___ at 6:30 a.m. and landed two hours later.",
+      "options": ["checked in", "booked", "took off", "packed"],
+      "answer": 2,
+      "explanation": "take off (quá khứ: took off) có nghĩa là cất cánh, trái nghĩa với land (hạ cánh)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Because of the storm, the ferry did not run at all. It was ___.",
+      "options": ["cancelled", "abroad", "packed", "booked"],
+      "answer": 0,
+      "explanation": "cancelled (bị hủy) diễn tả chuyến phà không chạy nữa do bão."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "When you arrive at a hotel, you go to ___ to get your room key.",
+      "options": ["boarding pass", "luggage", "sightseeing", "reception"],
+      "answer": 3,
+      "explanation": "reception là quầy lễ tân, nơi khách làm thủ tục và nhận chìa khóa phòng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I got stuck in traffic and ___ my flight to Ho Chi Minh City.",
+      "options": ["lost", "missed", "delayed", "landed"],
+      "answer": 1,
+      "explanation": "Dùng miss (missed) với phương tiện giao thông: miss a flight (lỡ chuyến bay)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "She bought some postcards and keyrings as ___ for her friends.",
+      "options": ["tourists", "tickets", "souvenirs", "suitcases"],
+      "answer": 2,
+      "explanation": "souvenirs là quà lưu niệm mua trong chuyến du lịch để tặng người thân, bạn bè."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We didn't fly to the island; we took a ___ across the sea.",
+      "answer": "ferry",
+      "accept": ["ferry", "boat"],
+      "hint": "phà",
+      "explanation": "ferry (phà) là phương tiện chở người và xe qua biển/sông ra đảo."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My flight was ___ for two hours, so I read a book at the airport.",
+      "answer": "delayed",
+      "accept": ["delayed"],
+      "hint": "bị hoãn, bị trễ",
+      "explanation": "delayed (bị hoãn) dùng khi chuyến bay cất cánh muộn hơn lịch trình."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I ___ my suitcase last night so I was ready early this morning.",
+      "answer": "packed",
+      "accept": ["packed"],
+      "hint": "đã đóng gói (quá khứ của pack)",
+      "explanation": "pack a suitcase (đóng gói va-li), chia quá khứ đơn là packed."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Last year was my first time travelling ___ — I visited Japan.",
+      "answer": "abroad",
+      "accept": ["abroad"],
+      "hint": "ra nước ngoài",
+      "explanation": "travel abroad có nghĩa là đi du lịch nước ngoài."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Last summer, we ___ to Singapore for five days.",
+      "options": ["fly", "flew", "flied", "flying"],
+      "answer": 1,
+      "explanation": "fly là động từ bất quy tắc, dạng quá khứ đơn là flew."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I ___ my boarding pass in my coat pocket.",
+      "options": ["finded", "find", "found", "founded"],
+      "answer": 2,
+      "explanation": "find là động từ bất quy tắc, dạng quá khứ đơn là found."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We ___ to the museum because it was closed on Monday.",
+      "options": ["didn't go", "didn't went", "not went", "wasn't go"],
+      "answer": 0,
+      "explanation": "Thể phủ định quá khứ đơn: didn't + động từ nguyên mẫu (didn't go)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ you buy any souvenirs in Bangkok?",
+      "options": ["Were", "Do", "Was", "Did"],
+      "answer": 3,
+      "explanation": "Câu hỏi quá khứ đơn với động từ thường (buy) dùng trợ động từ Did."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Where ___ she stay during her holiday?",
+      "options": ["did", "was", "were", "does"],
+      "answer": 0,
+      "explanation": "Câu hỏi Wh- ở quá khứ đơn với động từ thường stay: Where + did + S + V1?"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Did they enjoy the seafood? — Yes, they ___.",
+      "options": ["enjoyed", "were", "did", "do"],
+      "answer": 2,
+      "explanation": "Câu hỏi bắt đầu bằng Did thì câu trả lời ngắn là Yes, they did."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Did you saw the old temple?",
+        "Did you see the old temple?",
+        "Were you see the old temple?",
+        "Do you saw the old temple?"
+      ],
+      "answer": 1,
+      "explanation": "Sau Did, động từ chính phải giữ ở dạng nguyên mẫu (see, không phải saw)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ your hotel room clean and comfortable?",
+      "options": ["Did", "Were", "Do", "Was"],
+      "answer": 3,
+      "explanation": "clean and comfortable là tính từ nên dùng động từ to be ở quá khứ (Was cho danh từ số ít your hotel room), không dùng Did."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She ___ (buy) two ferry tickets at the port yesterday.",
+      "answer": "bought",
+      "accept": ["bought"],
+      "hint": "quá khứ bất quy tắc của buy",
+      "explanation": "Quá khứ đơn của buy là bought."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "We ___ (not / take) a taxi; we walked to the hotel.",
+      "answer": "didn't take",
+      "accept": ["didn't take", "did not take"],
+      "hint": "didn't + V1",
+      "explanation": "Phủ định quá khứ đơn dùng didn't + động từ nguyên mẫu: didn't take."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The train ___ (leave) the station at 7:15 a.m.",
+      "answer": "left",
+      "accept": ["left"],
+      "hint": "quá khứ bất quy tắc của leave",
+      "explanation": "Quá khứ đơn của leave là left."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "What time ___ (the plane / land) last night?",
+      "answer": "did the plane land",
+      "accept": ["did the plane land"],
+      "hint": "did + chủ ngữ + động từ nguyên mẫu",
+      "explanation": "Câu hỏi quá khứ đơn: What time + did + the plane + land?"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How long was the holiday in Phu Quoc?",
+      "options": ["Two days", "Three days", "Four days", "Five days"],
+      "answer": 2,
+      "explanation": "Bài đọc nêu ngay câu đầu: 'my friend Khoa and I went on a four-day holiday to Phu Quoc Island.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why was the flight delayed for three hours?",
+      "options": [
+        "Because they arrived late.",
+        "Because of bad weather.",
+        "Because the airline lost a bag.",
+        "Because the plane had a problem."
+      ],
+      "answer": 1,
+      "explanation": "Bài đọc nêu: 'our flight was delayed for three hours because of bad weather.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did the writer buy two T-shirts near the hotel?",
+      "options": [
+        "As souvenirs for Khoa's family.",
+        "Because they were very cheap.",
+        "Because it was very cold on the island.",
+        "Because the writer didn't have any clean clothes for the next morning."
+      ],
+      "answer": 3,
+      "explanation": "Bài đọc nêu: 'I didn't have any clean clothes for the next morning, so I bought two T-shirts at a shop near the hotel.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How did the writer get the suitcase back?",
+      "options": [
+        "The airline found it and sent it to their hotel.",
+        "The writer went back to the airport the next morning.",
+        "Khoa found it in the luggage area.",
+        "The taxi driver brought it to the hotel."
+      ],
+      "answer": 0,
+      "explanation": "Bài đọc nêu: 'The airline found my suitcase and sent it to our hotel!'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer and Khoa had problems when they checked in at the airport.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói họ làm thủ tục mà không gặp vấn đề gì ('checked in without any problems')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The flight from the mainland to Phu Quoc took one hour.",
+      "answer": true,
+      "explanation": "Đúng. Máy bay cất cánh lúc 9 giờ và hạ cánh lúc 10 giờ ('took off at nine o'clock and landed at ten')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Both Khoa and the writer lost their suitcases.",
+      "answer": false,
+      "explanation": "Sai. Khoa tìm thấy túi rất nhanh, chỉ có va-li của người viết bị thất lạc."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "They took a ferry to a quiet island during their holiday.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nêu: 'We went sightseeing, took a ferry to a quiet island'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How many days did David spend in Thailand in total?",
+      "options": ["Three days", "Four days", "Seven days", "Ten days"],
+      "answer": 2,
+      "explanation": "David nói anh dành 3 ngày ở Bangkok và 4 ngày ở Chiang Mai → tổng cộng 7 ngày."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How did David travel from Bangkok to Chiang Mai?",
+      "options": ["By plane", "By night train", "By coach", "By taxi"],
+      "answer": 0,
+      "explanation": "David muốn đi tàu đêm nhưng hết vé nên cuối cùng anh đã bay ('In the end, I flew there')."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What souvenir did David buy for Lan?",
+      "options": ["An elephant keyring", "A bag of Thai tea", "A postcard", "Some street food"],
+      "answer": 1,
+      "explanation": "David nói: 'Actually, I got a bag of tea for you too!'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "This trip to Thailand was David's first time travelling abroad.",
+      "answer": true,
+      "explanation": "Đúng. David nói: 'It was my first time abroad, and I loved it.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "David took a bus from the airport when he returned home.",
+      "answer": false,
+      "explanation": "Sai. Vì chuyến bay bị hoãn nên anh lỡ xe buýt và đã đi taxi về nhà ('I took a taxi home instead')."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Did you have a good holiday in Thailand?",
+      "explanation": "Câu hỏi quá khứ đơn với Did + S + động từ nguyên mẫu (have)."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "My flight was delayed for two hours.",
+      "explanation": "Cụm từ phổ biến khi nói về sự cố sân bay: flight was delayed."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I went sightseeing every morning and ate street food.",
+      "explanation": "Hai động từ bất quy tắc ở quá khứ đơn: went (go) và ate (eat)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chúng tôi đã bay sang Thái Lan vào tháng trước.",
+      "words": ["Thailand", "We", "month.", "to", "flew", "last"],
+      "answer": "We flew to Thailand last month.",
+      "explanation": "Cấu trúc khẳng định quá khứ đơn với động từ bất quy tắc flew (quá khứ của fly)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy đã không làm mất hộ chiếu ở sân bay.",
+      "words": ["passport", "the", "lose", "didn't", "her", "She", "at", "airport."],
+      "answer": "She didn't lose her passport at the airport.",
+      "explanation": "Phủ định quá khứ đơn: She + didn't + lose (nguyên mẫu) + tân ngữ + nơi chốn."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn đã ở đâu trong kỳ nghỉ của mình?",
+      "words": ["you", "did", "Where", "your", "on", "stay", "holiday?"],
+      "answer": "Where did you stay on your holiday?",
+      "explanation": "Câu hỏi Wh- quá khứ đơn: Where + did + you + stay (nguyên mẫu) + on your holiday?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Họ có mua quà lưu niệm cho gia đình không?",
+      "words": ["buy", "for", "Did", "their", "souvenirs", "family?", "they", "any"],
+      "answer": "Did they buy any souvenirs for their family?",
+      "explanation": "Câu hỏi Yes/No quá khứ đơn: Did + they + buy + any souvenirs + for their family?"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi đã không đi phà vì trời mưa.",
+      "answer": "I didn't take the ferry because it rained.",
+      "accept": [
+        "I didn't take the ferry because it rained.",
+        "I did not take the ferry because it rained.",
+        "I didn't take a ferry because it rained.",
+        "I didn't go by ferry because it rained."
+      ],
+      "explanation": "Phủ định dùng didn't take (hoặc didn't go by); động từ rain chia quá khứ là rained."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bạn đã đến khách sạn lúc mấy giờ?",
+      "answer": "What time did you get to the hotel?",
+      "accept": [
+        "What time did you get to the hotel?",
+        "What time did you arrive at the hotel?",
+        "When did you arrive at the hotel?",
+        "When did you get to the hotel?"
+      ],
+      "explanation": "Câu hỏi quá khứ đơn: What time + did + you + get to / arrive at + the hotel?"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Anh ấy đã mua hai vé tàu hỏa hôm qua.",
+      "answer": "He bought two train tickets yesterday.",
+      "accept": [
+        "He bought two train tickets yesterday.",
+        "He bought 2 train tickets yesterday.",
+        "Yesterday, he bought two train tickets."
+      ],
+      "explanation": "Quá khứ bất quy tắc của buy là bought; vé tàu hỏa là train tickets."
+    }
+  ]
+}

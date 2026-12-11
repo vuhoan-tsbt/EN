@@ -1,0 +1,768 @@
+{
+  "id": 29,
+  "level": "B1",
+  "title": "What did they say?",
+  "titleVi": "Giao tiếp & tường thuật",
+  "objectives": [
+    "Sử dụng thành thạo từ vựng về hội thoại, tin nhắn, cuộc gọi điện thoại, phỏng vấn và tin đồn",
+    "Phân biệt và dùng đúng động từ tường thuật say, tell cùng các động từ phổ biến như explain, admit, deny, promise",
+    "Chuyển đổi câu trần thuật và câu hỏi từ lời nói trực tiếp sang câu tường thuật (lùi thì, đổi đại từ và trạng từ)",
+    "Kể lại một cuộc trò chuyện, cuộc gọi hoặc buổi phỏng vấn một cách mạch lạc và tự nhiên"
+  ],
+  "vocabulary": [
+    {
+      "word": "conversation",
+      "ipa": "/ˌkɒnvəˈseɪʃən/",
+      "pos": "noun",
+      "meaning": "cuộc trò chuyện",
+      "example": "We had a long conversation about our plans for next year.",
+      "exampleVi": "Chúng tôi đã có một cuộc trò chuyện dài về kế hoạch cho năm tới."
+    },
+    {
+      "word": "message",
+      "ipa": "/ˈmesɪdʒ/",
+      "pos": "noun",
+      "meaning": "tin nhắn, lời nhắn",
+      "example": "Can I leave a message for Mr. Brown, please?",
+      "exampleVi": "Tôi có thể để lại lời nhắn cho ông Brown được không?"
+    },
+    {
+      "word": "voicemail",
+      "ipa": "/ˈvɔɪsmeɪl/",
+      "pos": "noun",
+      "meaning": "thư thoại",
+      "example": "She didn't answer the phone, so I left her a voicemail.",
+      "exampleVi": "Cô ấy không nghe máy nên tôi đã để lại cho cô ấy một thư thoại."
+    },
+    {
+      "word": "gossip",
+      "ipa": "/ˈɡɒsɪp/",
+      "pos": "noun",
+      "meaning": "chuyện tầm phào, lời bàn tán",
+      "example": "I never listen to office gossip because it is usually untrue.",
+      "exampleVi": "Tôi không bao giờ nghe chuyện tầm phào ở văn phòng vì nó thường không đúng sự thật."
+    },
+    {
+      "word": "rumour",
+      "ipa": "/ˈruːmə/",
+      "pos": "noun",
+      "meaning": "tin đồn",
+      "example": "There is a rumour that the company is moving to a bigger office.",
+      "exampleVi": "Có tin đồn rằng công ty sắp chuyển đến một văn phòng lớn hơn."
+    },
+    {
+      "word": "interview",
+      "ipa": "/ˈɪntəvjuː/",
+      "pos": "noun",
+      "meaning": "cuộc phỏng vấn",
+      "example": "The singer gave an honest interview on the radio this morning.",
+      "exampleVi": "Ca sĩ đó đã có một cuộc phỏng vấn thẳng thắn trên đài phát thanh sáng nay."
+    },
+    {
+      "word": "journalist",
+      "ipa": "/ˈdʒɜːnəlɪst/",
+      "pos": "noun",
+      "meaning": "nhà báo",
+      "example": "A local journalist asked me several questions about our school project.",
+      "exampleVi": "Một nhà báo địa phương đã hỏi tôi vài câu về dự án của trường chúng tôi."
+    },
+    {
+      "word": "report",
+      "ipa": "/rɪˈpɔːt/",
+      "pos": "verb",
+      "meaning": "tường thuật, báo cáo",
+      "example": "The newspaper reported that the meeting had finished early.",
+      "exampleVi": "Tờ báo tường thuật rằng cuộc họp đã kết thúc sớm."
+    },
+    {
+      "word": "mention",
+      "ipa": "/ˈmenʃən/",
+      "pos": "verb",
+      "meaning": "đề cập đến",
+      "example": "Did Nam mention when he was coming back from Da Nang?",
+      "exampleVi": "Nam có đề cập khi nào cậu ấy sẽ quay lại từ Đà Nẵng không?"
+    },
+    {
+      "word": "explain",
+      "ipa": "/ɪkˈspleɪn/",
+      "pos": "verb",
+      "meaning": "giải thích",
+      "example": "He explained that he had missed the bus because of the heavy rain.",
+      "exampleVi": "Anh ấy giải thích rằng mình đã lỡ xe buýt vì trận mưa lớn."
+    },
+    {
+      "word": "admit",
+      "ipa": "/ədˈmɪt/",
+      "pos": "verb",
+      "meaning": "thừa nhận",
+      "example": "Lan admitted that she had forgotten to send the email.",
+      "exampleVi": "Lan thừa nhận rằng cô ấy đã quên gửi email."
+    },
+    {
+      "word": "deny",
+      "ipa": "/dɪˈnaɪ/",
+      "pos": "verb",
+      "meaning": "phủ nhận",
+      "example": "The manager denied that the factory was going to close.",
+      "exampleVi": "Người quản lý phủ nhận rằng nhà máy sắp đóng cửa."
+    },
+    {
+      "word": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pos": "verb",
+      "meaning": "hứa",
+      "example": "My friend promised to call me as soon as he arrived.",
+      "exampleVi": "Bạn tôi hứa sẽ gọi cho tôi ngay khi cậu ấy đến nơi."
+    },
+    {
+      "word": "complain",
+      "ipa": "/kəmˈpleɪn/",
+      "pos": "verb",
+      "meaning": "phàn nàn",
+      "example": "Several guests complained that the room was too noisy.",
+      "exampleVi": "Một số khách phàn nàn rằng căn phòng quá ồn ào."
+    },
+    {
+      "word": "whisper",
+      "ipa": "/ˈwɪspə/",
+      "pos": "verb",
+      "meaning": "thì thầm",
+      "example": "She whispered the answer to me so nobody else could hear.",
+      "exampleVi": "Cô ấy thì thầm câu trả lời cho tôi để không ai khác nghe thấy."
+    },
+    {
+      "word": "interrupt",
+      "ipa": "/ˌɪntəˈrʌpt/",
+      "pos": "verb",
+      "meaning": "ngắt lời",
+      "example": "It is rude to interrupt someone while they are speaking.",
+      "exampleVi": "Thật bất lịch sự khi ngắt lời ai đó lúc họ đang nói."
+    },
+    {
+      "word": "reply",
+      "ipa": "/rɪˈplaɪ/",
+      "pos": "verb",
+      "meaning": "trả lời, phản hồi",
+      "example": "I sent him a text an hour ago, but he hasn't replied yet.",
+      "exampleVi": "Tôi đã nhắn tin cho anh ấy một tiếng trước nhưng anh ấy vẫn chưa trả lời."
+    },
+    {
+      "word": "confirm",
+      "ipa": "/kənˈfɜːm/",
+      "pos": "verb",
+      "meaning": "xác nhận",
+      "example": "Please call the hotel to confirm our reservation.",
+      "exampleVi": "Vui lòng gọi cho khách sạn để xác nhận việc đặt phòng của chúng ta."
+    },
+    {
+      "word": "persuade",
+      "ipa": "/pəˈsweɪd/",
+      "pos": "verb",
+      "meaning": "thuyết phục",
+      "example": "After a long chat, she persuaded me to join the English club.",
+      "exampleVi": "Sau một hồi trò chuyện dài, cô ấy đã thuyết phục được tôi tham gia câu lạc bộ tiếng Anh."
+    },
+    {
+      "word": "warn",
+      "ipa": "/wɔːn/",
+      "pos": "verb",
+      "meaning": "cảnh báo",
+      "example": "The guide warned us not to walk alone after dark.",
+      "exampleVi": "Hướng dẫn viên đã cảnh báo chúng tôi không nên đi bộ một mình sau khi trời tối."
+    },
+    {
+      "word": "hang up",
+      "ipa": "/hæŋ ʌp/",
+      "pos": "phrasal verb",
+      "meaning": "cúp máy",
+      "example": "He was so angry that he hung up before I could say goodbye.",
+      "exampleVi": "Anh ấy tức giận đến mức cúp máy trước khi tôi kịp chào tạm biệt."
+    },
+    {
+      "word": "call back",
+      "ipa": "/kɔːl bæk/",
+      "pos": "phrasal verb",
+      "meaning": "gọi lại",
+      "example": "I am in a meeting right now; can I call you back in ten minutes?",
+      "exampleVi": "Hiện tại tôi đang họp; tôi gọi lại cho bạn sau mười phút nữa được không?"
+    },
+    {
+      "word": "put through",
+      "ipa": "/pʊt θruː/",
+      "pos": "phrasal verb",
+      "meaning": "nối máy (điện thoại)",
+      "example": "Hold on a moment, please. I will put you through to the sales department.",
+      "exampleVi": "Xin vui lòng chờ một lát. Tôi sẽ nối máy cho bạn đến phòng kinh doanh."
+    },
+    {
+      "word": "pass on",
+      "ipa": "/pɑːs ɒn/",
+      "pos": "phrasal verb",
+      "meaning": "chuyển lời, truyền đạt lại",
+      "example": "Could you pass on this message to Minh when you see him?",
+      "exampleVi": "Bạn có thể chuyển lời nhắn này cho Minh khi gặp cậu ấy không?"
+    },
+    {
+      "word": "signal",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "noun",
+      "meaning": "tín hiệu, sóng điện thoại",
+      "example": "Sorry, I can't hear you clearly because the signal is very weak here.",
+      "exampleVi": "Xin lỗi, tôi không nghe rõ bạn nói vì sóng ở đây rất yếu."
+    },
+    {
+      "word": "engaged",
+      "ipa": "/ɪnˈɡeɪdʒd/",
+      "pos": "adjective",
+      "meaning": "(đường dây điện thoại) đang bận",
+      "example": "I tried calling the clinic three times, but the line was engaged.",
+      "exampleVi": "Tôi đã thử gọi cho phòng khám ba lần nhưng đường dây đều đang bận."
+    },
+    {
+      "word": "misunderstand",
+      "ipa": "/ˌmɪsʌndəˈstænd/",
+      "pos": "verb",
+      "meaning": "hiểu nhầm",
+      "example": "I think you misunderstood what I said earlier.",
+      "exampleVi": "Tôi nghĩ bạn đã hiểu nhầm điều tôi nói lúc nãy."
+    },
+    {
+      "word": "secret",
+      "ipa": "/ˈsiːkrət/",
+      "pos": "noun",
+      "meaning": "bí mật",
+      "example": "She asked me to keep her news a secret until Friday.",
+      "exampleVi": "Cô ấy nhờ tôi giữ bí mật tin tức của cô ấy cho đến thứ Sáu."
+    }
+  ],
+  "grammar": {
+    "title": "Câu tường thuật (Reported Speech)",
+    "intro": "Chúng ta dùng câu tường thuật (reported speech) để kể lại lời nói hoặc câu hỏi của ai đó mà không cần trích dẫn nguyên văn trong dấu ngoặc kép. Khi động từ tường thuật ở thì quá khứ (như said, told, asked), ta thường phải lùi thì của động từ, đồng thời điều chỉnh đại từ và trạng từ chỉ thời gian, nơi chốn cho phù hợp với ngữ cảnh.",
+    "sections": [
+      {
+        "heading": "1. Phân biệt say và tell",
+        "explanation": "Cả say và tell đều có nghĩa là 'nói, kể', nhưng cách dùng tân ngữ chỉ người rất khác nhau. Sau tell BẮT BUỘC phải có tân ngữ chỉ người (tell someone), còn sau say KHÔNG đi trực tiếp với tân ngữ chỉ người (chỉ dùng say (that)... hoặc say to someone).",
+        "table": [
+          ["Động từ", "Cấu trúc", "Ví dụ"],
+          ["say", "say + (that) + mệnh đề", "She said (that) she was tired."],
+          ["say to", "say to + người + (that) + mệnh đề", "She said to me that she was tired."],
+          ["tell", "tell + người + (that) + mệnh đề", "She told me (that) she was tired."]
+        ],
+        "examples": [
+          { "en": "Nam said that he liked the new café.", "vi": "Nam nói rằng cậu ấy thích quán cà phê mới." },
+          { "en": "Nam told me that he liked the new café.", "vi": "Nam nói với tôi rằng cậu ấy thích quán cà phê mới." },
+          { "en": "They told us they would call back later.", "vi": "Họ bảo chúng tôi rằng họ sẽ gọi lại sau." }
+        ]
+      },
+      {
+        "heading": "2. Quy tắc lùi thì (Tense Backshift)",
+        "explanation": "Khi tường thuật lại lời nói ở quá khứ (said / told / explained), động từ trong mệnh đề được tường thuật thường lùi về một bậc thì quá khứ hơn so với câu trực tiếp.",
+        "table": [
+          ["Lời nói trực tiếp (Direct)", "Câu tường thuật (Reported)", "Ví dụ chuyển đổi"],
+          ["Present simple (work)", "Past simple (worked)", "\"I work here.\" → He said he worked there."],
+          ["Present continuous (am working)", "Past continuous (was working)", "\"I'm waiting.\" → She said she was waiting."],
+          ["Past simple (worked)", "Past perfect (had worked)", "\"I called him.\" → She said she had called him."],
+          ["Present perfect (have finished)", "Past perfect (had finished)", "\"We've finished.\" → They said they had finished."],
+          ["will / can / must", "would / could / had to", "\"I'll help you.\" → He said he would help me."]
+        ],
+        "examples": [
+          { "en": "\"I am leaving now.\" → Mai said she was leaving then.", "vi": "\"Mình đang rời đi bây giờ.\" → Mai nói cô ấy đang rời đi lúc đó." },
+          { "en": "\"I can't hear the signal.\" → He told me he couldn't hear the signal.", "vi": "\"Tôi không nghe thấy sóng.\" → Anh ấy nói với tôi rằng anh ấy không nghe thấy sóng." },
+          { "en": "\"I have already sent the message.\" → She explained that she had already sent the message.", "vi": "\"Tôi đã gửi tin nhắn rồi.\" → Cô ấy giải thích rằng cô ấy đã gửi tin nhắn rồi." }
+        ]
+      },
+      {
+        "heading": "3. Đổi đại từ và trạng từ thời gian, nơi chốn",
+        "explanation": "Vì thời điểm và địa điểm tường thuật đã thay đổi so với lúc nói ban đầu, ta cần đổi các đại từ (I → he/she, my → his/her) và các từ chỉ thời gian, nơi chốn cho hợp lý.",
+        "table": [
+          ["Trực tiếp", "Tường thuật"],
+          ["now", "then / at that time"],
+          ["today / tonight", "that day / that night"],
+          ["tomorrow", "the next day / the following day"],
+          ["yesterday", "the day before / the previous day"],
+          ["here / this", "there / that"]
+        ],
+        "examples": [
+          { "en": "\"I'll confirm it tomorrow.\" → He promised he would confirm it the next day.", "vi": "\"Tôi sẽ xác nhận vào ngày mai.\" → Anh ấy hứa sẽ xác nhận vào ngày hôm sau." },
+          { "en": "\"We met here yesterday.\" → She said they had met there the day before.", "vi": "\"Chúng tôi gặp nhau ở đây hôm qua.\" → Cô ấy nói họ đã gặp nhau ở đó ngày hôm trước." }
+        ]
+      },
+      {
+        "heading": "4. Tường thuật câu hỏi (Reported Questions)",
+        "explanation": "Khi tường thuật câu hỏi, trật tự từ PHẢI đổi về giống câu trần thuật (chủ ngữ đứng trước động từ), bỏ trợ động từ do/does/did và bỏ dấu chấm hỏi. Với câu hỏi Yes/No, ta dùng if hoặc whether; với câu hỏi Wh-, ta giữ nguyên từ để hỏi (what, where, when, why, how...).",
+        "table": [
+          ["Loại câu hỏi", "Câu trực tiếp", "Câu tường thuật"],
+          ["Yes/No", "\"Are you busy?\"", "She asked me if/whether I was busy."],
+          ["Yes/No (do/did)", "\"Did you call Tom?\"", "He asked if I had called Tom."],
+          ["Wh- question", "\"Where do you live?\"", "She asked me where I lived."],
+          ["Wh- question", "\"When will he arrive?\"", "They asked when he would arrive."]
+        ],
+        "examples": [
+          { "en": "The journalist asked me why I had started the project.", "vi": "Nhà báo hỏi tôi tại sao tôi đã bắt đầu dự án." },
+          { "en": "She asked whether I could pass on the message to Hoa.", "vi": "Cô ấy hỏi liệu tôi có thể chuyển lời nhắn cho Hoa không." },
+          { "en": "He asked me where the meeting was.", "vi": "Anh ấy hỏi tôi cuộc họp diễn ra ở đâu." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt rất hay nhầm say và tell: ❌ He said me that he was busy. → ✅ He told me that he was busy. (hoặc He said that he was busy.)",
+      "Trong câu hỏi tường thuật, KHÔNG đảo ngữ và KHÔNG dùng do/does/did: ❌ She asked where did I live. → ✅ She asked where I lived.",
+      "Quên bỏ dấu chấm hỏi cuối câu hỏi tường thuật: ❌ He asked if I was ready? → ✅ He asked if I was ready.",
+      "Nếu sự việc được tường thuật vẫn còn đúng ở hiện tại hoặc là chân lý, đôi khi người bản ngữ không cần lùi thì, nhưng trong bài thi B1 bạn nên lùi thì đầy đủ theo quy tắc chuẩn."
+    ]
+  },
+  "reading": {
+    "title": "The Office Rumour",
+    "text": "Last Tuesday morning, a strange rumour began to spread around our small design office in Ho Chi Minh City. It all started when Huy overheard our manager, Ms. Linh, on a phone call near the kitchen. Because the signal in the corridor was poor, Ms. Linh was speaking loudly. Huy only caught a few words before she hung up. He heard her say that she was leaving at the end of the month and that she couldn't tell the team yet.\n\nAt lunchtime, Huy whispered the news to two colleagues and asked them to keep it a secret. However, office gossip travels faster than email. By two o'clock, almost everyone had heard the story, and it had already changed. Someone claimed that Ms. Linh had accepted a job in Singapore. Another person complained that the company never told staff anything until the last minute.\n\nFinally, Mai decided to check the truth instead of guessing. She knocked on Ms. Linh's door and politely asked if the rumour was true. At first, Ms. Linh looked surprised, and then she burst out laughing. She immediately denied that she was leaving the company. She explained that she had been talking to her landlord on the phone. She told Mai that she was moving out of her old apartment at the end of the month because the rent was too high.\n\nMs. Linh also admitted that she had wanted to keep her house-hunting quiet until she confirmed the new contract. Later that afternoon, Huy apologized for misunderstanding the conversation. Ms. Linh smiled and warned everyone not to believe everything they heard in the corridor. Since that day, whenever someone starts to whisper near the kitchen, the whole office laughs.",
+    "translation": "Sáng thứ Ba tuần trước, một tin đồn kỳ lạ bắt đầu lan truyền khắp văn phòng thiết kế nhỏ của chúng tôi ở Thành phố Hồ Chí Minh. Mọi chuyện bắt đầu khi Huy vô tình nghe thấy quản lý của chúng tôi, chị Linh, đang nói chuyện điện thoại gần khu vực bếp. Vì sóng điện thoại ở hành lang rất yếu nên chị Linh phải nói khá to. Huy chỉ nghe lõm bõm được vài từ trước khi chị ấy cúp máy. Cậu ấy nghe chị nói rằng chị sẽ rời đi vào cuối tháng và vẫn chưa thể nói với cả nhóm.\n\nVào giờ ăn trưa, Huy thì thầm tin này với hai đồng nghiệp và nhờ họ giữ bí mật. Tuy nhiên, chuyện tầm phào chốn công sở lan nhanh hơn cả email. Đến hai giờ chiều, hầu như ai cũng đã nghe câu chuyện, và nó đã bị biến tấu đi. Có người khẳng định chị Linh đã nhận một công việc ở Singapore. Một người khác lại phàn nàn rằng công ty chẳng bao giờ báo cho nhân viên bất cứ điều gì cho đến phút chót.\n\nCuối cùng, Mai quyết định kiểm tra sự thật thay vì đoán mò. Cô gõ cửa phòng chị Linh và lịch sự hỏi liệu tin đồn đó có đúng không. Ban đầu chị Linh tỏ ra ngạc nhiên, rồi chị bật cười lớn. Chị lập tức phủ nhận việc mình sắp rời công ty. Chị giải thích rằng lúc đó chị đang nói chuyện điện thoại với chủ nhà của mình. Chị nói với Mai rằng chị sắp chuyển khỏi căn hộ cũ vào cuối tháng vì tiền thuê quá cao.\n\nChị Linh cũng thừa nhận rằng chị muốn giữ kín chuyện tìm nhà cho đến khi xác nhận được hợp đồng mới. Chiều hôm đó, Huy đã xin lỗi vì đã hiểu nhầm cuộc trò chuyện. Chị Linh mỉm cười và cảnh báo mọi người đừng tin mọi thứ mình nghe được ở hành lang. Kể từ ngày đó, mỗi khi có ai bắt đầu thì thầm gần khu bếp, cả văn phòng lại bật cười."
+  },
+  "listening": {
+    "title": "A Call from the Local Newspaper",
+    "context": "David chuyển lại lời nhắn cho Mai về một cuộc gọi từ nhà báo muốn phỏng vấn cô.",
+    "lines": [
+      { "speaker": "David", "gender": "male", "text": "Hi Mai! I'm glad you're back. Someone called for you about twenty minutes ago." },
+      { "speaker": "Mai", "gender": "female", "text": "Oh, really? Who was it?" },
+      { "speaker": "David", "gender": "male", "text": "A journalist from the City Times. She said her name was Hannah Tran." },
+      { "speaker": "Mai", "gender": "female", "text": "Hannah Tran? Did she say why she was calling?" },
+      { "speaker": "David", "gender": "male", "text": "Yes. She told me she was writing an article about your weekend community library." },
+      { "speaker": "Mai", "gender": "female", "text": "That's exciting! Did she leave a voicemail on my office phone?" },
+      { "speaker": "David", "gender": "male", "text": "No, the receptionist put her through to my desk because your line was engaged." },
+      { "speaker": "Mai", "gender": "female", "text": "Ah, I was on a call with a book supplier. What else did she say?" },
+      { "speaker": "David", "gender": "male", "text": "She asked if you were free for a short interview tomorrow afternoon." },
+      { "speaker": "Mai", "gender": "female", "text": "Did she mention how long the interview would take?" },
+      { "speaker": "David", "gender": "male", "text": "She explained that it would only take about fifteen minutes, and she could do it by phone." },
+      { "speaker": "Mai", "gender": "female", "text": "That sounds great. Did she leave her number?" },
+      { "speaker": "David", "gender": "male", "text": "Yes, I wrote it on this sticky note. She asked me to pass on the message and asked whether you could call her back before five o'clock to confirm." },
+      { "speaker": "Mai", "gender": "female", "text": "Thanks so much, David! I'll call her back right now." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write an email (100–140 words) to a close friend reporting a recent conversation, phone call, or interview you had. Explain who you spoke to, what they told you, what they asked you, and what you promised or decided to do next.",
+    "promptVi": "Viết một email (100–140 từ) gửi cho một người bạn thân để tường thuật lại một cuộc trò chuyện, cuộc gọi hoặc buổi phỏng vấn gần đây của bạn. Nêu rõ bạn đã nói chuyện với ai, họ đã nói gì với bạn, họ đã hỏi gì và bạn đã hứa hoặc quyết định làm gì tiếp theo.",
+    "minWords": 110,
+    "checklist": [
+      "Nêu rõ bối cảnh cuộc trò chuyện hoặc cuộc gọi (với ai, khi nào, về việc gì)",
+      "Sử dụng ít nhất 3 câu tường thuật trần thuật (said, told, explained, admitted, promised...)",
+      "Sử dụng ít nhất 2 câu tường thuật câu hỏi (asked if/whether... và asked what/when/where...)",
+      "Dùng đúng lùi thì và các từ vựng chủ đề giao tiếp trong bài",
+      "Đạt đủ số từ tối thiểu (từ 110 từ trở lên) và có lời chào, lời kết tự nhiên"
+    ],
+    "usefulPhrases": [
+      "Guess who called me yesterday!",
+      "He/She told me that ...",
+      "He/She explained that ...",
+      "He/She asked me if/whether ...",
+      "He/She also asked me when/where ...",
+      "I promised that I would ...",
+      "I'll call you back soon to tell you more!"
+    ],
+    "sampleAnswer": "Hi Linh,\n\nGuess who called me yesterday afternoon! It was Minh, our old classmate from high school. I missed his first call because the signal on the train was terrible, so he left me a voicemail. When I got home, I called him back and we had a wonderful conversation.\n\nMinh told me that he had just moved back to Hanoi after working in Da Nang for two years. He explained that he was starting a new job at a media company next Monday. He also asked me if I still lived near the university and whether we could meet for coffee this weekend. I admitted that I was quite busy with my project, but I promised that I would definitely make time on Sunday morning. He asked me to pass on his regards to you too. Let's all catch up soon!\n\nBest,\nAn"
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I couldn't hear my sister clearly because the phone ___ was very weak in the mountains.",
+      "options": ["gossip", "signal", "rumour", "secret"],
+      "answer": 1,
+      "explanation": "'Signal' nghĩa là tín hiệu / sóng điện thoại, phù hợp với ngữ cảnh không nghe rõ ở vùng núi."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "When I called the restaurant, the line was ___, so I had to try again five minutes later.",
+      "options": ["engaged", "whispered", "confirmed", "replied"],
+      "answer": 0,
+      "explanation": "'Engaged' (dùng cho đường dây điện thoại) có nghĩa là đang bận."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "He was so rude that he ___ without even saying goodbye.",
+      "options": ["put through", "called back", "passed on", "hung up"],
+      "answer": 3,
+      "explanation": "'Hang up' (quá khứ: hung up) nghĩa là cúp máy đột ngột."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "She finally ___ that she had broken the vase by accident.",
+      "options": ["denied", "admitted", "interrupted", "warned"],
+      "answer": 1,
+      "explanation": "'Admit' nghĩa là thừa nhận (một lỗi lầm hay sự thật)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Please don't ___ me while I am trying to explain the instructions.",
+      "options": ["reply", "confirm", "interrupt", "persuade"],
+      "answer": 2,
+      "explanation": "'Interrupt' nghĩa là ngắt lời ai đó khi họ đang nói."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A ___ from the national TV channel came to interview the winning team.",
+      "options": ["voicemail", "conversation", "message", "journalist"],
+      "answer": 3,
+      "explanation": "'Journalist' là nhà báo, người thực hiện phỏng vấn cho đài truyền hình."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "She didn't pick up, so I left a ___ on her phone.",
+      "answer": "voicemail",
+      "accept": ["voicemail", "message"],
+      "hint": "Thư thoại (1 từ bắt đầu bằng 'v')",
+      "explanation": "'Voicemail' là thư thoại để lại khi người nhận không bắt máy (cũng có thể chấp nhận 'message')."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Could you ___ on this message to Hoa when she gets back?",
+      "answer": "pass",
+      "accept": ["pass"],
+      "hint": "Cụm động từ 'chuyển lời' = ___ on",
+      "explanation": "'Pass on' nghĩa là chuyển lời hoặc truyền đạt lại thông tin cho ai đó."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The receptionist said she would ___ me through to the manager's office.",
+      "answer": "put",
+      "accept": ["put"],
+      "hint": "Cụm động từ 'nối máy' = ___ someone through",
+      "explanation": "'Put someone through' nghĩa là nối máy điện thoại cho ai đó."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The company strongly ___ (deny) the rumour that it was closing down.",
+      "answer": "denied",
+      "accept": ["denied"],
+      "hint": "Thì quá khứ đơn của 'deny' (phủ nhận)",
+      "explanation": "Quá khứ đơn của 'deny' là 'denied' (đổi y thành i rồi thêm -ed)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Lan ___ me that she couldn't come to the meeting.",
+      "options": ["said", "told", "explained", "spoke"],
+      "answer": 1,
+      "explanation": "Sau 'tell' (quá khứ: told) đi trực tiếp với tân ngữ chỉ người ('me'). 'Said' và 'explained' cần giới từ 'to' trước tân ngữ chỉ người."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "\"I am working from home today.\" → He said that he ___ from home that day.",
+      "options": ["is working", "worked", "was working", "has worked"],
+      "answer": 2,
+      "explanation": "Thì hiện tại tiếp diễn (am working) lùi về quá khứ tiếp diễn (was working)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "\"I will call you back tomorrow.\" → She promised that she ___ me back the next day.",
+      "options": ["would call", "will call", "called", "had called"],
+      "answer": 0,
+      "explanation": "Trong câu tường thuật, 'will' lùi thành 'would'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The journalist asked me ___ I enjoyed working with children.",
+      "options": ["that", "what", "did", "whether"],
+      "answer": 3,
+      "explanation": "Với câu hỏi Yes/No trong câu tường thuật, ta dùng 'if' hoặc 'whether'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "\"Where do you live?\" → He asked me ___.",
+      "options": ["where did I live", "where I lived", "where do I live", "if where I lived"],
+      "answer": 1,
+      "explanation": "Câu hỏi tường thuật dùng trật tự câu trần thuật (chủ ngữ + động từ), bỏ trợ động từ 'do/did' và lùi thì: 'where I lived'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "\"I have already sent the report.\" → Minh said he ___ already sent the report.",
+      "options": ["has", "was", "had", "did"],
+      "answer": 2,
+      "explanation": "Thì hiện tại hoàn thành (have sent) lùi về quá khứ hoàn thành (had sent)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "\"We met here yesterday.\" → She told us they had met there ___.",
+      "options": ["the day before", "the next day", "that day", "yesterday"],
+      "answer": 0,
+      "explanation": "Trong câu tường thuật, 'yesterday' đổi thành 'the day before' hoặc 'the previous day'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "\"I can't hear you.\" → Tom said that he ___ hear me.",
+      "answer": "couldn't",
+      "accept": ["couldn't", "could not"],
+      "hint": "Lùi thì của 'can't'",
+      "explanation": "'Can't' lùi thì thành 'couldn't' (hoặc 'could not')."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "My boss ___ (say) that the meeting would start at nine.",
+      "answer": "said",
+      "accept": ["said"],
+      "hint": "Không có tân ngữ chỉ người phía sau",
+      "explanation": "Không có tân ngữ chỉ người ngay sau động từ nên ta dùng 'said'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "\"Are you free tonight?\" → Hoa asked me ___ I was free that night.",
+      "answer": "if",
+      "accept": ["if", "whether"],
+      "hint": "Từ nối cho câu hỏi Yes/No tường thuật",
+      "explanation": "Dùng 'if' hoặc 'whether' để tường thuật câu hỏi Yes/No."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "\"What time does the train leave?\" → She asked what time the train ___.",
+      "answer": "left",
+      "accept": ["left"],
+      "hint": "Bỏ 'does' và lùi 'leave' về quá khứ đơn",
+      "explanation": "Trong câu hỏi tường thuật, bỏ 'does' và lùi 'leave' thành 'left'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "\"I saw Anna yesterday.\" → David told me he ___ (see) Anna the day before.",
+      "answer": "had seen",
+      "accept": ["had seen", "'d seen", "saw"],
+      "hint": "Quá khứ đơn lùi về quá khứ hoàn thành",
+      "explanation": "Quá khứ đơn ('saw') lùi về quá khứ hoàn thành ('had seen')."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why was Ms. Linh speaking loudly on the phone in the corridor?",
+      "options": [
+        "She was angry with her colleagues.",
+        "The phone signal in the corridor was weak.",
+        "She wanted the whole team to hear her.",
+        "The kitchen was very noisy."
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 1 nêu rõ: 'Because the signal in the corridor was poor, Ms. Linh was speaking loudly.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How did the rumour change by two o'clock?",
+      "options": [
+        "People said the company was closing down.",
+        "People said Huy was leaving the office.",
+        "Someone claimed Ms. Linh had taken a job in Singapore.",
+        "Someone said Ms. Linh was moving to Hanoi."
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 2 viết: 'Someone claimed that Ms. Linh had accepted a job in Singapore.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Who was Ms. Linh actually talking to on the phone?",
+      "options": [
+        "Her landlord",
+        "A recruiter in Singapore",
+        "The company director",
+        "A journalist"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 3 ghi rõ: 'She explained that she had been talking to her landlord on the phone.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why was Ms. Linh moving out of her apartment?",
+      "options": [
+        "It was too far from the office.",
+        "Her landlord wanted to sell it.",
+        "It was too small for her family.",
+        "The rent was too expensive."
+      ],
+      "answer": 3,
+      "explanation": "Đoạn 3 nêu: 'she was moving out of her old apartment at the end of the month because the rent was too high.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Huy heard the whole phone conversation from beginning to end.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 1 cho biết Huy chỉ nghe được vài từ trước khi chị Linh cúp máy ('Huy only caught a few words before she hung up')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Mai decided to ask Ms. Linh directly about the rumour.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 3 nói Mai đã gõ cửa phòng chị Linh và lịch sự hỏi liệu tin đồn có đúng không."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Ms. Linh was angry with Huy and refused to accept his apology.",
+      "answer": false,
+      "explanation": "Sai. Chị Linh mỉm cười khi Huy xin lỗi và chỉ đùa nhẹ cảnh báo mọi người ('Ms. Linh smiled and warned everyone...')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Ms. Linh hadn't mentioned her house-hunting because she wanted to confirm the new contract first.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 4 nêu rõ chị muốn giữ kín việc tìm nhà cho đến khi xác nhận hợp đồng mới."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Who called for Mai twenty minutes ago?",
+      "options": [
+        "A book supplier",
+        "The office receptionist",
+        "A journalist named Hannah Tran",
+        "A volunteer at the library"
+      ],
+      "answer": 2,
+      "explanation": "David nói: 'A journalist from the City Times. She said her name was Hannah Tran.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why was the call put through to David's desk?",
+      "options": [
+        "Mai's phone line was engaged.",
+        "David is the manager of the library.",
+        "Mai's voicemail was full.",
+        "The signal in Mai's office was too weak."
+      ],
+      "answer": 0,
+      "explanation": "David giải thích: 'the receptionist put her through to my desk because your line was engaged.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How long did Hannah say the interview would take?",
+      "options": [
+        "About five minutes",
+        "About fifteen minutes",
+        "About twenty minutes",
+        "About an hour"
+      ],
+      "answer": 1,
+      "explanation": "David tường thuật: 'She explained that it would only take about fifteen minutes'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Hannah Tran wants to write an article about Mai's weekend community library.",
+      "answer": true,
+      "explanation": "Đúng. David nói Hannah đang viết một bài báo về thư viện cộng đồng cuối tuần của Mai."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Hannah asked Mai to visit the newspaper office before five o'clock.",
+      "answer": false,
+      "explanation": "Sai. Hannah chỉ nhờ Mai gọi lại trước 5 giờ để xác nhận, và cuộc phỏng vấn cũng có thể thực hiện qua điện thoại."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "She told me she was writing an article about your library.",
+      "explanation": "Câu tường thuật dùng 'told me' và lùi thì quá khứ tiếp diễn 'was writing'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "She asked if you were free for a short interview tomorrow.",
+      "explanation": "Câu hỏi tường thuật Yes/No với 'asked if' và lùi thì 'were'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Could you call her back before five o'clock to confirm?",
+      "explanation": "Sử dụng cụm động từ 'call her back' (gọi lại) và 'confirm' (xác nhận)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy nói với tôi rằng cô ấy đã để lại một thư thoại.",
+      "words": ["had", "me", "She", "voicemail.", "left", "a", "she", "told"],
+      "answer": "She told me she had left a voicemail.",
+      "explanation": "Cấu trúc câu tường thuật: She told me + (that) + she had left a voicemail."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh ấy hỏi tôi liệu tôi có thể gọi lại sau không.",
+      "words": ["back", "if", "could", "call", "asked", "He", "later.", "I"],
+      "answer": "He asked if I could call back later.",
+      "explanation": "Câu hỏi tường thuật Yes/No: He asked if + S + could + V."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nhà báo hỏi tôi cuộc họp bắt đầu lúc mấy giờ.",
+      "words": ["asked", "time", "the", "journalist", "The", "started.", "what", "meeting"],
+      "answer": "The journalist asked what time the meeting started.",
+      "explanation": "Câu hỏi tường thuật Wh-: The journalist asked + what time + S + V (quá khứ)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nam thừa nhận rằng cậu ấy đã hiểu nhầm lời nhắn.",
+      "words": ["misunderstood", "that", "he", "admitted", "Nam", "had", "message.", "the"],
+      "answer": "Nam admitted that he had misunderstood the message.",
+      "explanation": "Cấu trúc: Nam admitted that + S + had + V3/ed."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy nói rằng cô ấy đang bận lúc đó.",
+      "answer": "She said that she was busy then.",
+      "accept": [
+        "She said that she was busy then.",
+        "She said she was busy then.",
+        "She said that she was busy at that time.",
+        "She said she was busy at that time."
+      ],
+      "explanation": "Dùng 'said (that)' không có tân ngữ người, lùi 'is' thành 'was', và đổi 'now' thành 'then' / 'at that time'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Anh ấy hỏi tôi nhà tôi ở đâu.",
+      "answer": "He asked me where I lived.",
+      "accept": [
+        "He asked me where I lived.",
+        "He asked where I lived."
+      ],
+      "explanation": "Câu hỏi tường thuật Wh- không đảo ngữ: 'where I lived'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Họ hứa rằng họ sẽ xác nhận vào ngày hôm sau.",
+      "answer": "They promised that they would confirm the next day.",
+      "accept": [
+        "They promised that they would confirm the next day.",
+        "They promised they would confirm the next day.",
+        "They promised that they would confirm it the next day.",
+        "They promised they would confirm the following day."
+      ],
+      "explanation": "Dùng 'promised (that)', lùi 'will' thành 'would' và đổi 'tomorrow' thành 'the next day' / 'the following day'."
+    }
+  ]
+}

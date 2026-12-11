@@ -1,0 +1,728 @@
+{
+  "id": 14,
+  "level": "A2",
+  "title": "Plans for the future",
+  "titleVi": "Kế hoạch tương lai",
+  "objectives": [
+    "Sử dụng từ vựng về kế hoạch, lịch hẹn, lời mời, lễ kỷ niệm và tiệc tùng",
+    "Dùng 'be going to' để nói về dự định tương lai và dự đoán có căn cứ",
+    "Dùng thì hiện tại tiếp diễn để nói về các cuộc hẹn và lịch trình đã sắp xếp",
+    "Mời bạn bè, chấp nhận hoặc từ chối lời mời một cách tự nhiên và lịch sự"
+  ],
+  "vocabulary": [
+    {
+      "word": "plan",
+      "ipa": "/plæn/",
+      "pos": "noun",
+      "meaning": "kế hoạch",
+      "example": "What are your plans for next weekend?",
+      "exampleVi": "Kế hoạch của bạn cho cuối tuần tới là gì?"
+    },
+    {
+      "word": "arrangement",
+      "ipa": "/əˈreɪndʒmənt/",
+      "pos": "noun",
+      "meaning": "sự sắp xếp, cuộc hẹn",
+      "example": "We made all the arrangements for the party last night.",
+      "exampleVi": "Chúng tôi đã sắp xếp xong mọi thứ cho bữa tiệc tối qua."
+    },
+    {
+      "word": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pos": "noun",
+      "meaning": "lịch hẹn (chính thức)",
+      "example": "I'm sorry, I can't come at three because I have a dentist appointment.",
+      "exampleVi": "Xin lỗi, tôi không thể đến lúc 3 giờ vì tôi có hẹn với nha sĩ."
+    },
+    {
+      "word": "invitation",
+      "ipa": "/ˌɪnvɪˈteɪʃn/",
+      "pos": "noun",
+      "meaning": "lời mời, thiệp mời",
+      "example": "Thank you for the invitation to your birthday dinner.",
+      "exampleVi": "Cảm ơn lời mời đến bữa tối sinh nhật của bạn."
+    },
+    {
+      "word": "guest",
+      "ipa": "/ɡest/",
+      "pos": "noun",
+      "meaning": "khách mời",
+      "example": "About thirty guests are coming to our garden party.",
+      "exampleVi": "Khoảng ba mươi khách mời sẽ đến bữa tiệc ngoài vườn của chúng tôi."
+    },
+    {
+      "word": "host",
+      "ipa": "/həʊst/",
+      "pos": "noun",
+      "meaning": "chủ tiệc, người tổ chức",
+      "example": "David is a great host and always makes everyone feel welcome.",
+      "exampleVi": "David là một chủ tiệc tuyệt vời và luôn khiến mọi người cảm thấy được chào đón."
+    },
+    {
+      "word": "celebration",
+      "ipa": "/ˌselɪˈbreɪʃn/",
+      "pos": "noun",
+      "meaning": "lễ kỷ niệm, buổi ăn mừng",
+      "example": "We are planning a big family celebration for New Year's Eve.",
+      "exampleVi": "Chúng tôi đang lên kế hoạch cho một buổi ăn mừng lớn của gia đình vào đêm giao thừa."
+    },
+    {
+      "word": "birthday",
+      "ipa": "/ˈbɜːθdeɪ/",
+      "pos": "noun",
+      "meaning": "sinh nhật",
+      "example": "I'm going to bake a chocolate cake for my mum's birthday.",
+      "exampleVi": "Tôi sẽ nướng một chiếc bánh sô-cô-la cho sinh nhật mẹ tôi."
+    },
+    {
+      "word": "anniversary",
+      "ipa": "/ˌænɪˈvɜːsəri/",
+      "pos": "noun",
+      "meaning": "ngày kỷ niệm",
+      "example": "Next Saturday is my parents' 25th wedding anniversary.",
+      "exampleVi": "Thứ Bảy tới là kỷ niệm 25 năm ngày cưới của bố mẹ tôi."
+    },
+    {
+      "word": "wedding",
+      "ipa": "/ˈwedɪŋ/",
+      "pos": "noun",
+      "meaning": "đám cưới",
+      "example": "My cousin is getting married in June, and we're going to the wedding.",
+      "exampleVi": "Anh họ tôi sẽ kết hôn vào tháng Sáu, và chúng tôi sẽ đi dự đám cưới."
+    },
+    {
+      "word": "barbecue",
+      "ipa": "/ˈbɑːbɪkjuː/",
+      "pos": "noun",
+      "meaning": "tiệc nướng ngoài trời",
+      "example": "We're having a barbecue in the garden on Sunday afternoon.",
+      "exampleVi": "Chúng tôi sẽ tổ chức tiệc nướng ngoài vườn vào chiều Chủ Nhật."
+    },
+    {
+      "word": "surprise",
+      "ipa": "/səˈpraɪz/",
+      "pos": "noun",
+      "meaning": "sự bất ngờ",
+      "example": "Don't tell Anna about the party — it's a surprise!",
+      "exampleVi": "Đừng nói với Anna về bữa tiệc nhé — đó là một bất ngờ!"
+    },
+    {
+      "word": "present",
+      "ipa": "/ˈpreznt/",
+      "pos": "noun",
+      "meaning": "món quà",
+      "example": "I'm going to buy a nice present for my best friend.",
+      "exampleVi": "Tôi dự định mua một món quà đẹp cho người bạn thân nhất."
+    },
+    {
+      "word": "decoration",
+      "ipa": "/ˌdekəˈreɪʃn/",
+      "pos": "noun",
+      "meaning": "đồ trang trí",
+      "example": "The children are making paper decorations for the living room.",
+      "exampleVi": "Bọn trẻ đang làm đồ trang trí bằng giấy cho phòng khách."
+    },
+    {
+      "word": "balloon",
+      "ipa": "/bəˈluːn/",
+      "pos": "noun",
+      "meaning": "bóng bay",
+      "example": "We bought fifty colourful balloons for the party.",
+      "exampleVi": "Chúng tôi đã mua năm mươi quả bóng bay nhiều màu sắc cho bữa tiệc."
+    },
+    {
+      "word": "fireworks",
+      "ipa": "/ˈfaɪəwɜːks/",
+      "pos": "noun",
+      "meaning": "pháo hoa",
+      "example": "Everyone is going to watch the fireworks by the river at midnight.",
+      "exampleVi": "Mọi người sẽ xem pháo hoa bên bờ sông vào lúc nửa đêm."
+    },
+    {
+      "word": "calendar",
+      "ipa": "/ˈkælɪndə/",
+      "pos": "noun",
+      "meaning": "lịch",
+      "example": "Let me check my calendar to see if I'm free on Friday.",
+      "exampleVi": "Để tôi xem lịch xem thứ Sáu tôi có rảnh không."
+    },
+    {
+      "word": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pos": "verb",
+      "meaning": "mời",
+      "example": "How many friends are you going to invite to dinner?",
+      "exampleVi": "Bạn định mời bao nhiêu người bạn đến ăn tối?"
+    },
+    {
+      "word": "celebrate",
+      "ipa": "/ˈselɪbreɪt/",
+      "pos": "verb",
+      "meaning": "ăn mừng, tổ chức kỷ niệm",
+      "example": "How are you going to celebrate passing your exam?",
+      "exampleVi": "Bạn định ăn mừng việc đỗ kỳ thi như thế nào?"
+    },
+    {
+      "word": "organize",
+      "ipa": "/ˈɔːɡənaɪz/",
+      "pos": "verb",
+      "meaning": "tổ chức, sắp xếp",
+      "example": "Mai and her brother are organizing a party for their parents.",
+      "exampleVi": "Mai và anh trai đang tổ chức một bữa tiệc cho bố mẹ."
+    },
+    {
+      "word": "prepare",
+      "ipa": "/prɪˈpeə/",
+      "pos": "verb",
+      "meaning": "chuẩn bị",
+      "example": "We need to prepare the food and drinks before six o'clock.",
+      "exampleVi": "Chúng ta cần chuẩn bị đồ ăn và thức uống trước sáu giờ."
+    },
+    {
+      "word": "book",
+      "ipa": "/bʊk/",
+      "pos": "verb",
+      "meaning": "đặt trước (bàn, vé, phòng)",
+      "example": "I'm going to book a table for eight at the Italian restaurant.",
+      "exampleVi": "Tôi sẽ đặt một bàn cho tám người ở nhà hàng Ý."
+    },
+    {
+      "word": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pos": "verb",
+      "meaning": "hủy bỏ",
+      "example": "Look at those dark clouds! Are we going to cancel the picnic?",
+      "exampleVi": "Nhìn những đám mây đen kìa! Chúng ta có phải hủy buổi dã ngoại không?"
+    },
+    {
+      "word": "accept",
+      "ipa": "/əkˈsept/",
+      "pos": "verb",
+      "meaning": "chấp nhận (lời mời)",
+      "example": "Most of our friends accepted the invitation immediately.",
+      "exampleVi": "Hầu hết bạn bè của chúng tôi đã nhận lời mời ngay lập tức."
+    },
+    {
+      "word": "refuse",
+      "ipa": "/rɪˈfjuːz/",
+      "pos": "verb",
+      "meaning": "từ chối (lời mời)",
+      "example": "He had to refuse the invitation because he was working that night.",
+      "exampleVi": "Anh ấy phải từ chối lời mời vì tối hôm đó anh ấy bận làm việc."
+    },
+    {
+      "word": "look forward to",
+      "ipa": "/lʊk ˈfɔːwəd tuː/",
+      "pos": "phrasal verb",
+      "meaning": "mong chờ",
+      "example": "I'm really looking forward to seeing you on Saturday!",
+      "exampleVi": "Tôi thực sự rất mong chờ được gặp bạn vào thứ Bảy!"
+    },
+    {
+      "word": "excited",
+      "ipa": "/ɪkˈsaɪtɪd/",
+      "pos": "adjective",
+      "meaning": "hào hứng, phấn khích",
+      "example": "The kids are very excited about the birthday party.",
+      "exampleVi": "Bọn trẻ rất hào hứng về bữa tiệc sinh nhật."
+    },
+    {
+      "word": "free",
+      "ipa": "/friː/",
+      "pos": "adjective",
+      "meaning": "rảnh rỗi",
+      "example": "Are you free on Saturday evening?",
+      "exampleVi": "Tối thứ Bảy bạn có rảnh không?"
+    }
+  ],
+  "grammar": {
+    "title": "Be going to & Hiện tại tiếp diễn cho tương lai",
+    "intro": "Để nói về tương lai trong tiếng Anh ở trình độ A2, hai cấu trúc phổ biến nhất là 'be going to' và thì Hiện tại tiếp diễn (Present continuous). 'Be going to' dùng cho dự định cá nhân và dự đoán có dấu hiệu rõ ràng, còn Hiện tại tiếp diễn dùng cho các cuộc hẹn đã chốt thời gian và địa điểm.",
+    "sections": [
+      {
+        "heading": "1. Be going to — Dự định và kế hoạch tương lai",
+        "explanation": "Dùng 'am / is / are + going to + động từ nguyên mẫu' để nói về những điều bạn đã quyết định hoặc lên kế hoạch làm trong tương lai.",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định (+)", "S + am/is/are + going to + V", "I'm going to book a table tonight."],
+          ["Phủ định (-)", "S + am/is/are + not + going to + V", "She isn't going to invite her boss."],
+          ["Nghi vấn (?)", "Am/Is/Are + S + going to + V?", "Are you going to celebrate your birthday?"]
+        ],
+        "examples": [
+          { "en": "We're going to organize a surprise party for Mum.", "vi": "Chúng tôi dự định tổ chức một bữa tiệc bất ngờ cho mẹ." },
+          { "en": "He isn't going to buy a new suit for the wedding.", "vi": "Anh ấy không định mua bộ vest mới cho đám cưới." },
+          { "en": "What are you going to prepare for the barbecue?", "vi": "Bạn định chuẩn bị gì cho bữa tiệc nướng?" }
+        ]
+      },
+      {
+        "heading": "2. Be going to — Dự đoán có căn cứ hiện tại",
+        "explanation": "Ta cũng dùng 'be going to' để dự đoán điều sắp xảy ra khi nhìn thấy bằng chứng rõ ràng ngay lúc nói (như mây đen, đường kẹt xe, đồng hồ sắp hết giờ).",
+        "table": [
+          ["Bằng chứng hiện tại", "Dự đoán với be going to"],
+          ["Look at those black clouds!", "It's going to rain soon."],
+          ["It's 7:55 and the traffic is terrible.", "We're going to be late for the party!"],
+          ["She loves chocolate cake.", "She's going to love this birthday present!"]
+        ],
+        "examples": [
+          { "en": "Look at the dark sky — it's going to rain!", "vi": "Nhìn bầu trời tối sầm kìa — trời sắp mưa rồi!" },
+          { "en": "Be careful! Those balloons are going to fly away.", "vi": "Cẩn thận! Mấy quả bóng bay đó sắp bay mất rồi." },
+          { "en": "Our parents are going to be so surprised!", "vi": "Bố mẹ chúng ta chắc chắn sẽ rất bất ngờ!" }
+        ]
+      },
+      {
+        "heading": "3. Hiện tại tiếp diễn (Present continuous) cho lịch hẹn tương lai",
+        "explanation": "Dùng 'am / is / are + V-ing' kèm cụm từ chỉ thời gian tương lai (tomorrow, on Saturday, next week, at 7 p.m.) để nói về các cuộc hẹn hoặc sự kiện đã sắp xếp cố định (thường liên quan đến người khác, đặt vé, đặt bàn).",
+        "table": [
+          ["Câu ví dụ", "Dấu hiệu đã sắp xếp"],
+          ["I'm meeting Tom at 6 p.m. tomorrow.", "Đã hẹn giờ cụ thể với Tom"],
+          ["We're having a barbecue on Sunday.", "Đã chốt ngày và mời khách"],
+          ["Are you doing anything on Friday night?", "Hỏi xem đối phương có lịch hẹn gì chưa"]
+        ],
+        "examples": [
+          { "en": "Twenty guests are coming to our house on Saturday.", "vi": "Hai mươi khách mời sẽ đến nhà chúng tôi vào thứ Bảy." },
+          { "en": "I'm seeing the dentist at three o'clock tomorrow.", "vi": "Tôi có hẹn với nha sĩ vào lúc 3 giờ chiều mai." },
+          { "en": "We aren't going out tonight because we're preparing the decorations.", "vi": "Tối nay chúng tôi không ra ngoài vì đang chuẩn bị đồ trang trí." }
+        ]
+      },
+      {
+        "heading": "4. Phân biệt 'be going to' và Hiện tại tiếp diễn",
+        "explanation": "Trong nhiều tình huống nói về kế hoạch, cả hai cấu trúc đều đúng. Tuy nhiên, hãy dùng 'be going to' cho ý định chung chung hoặc dự đoán có căn cứ, và dùng Hiện tại tiếp diễn cho lịch hẹn đã chốt thời gian/địa điểm. Đặc biệt với động từ 'go' và 'come', người bản xứ thường dùng Hiện tại tiếp diễn cho ngắn gọn.",
+        "table": [
+          ["Tình huống", "Nên dùng", "Ví dụ"],
+          ["Ý định cá nhân (chưa chốt giờ)", "be going to", "I'm going to learn French next year."],
+          ["Dự đoán từ dấu hiệu trước mắt", "be going to", "Look! It's going to rain. (KHÔNG dùng It's raining)"],
+          ["Lịch hẹn đã chốt với người khác", "Present continuous", "I'm having dinner with Lan at 7 p.m."],
+          ["Với động từ 'go' / 'come'", "Present continuous", "We're going to the wedding on Sunday."]
+        ],
+        "examples": [
+          { "en": "I'm going to save money this year. (ý định)", "vi": "Năm nay tôi dự định tiết kiệm tiền." },
+          { "en": "I'm meeting my friends at the café at five. (lịch hẹn cố định)", "vi": "Tôi sẽ gặp bạn bè ở quán cà phê lúc năm giờ." }
+        ]
+      }
+    ],
+    "tips": [
+      "Đừng quên động từ 'to be' (am/is/are) trước 'going to': ❌ I going to invite him → ✅ I'm going to invite him.",
+      "Sau 'going to' luôn là động từ nguyên mẫu (không thêm -s, -ed, -ing): ❌ She is going to cooking → ✅ She is going to cook.",
+      "Không dùng Hiện tại tiếp diễn để dự đoán thời tiết tương lai: ❌ Look at the clouds, it is raining soon → ✅ Look at the clouds, it's going to rain soon.",
+      "Tránh lặp 'going to go' khi nói về địa điểm: thay vì 'I'm going to go to the party', hãy nói ngắn gọn là ✅ 'I'm going to the party'."
+    ]
+  },
+  "reading": {
+    "title": "A Surprise Anniversary Party",
+    "text": "Next Saturday is a very special day for Mai's family: it is her parents' 25th wedding anniversary. Mai and her older brother, Nam, are organizing a surprise celebration at their aunt's house, because their aunt has a bigger garden than theirs.\n\nThey started making arrangements three weeks ago. Mai sent invitations to twenty-five relatives and close friends. Twenty-two guests accepted immediately, and only three people had to refuse because they are travelling next weekend. On Friday evening, Mai and Nam are going to put up colourful balloons and paper decorations in the garden. Nam is also going to prepare a slideshow of old family photos.\n\nFor the food, they are having a barbecue. On Saturday morning, Nam is meeting a local chef at 10 a.m. to pick up fresh meat, seafood, and salads. Mai is baking a big strawberry cake, and she is also buying a special present — a weekend trip to Da Lat for her parents.\n\nThe guests are arriving at 5:30 p.m., and Aunt Hoa is bringing Mai's parents at 6 p.m. Mai is very excited and checks her calendar every day. She looked at the weather forecast this morning: Saturday is sunny and warm, so they aren't going to cancel the garden barbecue. Mai is sure her parents are going to love the surprise!",
+    "translation": "Thứ Bảy tuần tới là một ngày rất đặc biệt đối với gia đình Mai: đó là kỷ niệm 25 năm ngày cưới của bố mẹ cô ấy. Mai và anh trai là Nam đang tổ chức một buổi ăn mừng bất ngờ tại nhà dì, vì nhà dì có khu vườn rộng hơn nhà họ.\n\nHọ đã bắt đầu sắp xếp từ ba tuần trước. Mai đã gửi thiệp mời cho hai mươi lăm người họ hàng và bạn thân. Hai mươi hai khách mời đã nhận lời ngay lập tức, và chỉ có ba người phải từ chối vì họ đi du lịch vào cuối tuần tới. Vào tối thứ Sáu, Mai và Nam dự định treo những quả bóng bay nhiều màu sắc và đồ trang trí bằng giấy trong vườn. Nam cũng sẽ chuẩn bị một đoạn trình chiếu ảnh gia đình cũ.\n\nVề đồ ăn, họ sẽ tổ chức tiệc nướng ngoài trời. Sáng thứ Bảy, Nam sẽ gặp một đầu bếp địa phương lúc 10 giờ sáng để lấy thịt tươi, hải sản và salad. Mai sẽ nướng một chiếc bánh dâu tây lớn, và cô cũng đang mua một món quà đặc biệt — một chuyến du lịch cuối tuần đến Đà Lạt cho bố mẹ.\n\nCác khách mời sẽ đến lúc 5 giờ 30 chiều, và dì Hoa sẽ đưa bố mẹ Mai đến lúc 6 giờ tối. Mai rất hào hứng và xem lịch mỗi ngày. Cô đã xem dự báo thời tiết sáng nay: thứ Bảy trời nắng và ấm, nên họ sẽ không phải hủy bữa tiệc nướng ngoài vườn. Mai chắc chắn bố mẹ cô sẽ vô cùng thích bất ngờ này!"
+  },
+  "listening": {
+    "title": "Weekend Plans and an Invitation",
+    "context": "Tom nói chuyện với Linh về kế hoạch cuối tuần và mời cô đến dự tiệc nướng sinh nhật của mình.",
+    "lines": [
+      { "speaker": "Tom", "gender": "male", "text": "Hi, Linh! Are you doing anything this Saturday evening?" },
+      { "speaker": "Linh", "gender": "female", "text": "Let me check my calendar. I'm visiting my grandparents on Saturday morning, but I'm free after five o'clock. Why?" },
+      { "speaker": "Tom", "gender": "male", "text": "It's my birthday this weekend! I'm having a barbecue in my garden on Saturday night, and I'd like to invite you." },
+      { "speaker": "Linh", "gender": "female", "text": "Happy early birthday, Tom! I'd love to come. What time does it start?" },
+      { "speaker": "Tom", "gender": "male", "text": "People are arriving around six thirty. About fifteen friends are coming." },
+      { "speaker": "Linh", "gender": "female", "text": "That sounds fun! Are you going to cook everything yourself?" },
+      { "speaker": "Tom", "gender": "male", "text": "No, my sister is helping me prepare the food, and my friend Mark is bringing his guitar." },
+      { "speaker": "Linh", "gender": "female", "text": "Awesome! Can I bring anything, like drinks or dessert?" },
+      { "speaker": "Tom", "gender": "male", "text": "You don't need to bring much, maybe some fruit juice. I'm going to buy a big cake from the bakery on Saturday afternoon." },
+      { "speaker": "Linh", "gender": "female", "text": "Wait — what about the weather? Look at those grey clouds today." },
+      { "speaker": "Tom", "gender": "male", "text": "Don't worry! It's going to rain tomorrow, but Saturday is going to be dry and sunny." },
+      { "speaker": "Linh", "gender": "female", "text": "Great! Then you don't need to cancel the barbecue." },
+      { "speaker": "Tom", "gender": "male", "text": "Not at all. I'm also putting up lights and balloons in the garden." },
+      { "speaker": "Linh", "gender": "female", "text": "I'm really looking forward to it! See you on Saturday at six thirty!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write about your plans and arrangements for next weekend or an upcoming celebration (such as a birthday, holiday, or family party). Say what you are going to do, who you are meeting, and what you are looking forward to.",
+    "promptVi": "Hãy viết về kế hoạch và các cuộc hẹn của bạn cho cuối tuần tới hoặc một dịp kỷ niệm sắp tới (như sinh nhật, ngày lễ hoặc tiệc gia đình). Nêu những việc bạn dự định làm, những người bạn sẽ gặp và điều bạn mong chờ nhất.",
+    "minWords": 70,
+    "checklist": [
+      "Giới thiệu rõ dịp hoặc cuối tuần bạn đang lên kế hoạch",
+      "Dùng ít nhất 2 câu với 'be going to' để nói về dự định",
+      "Dùng ít nhất 2 câu thì Hiện tại tiếp diễn cho các lịch hẹn đã sắp xếp",
+      "Sử dụng ít nhất 4 từ vựng của bài (plan, invite, celebrate, prepare, guest, present, look forward to...)",
+      "Kết thúc bằng cảm xúc hoặc điều bạn mong chờ nhất"
+    ],
+    "usefulPhrases": [
+      "Next weekend, I'm going to ...",
+      "On Saturday evening, we're having ...",
+      "I'm meeting ... at ...",
+      "We're going to invite ...",
+      "I'm going to prepare / buy ...",
+      "I'm really looking forward to ..."
+    ],
+    "sampleAnswer": "Next weekend is going to be very busy and exciting for me because it is my best friend's birthday. On Saturday morning, I'm meeting two classmates at the shopping centre to buy a nice present and some colourful balloons. In the afternoon, we are going to prepare a small surprise party at my house. I'm going to bake a chocolate cake and put up decorations in the living room. Ten guests are arriving at six o'clock, and we are ordering pizza for dinner. On Sunday, I'm not going to go out because I want to rest. I'm really looking forward to celebrating with all my friends!"
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My parents are celebrating their 20th wedding ___ next month.",
+      "options": ["appointment", "anniversary", "calendar", "host"],
+      "answer": 1,
+      "explanation": "'wedding anniversary' nghĩa là ngày kỷ niệm ngày cưới."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Don't tell Minh about the birthday party — it's a ___!",
+      "options": ["surprise", "barbecue", "guest", "decoration"],
+      "answer": 0,
+      "explanation": "'surprise' nghĩa là sự bất ngờ ('it's a surprise' = đó là một bất ngờ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I'm going to ___ a table for six at the restaurant tonight.",
+      "options": ["refuse", "cancel", "book", "accept"],
+      "answer": 2,
+      "explanation": "'book' (động từ) nghĩa là đặt trước bàn, vé hoặc phòng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "She had to ___ the invitation because she was working on Saturday night.",
+      "options": ["celebrate", "organize", "invite", "refuse"],
+      "answer": 3,
+      "explanation": "'refuse' nghĩa là từ chối (lời mời)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Let me check my ___ to see if I am free on Thursday.",
+      "options": ["balloon", "calendar", "present", "fireworks"],
+      "answer": 1,
+      "explanation": "'calendar' nghĩa là lịch (dùng để kiểm tra ngày giờ, lịch trình)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The weather is terrible, so we are going to ___ the garden barbecue.",
+      "options": ["cancel", "prepare", "accept", "celebrate"],
+      "answer": 0,
+      "explanation": "'cancel' nghĩa là hủy bỏ (kế hoạch, sự kiện)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I'm really looking ___ to seeing you at the party!",
+      "answer": "forward",
+      "accept": ["forward"],
+      "hint": "cụm động từ 'mong chờ' = look ___ to",
+      "explanation": "'look forward to' là cụm động từ mang nghĩa mong chờ, hào hứng đón đợi."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "How many ___ are coming to your wedding?",
+      "answer": "guests",
+      "accept": ["guests"],
+      "hint": "khách mời (số nhiều)",
+      "explanation": "'guest' là khách mời; sau 'How many' dùng danh từ số nhiều 'guests'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Thank you for the ___ to your birthday dinner.",
+      "answer": "invitation",
+      "accept": ["invitation"],
+      "hint": "lời mời / thiệp mời",
+      "explanation": "'invitation' là danh từ mang nghĩa lời mời hoặc thiệp mời."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Are you ___ on Sunday afternoon? Let's have coffee.",
+      "answer": "free",
+      "accept": ["free"],
+      "hint": "rảnh rỗi",
+      "explanation": "'free' là tính từ mang nghĩa rảnh rỗi, không bận việc."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Look at those black clouds! It ___ rain very soon.",
+      "options": ["is going", "is going to", "going to", "are going to"],
+      "answer": 1,
+      "explanation": "Dự đoán có căn cứ hiện tại (mây đen) dùng 'be going to + V' → 'It is going to rain'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We ___ a barbecue in the garden this Sunday at 4 p.m.",
+      "options": ["have", "going to have", "are having", "is having"],
+      "answer": 2,
+      "explanation": "Lịch hẹn đã sắp xếp cố định (chủ nhật lúc 4 giờ) dùng Hiện tại tiếp diễn: 'We are having'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "What ___ you going to buy for Anna's birthday?",
+      "options": ["are", "do", "is", "am"],
+      "answer": 0,
+      "explanation": "Câu hỏi với 'be going to' và chủ ngữ 'you' dùng 'are': 'What are you going to buy...?'"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She ___ going to invite her neighbours because the flat is too small.",
+      "options": ["doesn't", "aren't", "not", "isn't"],
+      "answer": 3,
+      "explanation": "Phủ định của 'be going to' với chủ ngữ 'She' là 'isn't going to'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I ___ the dentist tomorrow morning at nine o'clock.",
+      "options": ["am seeing", "see", "seeing", "going to see"],
+      "answer": 0,
+      "explanation": "Cuộc hẹn đã chốt giờ cụ thể (9 giờ sáng mai) dùng Hiện tại tiếp diễn: 'I am seeing'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "They are going to ___ their grandparents next weekend.",
+      "options": ["visiting", "visit", "visited", "visits"],
+      "answer": 1,
+      "explanation": "Sau 'be going to' luôn là động từ nguyên mẫu không chia ('visit')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Hurry up! It's 7:50 and the film starts at 8:00. We ___ be late!",
+      "options": ["are", "aren't going to", "are going to", "is going to"],
+      "answer": 2,
+      "explanation": "Có dấu hiệu rõ ràng ở hiện tại (sắp đến giờ chiếu) nên dùng 'are going to be late'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I ___ (going to / bake) a cake for my mum's birthday.",
+      "answer": "am going to bake",
+      "accept": ["am going to bake", "'m going to bake"],
+      "hint": "be going to + động từ nguyên mẫu",
+      "explanation": "Với chủ ngữ 'I', cấu trúc là 'am going to bake' (hoặc viết tắt ''m going to bake')."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Nam ___ (meet) the chef at 10 a.m. tomorrow.",
+      "answer": "is meeting",
+      "accept": ["is meeting", "'s meeting"],
+      "hint": "thì Hiện tại tiếp diễn cho lịch hẹn cố định",
+      "explanation": "Lịch hẹn đã chốt giờ cụ thể dùng Hiện tại tiếp diễn: 'is meeting'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "They ___ (not / going to / cancel) the party because the weather is sunny.",
+      "answer": "are not going to cancel",
+      "accept": ["are not going to cancel", "aren't going to cancel", "'re not going to cancel"],
+      "hint": "phủ định của 'be going to' với 'They'",
+      "explanation": "Phủ định của 'be going to' với 'They' là 'are not going to cancel' / 'aren't going to cancel'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ (you / come) to Tom's party on Saturday night?",
+      "answer": "Are you coming",
+      "accept": ["Are you coming"],
+      "hint": "câu hỏi Hiện tại tiếp diễn cho tương lai",
+      "explanation": "Câu hỏi Hiện tại tiếp diễn cho lịch trình tương lai: 'Are you coming...?'"
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Look at that little boy on the chair — he ___ (going to / fall)!",
+      "answer": "is going to fall",
+      "accept": ["is going to fall", "'s going to fall"],
+      "hint": "dự đoán có căn cứ với 'be going to'",
+      "explanation": "Dự đoán sự việc sắp xảy ra dựa vào điều đang nhìn thấy: 'is going to fall'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why are Mai and Nam organizing the party at their aunt's house?",
+      "options": ["Because their aunt is a chef.", "Because their aunt has a bigger garden.", "Because their parents live there.", "Because it is closer to the city centre."],
+      "answer": 1,
+      "explanation": "Đoạn 1 viết: 'at their aunt's house, because their aunt has a bigger garden than theirs.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How many guests accepted the invitation?",
+      "options": ["Twenty-five", "Three", "Twenty-two", "Twenty"],
+      "answer": 2,
+      "explanation": "Đoạn 2 viết: 'Mai sent invitations to twenty-five relatives and close friends. Twenty-two guests accepted immediately'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What special present is Mai buying for her parents?",
+      "options": ["A weekend trip to Da Lat", "A slideshow of family photos", "A big strawberry cake", "A dinner at an Italian restaurant"],
+      "answer": 0,
+      "explanation": "Đoạn 3 viết: 'she is also buying a special present — a weekend trip to Da Lat for her parents.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What time are Mai's parents arriving at the house?",
+      "options": ["At 10 a.m.", "At 5:30 p.m.", "At 6:30 p.m.", "At 6 p.m."],
+      "answer": 3,
+      "explanation": "Đoạn cuối viết: 'The guests are arriving at 5:30 p.m., and Aunt Hoa is bringing Mai's parents at 6 p.m.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Mai's parents know all about the anniversary party.",
+      "answer": false,
+      "explanation": "Sai — bài đọc nói đây là một bữa tiệc bất ngờ ('a surprise celebration')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Three people refused the invitation because they are travelling next weekend.",
+      "answer": true,
+      "explanation": "Đúng — đoạn 2 viết: 'only three people had to refuse because they are travelling next weekend.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Nam is meeting a local chef on Saturday morning to pick up the food.",
+      "answer": true,
+      "explanation": "Đúng — đoạn 3 viết: 'On Saturday morning, Nam is meeting a local chef at 10 a.m. to pick up fresh meat, seafood, and salads.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "They are going to cancel the barbecue because Saturday is going to rain.",
+      "answer": false,
+      "explanation": "Sai — đoạn cuối viết: 'Saturday is sunny and warm, so they aren't going to cancel the garden barbecue.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Linh doing on Saturday morning?",
+      "options": ["She is visiting her grandparents.", "She is going to the bakery.", "She is helping Tom cook.", "She is working."],
+      "answer": 0,
+      "explanation": "Linh nói: 'I'm visiting my grandparents on Saturday morning, but I'm free after five o'clock.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Who is helping Tom prepare the food for the barbecue?",
+      "options": ["His friend Mark", "His sister", "Linh", "His grandparents"],
+      "answer": 1,
+      "explanation": "Tom nói: 'my sister is helping me prepare the food, and my friend Mark is bringing his guitar.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What does Tom suggest Linh can bring to the party?",
+      "options": ["A big cake", "Some balloons", "Some fruit juice", "A guitar"],
+      "answer": 2,
+      "explanation": "Tom nói: 'You don't need to bring much, maybe some fruit juice.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "About fifteen friends are coming to Tom's birthday barbecue.",
+      "answer": true,
+      "explanation": "Đúng — Tom nói: 'About fifteen friends are coming.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "According to Tom, it is going to rain on Saturday.",
+      "answer": false,
+      "explanation": "Sai — Tom nói: 'It's going to rain tomorrow, but Saturday is going to be dry and sunny.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Are you doing anything this Saturday evening?",
+      "explanation": "Câu hỏi tự nhiên bằng thì Hiện tại tiếp diễn để hỏi xem ai đó có rảnh vào cuối tuần không."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I'm going to buy a big cake from the bakery.",
+      "explanation": "Câu dùng 'be going to' diễn tả kế hoạch mua bánh sinh nhật."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I'm really looking forward to it!",
+      "explanation": "Cách bày tỏ sự hào hứng, mong chờ khi nhận lời mời dự tiệc."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chúng tôi dự định tổ chức một bữa tiệc bất ngờ.",
+      "words": ["party.", "going", "organize", "are", "a", "We", "to", "surprise"],
+      "answer": "We are going to organize a surprise party.",
+      "explanation": "Cấu trúc 'be going to': We + are going to + organize + a surprise party."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nhìn những đám mây đen kìa, trời sắp mưa rồi!",
+      "words": ["clouds,", "at", "rain!", "those", "going", "Look", "dark", "it's", "to"],
+      "answer": "Look at those dark clouds, it's going to rain!",
+      "explanation": "Dự đoán có bằng chứng ở hiện tại dùng 'it's going to rain'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi sẽ gặp bạn bè vào tối thứ Sáu.",
+      "words": ["Friday", "meeting", "my", "on", "am", "friends", "I", "evening."],
+      "answer": "I am meeting my friends on Friday evening.",
+      "explanation": "Lịch hẹn đã sắp xếp dùng thì Hiện tại tiếp diễn: I am meeting + đối tượng + on Friday evening."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn định mời bao nhiêu khách mời?",
+      "words": ["you", "are", "guests", "to", "many", "How", "invite?", "going"],
+      "answer": "How many guests are you going to invite?",
+      "explanation": "Câu hỏi số lượng với 'be going to': How many + N (số nhiều) + are you going to + V?"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi sẽ đặt một bàn cho tối mai.",
+      "answer": "I am going to book a table for tomorrow evening.",
+      "accept": [
+        "I am going to book a table for tomorrow evening.",
+        "I'm going to book a table for tomorrow evening.",
+        "I am going to book a table for tomorrow night.",
+        "I'm going to book a table for tomorrow night."
+      ],
+      "explanation": "Dự định đặt bàn dùng 'be going to book a table'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tối thứ Bảy bạn có rảnh không?",
+      "answer": "Are you free on Saturday evening?",
+      "accept": [
+        "Are you free on Saturday evening?",
+        "Are you free on Saturday night?"
+      ],
+      "explanation": "Hỏi ai đó có rảnh vào một buổi cụ thể: 'Are you free on Saturday evening/night?'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Chúng tôi sẽ tổ chức tiệc nướng vào Chủ Nhật.",
+      "answer": "We are having a barbecue on Sunday.",
+      "accept": [
+        "We are having a barbecue on Sunday.",
+        "We're having a barbecue on Sunday.",
+        "We are going to have a barbecue on Sunday.",
+        "We're going to have a barbecue on Sunday."
+      ],
+      "explanation": "Kế hoạch/lịch hẹn tiệc nướng có thể diễn đạt bằng 'We're having a barbecue' hoặc 'We're going to have a barbecue'."
+    }
+  ]
+}

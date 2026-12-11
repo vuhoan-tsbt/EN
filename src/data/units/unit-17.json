@@ -1,0 +1,713 @@
+{
+  "id": 17,
+  "level": "A2",
+  "title": "Life experiences",
+  "titleVi": "Trải nghiệm cuộc sống",
+  "objectives": [
+    "Học 28 từ vựng về trải nghiệm cuộc sống, phiêu lưu và thành tựu",
+    "Sử dụng thì hiện tại hoàn thành với ever và never để hỏi và kể về trải nghiệm",
+    "Phân biệt chính xác cách dùng been và gone",
+    "Phân biệt thì hiện tại hoàn thành và thì quá khứ đơn khi kể chuyện"
+  ],
+  "vocabulary": [
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pos": "noun",
+      "meaning": "trải nghiệm, kinh nghiệm",
+      "example": "Camping in the mountains was a wonderful experience.",
+      "exampleVi": "Cắm trại trên núi là một trải nghiệm tuyệt vời."
+    },
+    {
+      "word": "adventure",
+      "ipa": "/ədˈventʃə(r)/",
+      "pos": "noun",
+      "meaning": "cuộc phiêu lưu",
+      "example": "She loves travelling and looking for a new adventure.",
+      "exampleVi": "Cô ấy thích du lịch và tìm kiếm một cuộc phiêu lưu mới."
+    },
+    {
+      "word": "achievement",
+      "ipa": "/əˈtʃiːvmənt/",
+      "pos": "noun",
+      "meaning": "thành tựu, thành tích",
+      "example": "Finishing a marathon is a big achievement for me.",
+      "exampleVi": "Hoàn thành cuộc chạy marathon là một thành tựu lớn đối với tôi."
+    },
+    {
+      "word": "ever",
+      "ipa": "/ˈevə(r)/",
+      "pos": "adverb",
+      "meaning": "đã từng (dùng trong câu hỏi)",
+      "example": "Have you ever eaten spicy Korean food?",
+      "exampleVi": "Bạn đã từng ăn đồ ăn Hàn Quốc cay chưa?"
+    },
+    {
+      "word": "never",
+      "ipa": "/ˈnevə(r)/",
+      "pos": "adverb",
+      "meaning": "chưa bao giờ",
+      "example": "I have never seen snow in my life.",
+      "exampleVi": "Tôi chưa bao giờ thấy tuyết trong đời."
+    },
+    {
+      "word": "abroad",
+      "ipa": "/əˈbrɔːd/",
+      "pos": "adverb",
+      "meaning": "ở nước ngoài, ra nước ngoài",
+      "example": "Have you ever travelled abroad with your family?",
+      "exampleVi": "Bạn đã từng đi du lịch nước ngoài cùng gia đình chưa?"
+    },
+    {
+      "word": "unusual",
+      "ipa": "/ʌnˈjuːʒuəl/",
+      "pos": "adjective",
+      "meaning": "khác thường, lạ thường",
+      "example": "Have you ever tried an unusual hobby?",
+      "exampleVi": "Bạn đã từng thử một sở thích khác thường nào chưa?"
+    },
+    {
+      "word": "exciting",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "pos": "adjective",
+      "meaning": "thú vị, hào hứng",
+      "example": "We had an exciting trip to the north last winter.",
+      "exampleVi": "Chúng tôi đã có một chuyến đi hào hứng ra miền Bắc mùa đông năm ngoái."
+    },
+    {
+      "word": "amazing",
+      "ipa": "/əˈmeɪzɪŋ/",
+      "pos": "adjective",
+      "meaning": "tuyệt vời, đáng kinh ngạc",
+      "example": "The view from the top of the hill was amazing.",
+      "exampleVi": "Khung cảnh từ đỉnh đồi thật đáng kinh ngạc."
+    },
+    {
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "pos": "verb",
+      "meaning": "leo, trèo",
+      "example": "He has climbed the highest mountain in Vietnam.",
+      "exampleVi": "Anh ấy đã từng leo ngọn núi cao nhất Việt Nam."
+    },
+    {
+      "word": "dive",
+      "ipa": "/daɪv/",
+      "pos": "verb",
+      "meaning": "lặn",
+      "example": "Have you ever dived in the sea to see coral?",
+      "exampleVi": "Bạn đã từng lặn biển để ngắm san hô chưa?"
+    },
+    {
+      "word": "camp",
+      "ipa": "/kæmp/",
+      "pos": "verb",
+      "meaning": "cắm trại",
+      "example": "We camped near a quiet lake last weekend.",
+      "exampleVi": "Chúng tôi đã cắm trại gần một hồ nước yên tĩnh cuối tuần trước."
+    },
+    {
+      "word": "explore",
+      "ipa": "/ɪkˈsplɔː(r)/",
+      "pos": "verb",
+      "meaning": "khám phá",
+      "example": "They love to explore old towns on foot.",
+      "exampleVi": "Họ thích đi bộ khám phá những thị trấn cổ."
+    },
+    {
+      "word": "discover",
+      "ipa": "/dɪˈskʌvə(r)/",
+      "pos": "verb",
+      "meaning": "phát hiện ra, tìm thấy",
+      "example": "We discovered a small waterfall behind the forest.",
+      "exampleVi": "Chúng tôi đã phát hiện ra một thác nước nhỏ phía sau khu rừng."
+    },
+    {
+      "word": "win",
+      "ipa": "/wɪn/",
+      "pos": "verb",
+      "meaning": "chiến thắng, giành được",
+      "example": "Has your school team ever won a big match?",
+      "exampleVi": "Đội trường bạn đã từng thắng một trận đấu lớn chưa?"
+    },
+    {
+      "word": "prize",
+      "ipa": "/praɪz/",
+      "pos": "noun",
+      "meaning": "giải thưởng",
+      "example": "She won first prize in the art contest.",
+      "exampleVi": "Cô ấy đã giành giải nhất trong cuộc thi vẽ."
+    },
+    {
+      "word": "competition",
+      "ipa": "/ˌkɒmpəˈtɪʃn/",
+      "pos": "noun",
+      "meaning": "cuộc thi, sự cạnh tranh",
+      "example": "Over two hundred students joined the English competition.",
+      "exampleVi": "Hơn hai trăm học sinh đã tham gia cuộc thi tiếng Anh."
+    },
+    {
+      "word": "medal",
+      "ipa": "/ˈmedl/",
+      "pos": "noun",
+      "meaning": "huy chương",
+      "example": "He has won three gold medals in swimming.",
+      "exampleVi": "Anh ấy đã giành được ba huy chương vàng môn bơi lội."
+    },
+    {
+      "word": "brave",
+      "ipa": "/breɪv/",
+      "pos": "adjective",
+      "meaning": "dũng cảm",
+      "example": "You are very brave to jump from that high rock!",
+      "exampleVi": "Bạn thật dũng cảm khi nhảy từ tảng đá cao đó!"
+    },
+    {
+      "word": "scary",
+      "ipa": "/ˈskeəri/",
+      "pos": "adjective",
+      "meaning": "đáng sợ",
+      "example": "Walking through a dark cave can be a little scary.",
+      "exampleVi": "Đi bộ qua một hang động tối có thể hơi đáng sợ."
+    },
+    {
+      "word": "famous",
+      "ipa": "/ˈfeɪməs/",
+      "pos": "adjective",
+      "meaning": "nổi tiếng",
+      "example": "Have you ever met a famous singer?",
+      "exampleVi": "Bạn đã từng gặp một ca sĩ nổi tiếng nào chưa?"
+    },
+    {
+      "word": "concert",
+      "ipa": "/ˈkɒnsət/",
+      "pos": "noun",
+      "meaning": "buổi hòa nhạc",
+      "example": "I have never been to a rock concert.",
+      "exampleVi": "Tôi chưa bao giờ đi xem một buổi hòa nhạc rock."
+    },
+    {
+      "word": "cave",
+      "ipa": "/keɪv/",
+      "pos": "noun",
+      "meaning": "hang động",
+      "example": "Son Doong is the largest cave in the world.",
+      "exampleVi": "Sơn Đoòng là hang động lớn nhất thế giới."
+    },
+    {
+      "word": "desert",
+      "ipa": "/ˈdezət/",
+      "pos": "noun",
+      "meaning": "sa mạc",
+      "example": "It is very hot during the day in the desert.",
+      "exampleVi": "Vào ban ngày ở sa mạc trời rất nóng."
+    },
+    {
+      "word": "ride",
+      "ipa": "/raɪd/",
+      "pos": "verb",
+      "meaning": "cưỡi, đi (ngựa, lạc đà, xe đạp)",
+      "example": "Have you ever ridden a horse on the beach?",
+      "exampleVi": "Bạn đã từng cưỡi ngựa trên bãi biển chưa?"
+    },
+    {
+      "word": "perform",
+      "ipa": "/pəˈfɔːm/",
+      "pos": "verb",
+      "meaning": "biểu diễn",
+      "example": "Our band performed in front of five hundred people.",
+      "exampleVi": "Ban nhạc của chúng tôi đã biểu diễn trước năm trăm người."
+    },
+    {
+      "word": "stage",
+      "ipa": "/steɪdʒ/",
+      "pos": "noun",
+      "meaning": "sân khấu",
+      "example": "She felt nervous before she walked onto the stage.",
+      "exampleVi": "Cô ấy cảm thấy hồi hộp trước khi bước lên sân khấu."
+    },
+    {
+      "word": "memory",
+      "ipa": "/ˈmeməri/",
+      "pos": "noun",
+      "meaning": "kỷ niệm, ký ức",
+      "example": "That summer camp gave me my best childhood memory.",
+      "exampleVi": "Trại hè đó đã mang lại cho tôi kỷ niệm tuổi thơ đẹp nhất."
+    }
+  ],
+  "grammar": {
+    "title": "Thì hiện tại hoàn thành với ever / never; been vs gone; phân biệt với quá khứ đơn",
+    "intro": "Chúng ta dùng thì hiện tại hoàn thành (Present Perfect) để nói về những trải nghiệm trong cuộc đời từ quá khứ cho đến hiện tại mà không nêu rõ thời điểm cụ thể. Khi muốn kể chi tiết sự việc đó xảy ra lúc nào, chúng ta chuyển sang thì quá khứ đơn (Past Simple).",
+    "sections": [
+      {
+        "heading": "1. Cấu trúc thì hiện tại hoàn thành (Present Perfect)",
+        "explanation": "Thì hiện tại hoàn thành được tạo bởi trợ động từ have / has cộng với quá khứ phân từ (V3 hoặc V-ed). Với động từ có quy tắc, ta thêm -ed giống quá khứ đơn; với động từ bất quy tắc, ta phải học thuộc cột 3 (V3).",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + have / has + V3/ed", "I have visited Hue. / She has won a prize."],
+          ["Phủ định", "S + haven't / hasn't + V3/ed", "We haven't tried diving. / He hasn't been abroad."],
+          ["Nghi vấn", "Have / Has + S + V3/ed?", "Have you seen snow? / Has she climbed a mountain?"],
+          ["Động từ bất quy tắc phổ biến", "V1 → V2 → V3", "be → was/were → been; go → went → gone; see → saw → seen; ride → rode → ridden; win → won → won; meet → met → met"]
+        ],
+        "examples": [
+          { "en": "I have explored three big caves in Vietnam.", "vi": "Tôi đã khám phá ba hang động lớn ở Việt Nam." },
+          { "en": "She has won two medals in swimming.", "vi": "Cô ấy đã giành được hai huy chương môn bơi lội." },
+          { "en": "They haven't performed on stage before.", "vi": "Họ chưa từng biểu diễn trên sân khấu trước đây." }
+        ]
+      },
+      {
+        "heading": "2. Dùng với ever và never để hỏi và nói về trải nghiệm",
+        "explanation": "Ta đặt ever (đã từng) ngay trước V3/ed trong câu hỏi để hỏi ai đó có từng làm gì trong đời chưa. Ta đặt never (chưa bao giờ) ngay trước V3/ed trong câu khẳng định để mang nghĩa phủ định (không dùng not cùng với never).",
+        "table": [
+          ["Từ", "Vị trí", "Ví dụ"],
+          ["ever", "Have/Has + S + ever + V3/ed?", "Have you ever ridden a camel?"],
+          ["never", "S + have/has + never + V3/ed", "I have never ridden a camel."]
+        ],
+        "examples": [
+          { "en": "Have you ever met a famous person?", "vi": "Bạn đã từng gặp người nổi tiếng nào chưa?" },
+          { "en": "No, I haven't. I have never met anyone famous.", "vi": "Chưa. Tôi chưa bao giờ gặp ai nổi tiếng cả." },
+          { "en": "Has your brother ever travelled abroad?", "vi": "Anh trai bạn đã từng đi nước ngoài chưa?" }
+        ]
+      },
+      {
+        "heading": "3. Phân biệt been và gone",
+        "explanation": "Cả been và gone đều có thể dùng khi nói về việc đi đến một nơi nào đó, nhưng ý nghĩa khác nhau hoàn toàn. Dùng been (to) khi người đó đã đến nơi đó và đã quay trở về. Dùng gone (to) khi người đó đã đi và hiện tại vẫn đang ở đó (chưa về).",
+        "table": [
+          ["Từ", "Ý nghĩa", "Ví dụ"],
+          ["have/has been to", "Đã từng đến và đã về", "Lan has been to Japan. (Lan đã từng đi Nhật và hiện đang ở nhà.)"],
+          ["have/has gone to", "Đã đi và vẫn đang ở đó", "Lan has gone to Japan. (Lan đã đi Nhật và hiện vẫn đang ở Nhật.)"]
+        ],
+        "examples": [
+          { "en": "I have been to Da Lat twice. It is lovely.", "vi": "Tôi đã từng đến Đà Lạt hai lần. Nơi đó rất dễ thương." },
+          { "en": "Where is Nam? – He has gone to the sports centre.", "vi": "Nam đâu rồi? – Cậu ấy đi đến trung tâm thể thao rồi (chưa về)." },
+          { "en": "Have you ever been to a desert?", "vi": "Bạn đã từng đến sa mạc bao giờ chưa?" }
+        ]
+      },
+      {
+        "heading": "4. Hiện tại hoàn thành vs Quá khứ đơn",
+        "explanation": "Dùng hiện tại hoàn thành khi nói về trải nghiệm chung trong đời (không có mốc thời gian cụ thể). Dùng quá khứ đơn khi có thời gian cụ thể trong quá khứ (yesterday, last year, in 2022, two days ago) hoặc khi hỏi chi tiết với When / Where / Who.",
+        "table": [
+          ["Thì", "Khi nào dùng", "Ví dụ"],
+          ["Hiện tại hoàn thành", "Trải nghiệm chung, không rõ thời điểm", "Have you ever been to Thailand? – Yes, I have."],
+          ["Quá khứ đơn", "Có thời gian cụ thể hoặc kể chi tiết chuyến đi", "When did you go? – I went there in 2023."]
+        ],
+        "examples": [
+          { "en": "I have climbed Fansipan. I climbed it two years ago.", "vi": "Tôi đã từng leo Fansipan. Tôi leo nó hai năm trước." },
+          { "en": "She has won a photography prize. She won it last month.", "vi": "Cô ấy đã từng đoạt giải nhiếp ảnh. Cô ấy đoạt giải tháng trước." },
+          { "en": "Have you ever seen a shark? – Yes, I saw one at an aquarium in 2021.", "vi": "Bạn đã từng thấy cá mập chưa? – Rồi, tôi thấy một con ở thủy cung năm 2021." }
+        ]
+      }
+    ],
+    "tips": [
+      "Không dùng not cùng với never: ❌ I haven't never been abroad. → ✅ I have never been abroad.",
+      "Không dùng thì hiện tại hoàn thành với mốc thời gian quá khứ cụ thể: ❌ I have visited Japan last year. → ✅ I visited Japan last year.",
+      "Nhớ dùng V3 (quá khứ phân từ), không dùng V2 khi hai dạng khác nhau: ❌ Have you ever rode a horse? → ✅ Have you ever ridden a horse?",
+      "Đừng nhầm been và gone khi hỏi trải nghiệm: ❌ Have you ever gone to London? → ✅ Have you ever been to London?"
+    ]
+  },
+  "reading": {
+    "title": "My Aunt's Amazing Life",
+    "text": "My aunt Linh is the most adventurous person in my family. She is a travel photographer, and she has had so many amazing experiences. She has been abroad to eighteen countries and has explored places that most people only see in books.\n\nLinh has climbed Fansipan, the highest mountain in Vietnam, and she has also explored a huge cave in Quang Binh. Three years ago, she travelled to Morocco. She camped in the desert under the stars and rode a camel for the first time. She says it was an unforgettable memory. Linh has also won first prize in an international photo competition. Last year, she went to Japan for a month and performed a short talk on stage about her adventures. However, she has never dived in the deep ocean because she thinks sharks are too scary!\n\nRight now, Aunt Linh is not in Hanoi. She has gone to Peru to take photos of the mountains and discover local food. As for me, I have never been abroad. I only climbed a small hill near Da Lat two years ago, and I have never won any medals or prizes. Next summer, I am going to travel with Aunt Linh for two weeks. I can't wait to start my own adventure!",
+    "translation": "Cô Linh của tôi là người ưa phiêu lưu nhất trong gia đình tôi. Cô ấy là một nhiếp ảnh gia du lịch, và cô ấy đã có rất nhiều trải nghiệm đáng kinh ngạc. Cô ấy đã từng đi nước ngoài đến mười tám quốc gia và đã khám phá những nơi mà hầu hết mọi người chỉ thấy trong sách.\n\nCô Linh đã từng leo đỉnh Fansipan, ngọn núi cao nhất Việt Nam, và cô ấy cũng đã khám phá một hang động khổng lồ ở Quảng Bình. Ba năm trước, cô ấy đã đi du lịch đến Ma-rốc. Cô ấy đã cắm trại trên sa mạc dưới bầu trời sao và lần đầu tiên cưỡi lạc đà. Cô ấy nói đó là một kỷ niệm khó quên. Cô Linh cũng đã giành giải nhất trong một cuộc thi ảnh quốc tế. Năm ngoái, cô ấy đã đến Nhật Bản trong một tháng và có một bài nói ngắn trên sân khấu về những cuộc phiêu lưu của mình. Tuy nhiên, cô ấy chưa bao giờ lặn dưới đại dương sâu vì cô ấy nghĩ cá mập quá đáng sợ!\n\nNgay lúc này, cô Linh không ở Hà Nội. Cô ấy đã đi Peru để chụp ảnh núi non và khám phá ẩm thực địa phương. Còn tôi thì chưa bao giờ ra nước ngoài. Tôi mới chỉ leo một ngọn đồi nhỏ gần Đà Lạt cách đây hai năm, và tôi chưa từng giành được huy chương hay giải thưởng nào. Mùa hè tới, tôi sẽ đi du lịch cùng cô Linh trong hai tuần. Tôi rất háo hức để bắt đầu cuộc phiêu lưu của riêng mình!"
+  },
+  "listening": {
+    "title": "Have You Ever Done Anything Unusual?",
+    "context": "Minh và Emma trò chuyện ở quán cà phê về những trải nghiệm đáng nhớ trong cuộc sống.",
+    "lines": [
+      { "speaker": "Emma", "gender": "female", "text": "Hey Minh, we're doing a class survey about life experiences. Can I ask you a few questions?" },
+      { "speaker": "Minh", "gender": "male", "text": "Sure, Emma! Go ahead." },
+      { "speaker": "Emma", "gender": "female", "text": "First, have you ever been abroad?" },
+      { "speaker": "Minh", "gender": "male", "text": "Yes, I have. I've been to Thailand and Singapore. I went to Bangkok with my family last year." },
+      { "speaker": "Emma", "gender": "female", "text": "Nice! And have you ever climbed a mountain or camped in a cave?" },
+      { "speaker": "Minh", "gender": "male", "text": "I've climbed a mountain in northern Vietnam, but I've never camped in a cave. What about you?" },
+      { "speaker": "Emma", "gender": "female", "text": "I've never slept in a cave either, because dark places are scary for me. But I've dived in the ocean in Australia!" },
+      { "speaker": "Minh", "gender": "male", "text": "Whoa, you're so brave! When did you do that?" },
+      { "speaker": "Emma", "gender": "female", "text": "I did it in 2023 when I visited my uncle. I saw amazing colourful fish, and it was a great adventure." },
+      { "speaker": "Minh", "gender": "male", "text": "Have you ever won a prize or a medal?" },
+      { "speaker": "Emma", "gender": "female", "text": "Yes, I won a silver medal in a school swimming competition two years ago. How about you?" },
+      { "speaker": "Minh", "gender": "male", "text": "I've never won a sports prize, but I've performed guitar on stage at a local concert." },
+      { "speaker": "Emma", "gender": "female", "text": "Really? That's a cool achievement! By the way, where is your brother Nam today?" },
+      { "speaker": "Minh", "gender": "male", "text": "Oh, he isn't here. He has gone to Da Nang for a surfing trip this week." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph (70–90 words) about your life experiences. Mention at least two things you have done (with details in the past simple) and two things you have never done.",
+    "promptVi": "Viết một đoạn văn ngắn (70–90 từ) về trải nghiệm cuộc sống của bạn. Nêu ít nhất hai điều bạn đã từng làm (kèm chi tiết ở thì quá khứ đơn) và hai điều bạn chưa bao giờ làm.",
+    "minWords": 70,
+    "checklist": [
+      "Dùng thì hiện tại hoàn thành với have/has + V3/ed để giới thiệu trải nghiệm",
+      "Dùng thì quá khứ đơn để kể chi tiết thời gian và sự việc cụ thể",
+      "Dùng never để nói về ít nhất hai điều bạn chưa từng làm",
+      "Sử dụng ít nhất 4 từ vựng mới của bài (experience, adventure, climb, abroad, prize, memory...)"
+    ],
+    "usefulPhrases": [
+      "I have had some exciting experiences in my life.",
+      "I have been to ... / I have climbed ...",
+      "Last year / Two years ago, I went to ...",
+      "It was an amazing memory.",
+      "However, I have never ...",
+      "In the future, I am going to ..."
+    ],
+    "sampleAnswer": "I have had some exciting experiences in my life. First, I have climbed a small mountain near Da Lat. I went there with my friends two years ago, and the view at the top was amazing. Second, I have performed on stage at my school concert. I played the guitar last winter, and it was a wonderful memory. However, I have never been abroad, and I have never dived in the sea because I think deep water is a bit scary. Next year, I am going to travel to Thailand for a new adventure."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Walking alone in a dark forest at night is really ___.",
+      "options": ["scary", "famous", "brave", "abroad"],
+      "answer": 0,
+      "explanation": "scary nghĩa là đáng sợ, phù hợp với việc đi một mình trong rừng tối."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My sister won a gold ___ in the swimming competition.",
+      "options": ["stage", "cave", "medal", "desert"],
+      "answer": 2,
+      "explanation": "medal nghĩa là huy chương (gold medal = huy chương vàng)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "He wants to live ___ in Japan or Australia for a year.",
+      "options": ["ever", "never", "unusual", "abroad"],
+      "answer": 3,
+      "explanation": "abroad nghĩa là ở nước ngoài (live abroad = sống ở nước ngoài)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Son Doong is a very famous ___ in Quang Binh, Vietnam.",
+      "options": ["desert", "cave", "concert", "prize"],
+      "answer": 1,
+      "explanation": "cave nghĩa là hang động."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Finishing a 42-kilometre race is a huge ___.",
+      "options": ["achievement", "competition", "stage", "memory"],
+      "answer": 0,
+      "explanation": "achievement nghĩa là thành tựu, thành tích."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The singer walked onto the ___ and everyone cheered.",
+      "options": ["adventure", "cave", "stage", "desert"],
+      "answer": 2,
+      "explanation": "stage nghĩa là sân khấu (walk onto the stage = bước lên sân khấu)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We love to ___ new cities and try local street food.",
+      "answer": "explore",
+      "accept": ["explore"],
+      "hint": "Động từ nghĩa là 'khám phá' (bắt đầu bằng e)",
+      "explanation": "explore nghĩa là khám phá (một địa điểm, thành phố)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "She is very ___ because she jumped from an aeroplane with a parachute.",
+      "answer": "brave",
+      "accept": ["brave"],
+      "hint": "Tính từ nghĩa là 'dũng cảm' (bắt đầu bằng b)",
+      "explanation": "brave nghĩa là dũng cảm."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We decided to ___ in the mountains and sleep in a tent.",
+      "answer": "camp",
+      "accept": ["camp"],
+      "hint": "Động từ nghĩa là 'cắm trại'",
+      "explanation": "camp nghĩa là cắm trại."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "That trip to Ha Long Bay is my favourite childhood ___.",
+      "answer": "memory",
+      "accept": ["memory"],
+      "hint": "Danh từ nghĩa là 'kỷ niệm' (bắt đầu bằng m)",
+      "explanation": "memory nghĩa là kỷ niệm, ký ức."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ you ever ridden a horse?",
+      "options": ["Did", "Have", "Has", "Are"],
+      "answer": 1,
+      "explanation": "Hỏi về trải nghiệm với ever dùng thì hiện tại hoàn thành: Have + you + ever + V3."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My brother has ___ been to Europe, so he wants to go next year.",
+      "options": ["ever", "not", "never", "no"],
+      "answer": 2,
+      "explanation": "never đặt sau have/has để diễn tả 'chưa bao giờ'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Where is Mai? – She isn't at home. She has ___ to the library.",
+      "options": ["gone", "been", "went", "go"],
+      "answer": 0,
+      "explanation": "Dùng has gone to vì Mai đã đi và hiện vẫn đang ở thư viện (chưa về)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I have ___ to Singapore three times. I love the food there!",
+      "options": ["gone", "go", "went", "been"],
+      "answer": 3,
+      "explanation": "Dùng have been to để nói đã từng đến một nơi và đã trở về."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We ___ a famous actor at the airport last week.",
+      "options": ["have seen", "saw", "seen", "see"],
+      "answer": 1,
+      "explanation": "Có mốc thời gian cụ thể trong quá khứ (last week) nên phải dùng thì quá khứ đơn: saw."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Has Lan ever ___ a prize in a singing competition?",
+      "options": ["win", "winning", "won", "wins"],
+      "answer": 2,
+      "explanation": "Quá khứ phân từ (V3) của win là won."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "A: Have you ever climbed a mountain? – B: Yes, I ___. I climbed Mount Langbiang in 2022.",
+      "options": ["did", "am", "was", "have"],
+      "answer": 3,
+      "explanation": "Câu hỏi bắt đầu bằng Have you...? nên câu trả lời ngắn là Yes, I have."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She ___ (never / dive) in the sea before.",
+      "answer": "has never dived",
+      "accept": ["has never dived", "'s never dived"],
+      "hint": "Thì hiện tại hoàn thành với chủ ngữ ngôi thứ ba số ít",
+      "explanation": "Chủ ngữ She đi với has + never + V-ed (dived)."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Have they ever ___ (ride) a camel in the desert?",
+      "answer": "ridden",
+      "accept": ["ridden"],
+      "hint": "Dạng V3 (quá khứ phân từ) của động từ ride",
+      "explanation": "Động từ bất quy tắc: ride → rode → ridden."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "When ___ (you / visit) Quang Binh? – Two years ago.",
+      "answer": "did you visit",
+      "accept": ["did you visit"],
+      "hint": "Câu hỏi với When về thời điểm cụ thể trong quá khứ",
+      "explanation": "Hỏi thời điểm cụ thể trong quá khứ với When luôn dùng quá khứ đơn: did you visit."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I ___ (be) to Thailand twice, and I really enjoyed it.",
+      "answer": "have been",
+      "accept": ["have been", "'ve been"],
+      "hint": "Đã từng đến và đã về",
+      "explanation": "Diễn tả trải nghiệm từng đến một nơi dùng have been to."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Tom ___ (go) to Hue on holiday. He is coming back next Monday.",
+      "answer": "has gone",
+      "accept": ["has gone", "'s gone"],
+      "hint": "Đã đi và hiện vẫn đang ở đó",
+      "explanation": "Tom đang ở Huế và chưa về nên dùng has gone."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is Aunt Linh's job?",
+      "options": ["A tour guide", "A travel photographer", "A mountain climber", "A history teacher"],
+      "answer": 1,
+      "explanation": "Bài đọc viết: 'She is a travel photographer'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How many countries has Aunt Linh visited?",
+      "options": ["Eight", "Ten", "Eighteen", "Eighty"],
+      "answer": 2,
+      "explanation": "Bài đọc viết: 'She has been abroad to eighteen countries'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What did Aunt Linh do in Morocco three years ago?",
+      "options": ["She explored a huge cave.", "She dived in the deep ocean.", "She performed a talk on stage.", "She camped in the desert and rode a camel."],
+      "answer": 3,
+      "explanation": "Đoạn 2 nêu: 'Three years ago, she travelled to Morocco. She camped in the desert under the stars and rode a camel for the first time.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why has Aunt Linh never dived in the deep ocean?",
+      "options": ["Because she thinks sharks are too scary.", "Because she can't swim.", "Because she doesn't like cold water.", "Because she hasn't had time."],
+      "answer": 0,
+      "explanation": "Bài đọc viết: 'she has never dived in the deep ocean because she thinks sharks are too scary!'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where is Aunt Linh right now?",
+      "options": ["In Hanoi", "In Japan", "In Peru", "In Da Lat"],
+      "answer": 2,
+      "explanation": "Đoạn 3 nêu: 'Right now, Aunt Linh is not in Hanoi. She has gone to Peru'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Aunt Linh won first prize in an international photo competition.",
+      "answer": true,
+      "explanation": "Đúng – đoạn 2 viết: 'Linh has also won first prize in an international photo competition.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer has been abroad with Aunt Linh before.",
+      "answer": false,
+      "explanation": "Sai – tác giả viết: 'As for me, I have never been abroad.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer is going to travel with Aunt Linh next summer.",
+      "answer": true,
+      "explanation": "Đúng – đoạn cuối viết: 'Next summer, I am going to travel with Aunt Linh for two weeks.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Which two countries has Minh been to?",
+      "options": ["Japan and Korea", "Thailand and Singapore", "Australia and Thailand", "Singapore and Peru"],
+      "answer": 1,
+      "explanation": "Minh nói: 'I've been to Thailand and Singapore.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "When did Emma dive in the ocean in Australia?",
+      "options": ["Last year", "Two years ago", "In 2023", "Last week"],
+      "answer": 2,
+      "explanation": "Emma nói: 'I did it in 2023 when I visited my uncle.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What has Minh done on stage?",
+      "options": ["He sang a song.", "He won a swimming medal.", "He gave a talk.", "He performed guitar at a local concert."],
+      "answer": 3,
+      "explanation": "Minh nói: 'I've performed guitar on stage at a local concert.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Both Minh and Emma have never camped or slept in a cave.",
+      "answer": true,
+      "explanation": "Đúng – Minh nói 'I've never camped in a cave' và Emma nói 'I've never slept in a cave either'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Minh's brother Nam is at home in Hanoi today.",
+      "answer": false,
+      "explanation": "Sai – Minh nói: 'He isn't here. He has gone to Da Nang for a surfing trip this week.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Have you ever been abroad?",
+      "explanation": "Câu hỏi kinh điển với thì hiện tại hoàn thành: Have you ever been abroad?"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I have never camped in a cave.",
+      "explanation": "Câu dùng never sau have để diễn tả trải nghiệm chưa từng có."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "He has gone to Da Nang for a surfing trip.",
+      "explanation": "Dùng has gone to vì anh ấy đã đi và hiện vẫn đang ở Đà Nẵng."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn đã từng leo một ngọn núi chưa?",
+      "words": ["climbed", "you", "mountain?", "Have", "a", "ever"],
+      "answer": "Have you ever climbed a mountain?",
+      "explanation": "Cấu trúc câu hỏi trải nghiệm: Have + S + ever + V3/ed + O?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi chưa bao giờ cưỡi một con lạc đà.",
+      "words": ["never", "a", "have", "camel.", "ridden", "I"],
+      "answer": "I have never ridden a camel.",
+      "explanation": "Cấu trúc với never: S + have + never + V3 + O."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy đã giành được một huy chương vàng năm ngoái.",
+      "words": ["gold", "won", "last", "She", "year.", "medal", "a"],
+      "answer": "She won a gold medal last year.",
+      "explanation": "Có mốc thời gian last year nên dùng thì quá khứ đơn (won)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh trai tôi đã đi Nhật Bản rồi (hiện vẫn ở đó).",
+      "words": ["Japan.", "has", "brother", "to", "My", "gone"],
+      "answer": "My brother has gone to Japan.",
+      "explanation": "Dùng has gone to để chỉ người đó đã đi và chưa trở về."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bạn đã từng đi xem một buổi hòa nhạc chưa?",
+      "answer": "Have you ever been to a concert?",
+      "accept": ["Have you ever been to a concert?", "Have you ever been to a concert"],
+      "explanation": "Dùng Have you ever been to... để hỏi ai đó đã từng đến một sự kiện/nơi nào chưa."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi chưa bao giờ gặp một người nổi tiếng.",
+      "answer": "I have never met a famous person.",
+      "accept": ["I have never met a famous person.", "I've never met a famous person.", "I have never met a famous person", "I've never met a famous person"],
+      "explanation": "Quá khứ phân từ của meet là met; đặt never ngay sau have."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Chúng tôi đã khám phá một hang động lớn vào mùa hè năm ngoái.",
+      "answer": "We explored a big cave last summer.",
+      "accept": ["We explored a big cave last summer.", "We explored a large cave last summer.", "We explored a big cave last summer", "We explored a large cave last summer"],
+      "explanation": "Có thời gian cụ thể 'last summer' nên dùng thì quá khứ đơn (explored)."
+    }
+  ]
+}

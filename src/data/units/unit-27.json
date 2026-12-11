@@ -1,0 +1,876 @@
+{
+  "id": 27,
+  "level": "B1",
+  "title": "Customs and culture",
+  "titleVi": "Phong tục & văn hóa",
+  "objectives": [
+    "Sử dụng từ vựng về phong tục, lễ hội, phép lịch sự và sự khác biệt văn hóa",
+    "Dùng mệnh đề quan hệ xác định với who, which, that, where và whose",
+    "Đọc hiểu và trao đổi về truyền thống Việt Nam và văn hóa các nước",
+    "Viết đoạn văn giới thiệu một phong tục hoặc lễ hội truyền thống"
+  ],
+  "vocabulary": [
+    {
+      "word": "custom",
+      "ipa": "/ˈkʌstəm/",
+      "pos": "noun",
+      "meaning": "phong tục, tập quán",
+      "example": "Giving lucky money to children is a popular Tet custom in Vietnam.",
+      "exampleVi": "Tặng tiền lì xì cho trẻ em là một phong tục Tết phổ biến ở Việt Nam."
+    },
+    {
+      "word": "tradition",
+      "ipa": "/trəˈdɪʃn/",
+      "pos": "noun",
+      "meaning": "truyền thống",
+      "example": "My family keeps the tradition of making banh chung before the Lunar New Year.",
+      "exampleVi": "Gia đình tôi giữ truyền thống gói bánh chưng trước Tết Nguyên đán."
+    },
+    {
+      "word": "traditional",
+      "ipa": "/trəˈdɪʃənl/",
+      "pos": "adjective",
+      "meaning": "mang tính truyền thống",
+      "example": "Many women wear traditional ao dai during important festivals.",
+      "exampleVi": "Nhiều phụ nữ mặc áo dài truyền thống trong các lễ hội quan trọng."
+    },
+    {
+      "word": "culture",
+      "ipa": "/ˈkʌltʃə(r)/",
+      "pos": "noun",
+      "meaning": "văn hóa",
+      "example": "Travelling abroad helps you learn about a new culture.",
+      "exampleVi": "Đi du lịch nước ngoài giúp bạn tìm hiểu về một nền văn hóa mới."
+    },
+    {
+      "word": "cultural",
+      "ipa": "/ˈkʌltʃərəl/",
+      "pos": "adjective",
+      "meaning": "thuộc về văn hóa",
+      "example": "We attended a cultural event that showed folk dances from different regions.",
+      "exampleVi": "Chúng tôi đã tham dự một sự kiện văn hóa trình diễn các điệu múa dân gian từ nhiều vùng miền."
+    },
+    {
+      "word": "festival",
+      "ipa": "/ˈfestɪvl/",
+      "pos": "noun",
+      "meaning": "lễ hội",
+      "example": "The Mid-Autumn Festival is a special time for children and families.",
+      "exampleVi": "Tết Trung thu là dịp đặc biệt dành cho trẻ em và gia đình."
+    },
+    {
+      "word": "ceremony",
+      "ipa": "/ˈserəməni/",
+      "pos": "noun",
+      "meaning": "nghi lễ, buổi lễ",
+      "example": "The wedding ceremony took place in a hall where two hundred guests gathered.",
+      "exampleVi": "Lễ cưới diễn ra trong một hội trường nơi hai trăm vị khách tụ họp."
+    },
+    {
+      "word": "celebrate",
+      "ipa": "/ˈselɪbreɪt/",
+      "pos": "verb",
+      "meaning": "ăn mừng, kỷ niệm",
+      "example": "People in Vietnam celebrate Tet with family meals and fireworks.",
+      "exampleVi": "Người dân ở Việt Nam ăn mừng Tết bằng những bữa cơm gia đình và pháo hoa."
+    },
+    {
+      "word": "celebration",
+      "ipa": "/ˌselɪˈbreɪʃn/",
+      "pos": "noun",
+      "meaning": "sự ăn mừng, lễ kỷ niệm",
+      "example": "The street celebration lasted until midnight with music and dancing.",
+      "exampleVi": "Lễ kỷ niệm trên đường phố kéo dài đến nửa đêm với âm nhạc và khiêu vũ."
+    },
+    {
+      "word": "etiquette",
+      "ipa": "/ˈetɪket/",
+      "pos": "noun",
+      "meaning": "phép lịch sự, nghi thức xã giao",
+      "example": "Before visiting Japan, you should learn some basic dining etiquette.",
+      "exampleVi": "Trước khi đến Nhật Bản, bạn nên học một vài phép lịch sự cơ bản trên bàn ăn."
+    },
+    {
+      "word": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pos": "adjective",
+      "meaning": "lịch sự",
+      "example": "It is polite to use both hands when you give a gift to an older person.",
+      "exampleVi": "Dùng cả hai tay khi tặng quà cho người lớn tuổi là phép lịch sự."
+    },
+    {
+      "word": "rude",
+      "ipa": "/ruːd/",
+      "pos": "adjective",
+      "meaning": "bất lịch sự, thô lỗ",
+      "example": "In many Asian countries, pointing at people with your finger is considered rude.",
+      "exampleVi": "Ở nhiều nước châu Á, chỉ tay vào người khác bị coi là bất lịch sự."
+    },
+    {
+      "word": "respect",
+      "ipa": "/rɪˈspekt/",
+      "pos": "noun",
+      "meaning": "sự tôn trọng",
+      "example": "Younger people show respect for their elders by greeting them first.",
+      "exampleVi": "Người trẻ thể hiện sự tôn trọng với người lớn tuổi bằng cách chào hỏi họ trước."
+    },
+    {
+      "word": "respectful",
+      "ipa": "/rɪˈspektfl/",
+      "pos": "adjective",
+      "meaning": "tôn trọng, lễ phép",
+      "example": "Visitors should wear respectful clothes when they enter a pagoda.",
+      "exampleVi": "Du khách nên mặc trang phục lịch sự, tôn nghiêm khi bước vào chùa."
+    },
+    {
+      "word": "ancestor",
+      "ipa": "/ˈænsestə(r)/",
+      "pos": "noun",
+      "meaning": "tổ tiên",
+      "example": "Many Vietnamese families have an altar to remember their ancestors.",
+      "exampleVi": "Nhiều gia đình Việt Nam có bàn thờ để tưởng nhớ tổ tiên của mình."
+    },
+    {
+      "word": "generation",
+      "ipa": "/ˌdʒenəˈreɪʃn/",
+      "pos": "noun",
+      "meaning": "thế hệ",
+      "example": "Three generations of my family live in the same house.",
+      "exampleVi": "Ba thế hệ trong gia đình tôi sống trong cùng một ngôi nhà."
+    },
+    {
+      "word": "heritage",
+      "ipa": "/ˈherɪtɪdʒ/",
+      "pos": "noun",
+      "meaning": "di sản",
+      "example": "Hoi An Ancient Town is a cultural heritage site that attracts millions of tourists.",
+      "exampleVi": "Phố cổ Hội An là một di sản văn hóa thu hút hàng triệu khách du lịch."
+    },
+    {
+      "word": "host",
+      "ipa": "/həʊst/",
+      "pos": "noun",
+      "meaning": "chủ nhà, người tiếp đón",
+      "example": "Always thank the host before you leave a dinner party.",
+      "exampleVi": "Hãy luôn cảm ơn chủ nhà trước khi bạn rời khỏi một bữa tiệc tối."
+    },
+    {
+      "word": "guest",
+      "ipa": "/ɡest/",
+      "pos": "noun",
+      "meaning": "khách, vị khách",
+      "example": "The host offered hot green tea to every guest who arrived.",
+      "exampleVi": "Chủ nhà mời trà xanh nóng cho mọi vị khách đến chơi."
+    },
+    {
+      "word": "bow",
+      "ipa": "/baʊ/",
+      "pos": "verb",
+      "meaning": "cúi chào",
+      "example": "In Japan, people often bow when they meet someone for the first time.",
+      "exampleVi": "Ở Nhật Bản, mọi người thường cúi chào khi gặp ai đó lần đầu tiên."
+    },
+    {
+      "word": "greet",
+      "ipa": "/ɡriːt/",
+      "pos": "verb",
+      "meaning": "chào hỏi",
+      "example": "How do people usually greet each other in your country?",
+      "exampleVi": "Mọi người ở nước bạn thường chào hỏi nhau như thế nào?"
+    },
+    {
+      "word": "gesture",
+      "ipa": "/ˈdʒestʃə(r)/",
+      "pos": "noun",
+      "meaning": "cử chỉ, điệu bộ",
+      "example": "A gesture that is friendly in one country can have a different meaning in another.",
+      "exampleVi": "Một cử chỉ thân thiện ở nước này có thể mang ý nghĩa khác ở nước khác."
+    },
+    {
+      "word": "symbol",
+      "ipa": "/ˈsɪmbl/",
+      "pos": "noun",
+      "meaning": "biểu tượng",
+      "example": "The lotus flower is a symbol of purity in Vietnamese culture.",
+      "exampleVi": "Hoa sen là biểu tượng của sự thuần khiết trong văn hóa Việt Nam."
+    },
+    {
+      "word": "lantern",
+      "ipa": "/ˈlæntən/",
+      "pos": "noun",
+      "meaning": "đèn lồng",
+      "example": "Colourful lanterns hang along the streets of Hoi An every evening.",
+      "exampleVi": "Những chiếc đèn lồng đầy màu sắc treo dọc các con phố Hội An mỗi tối."
+    },
+    {
+      "word": "parade",
+      "ipa": "/pəˈreɪd/",
+      "pos": "noun",
+      "meaning": "cuộc diễu hành",
+      "example": "Children carried star-shaped lanterns during the Mid-Autumn parade.",
+      "exampleVi": "Trẻ em cầm đèn ông sao trong cuộc diễu hành Trung thu."
+    },
+    {
+      "word": "offering",
+      "ipa": "/ˈɒfərɪŋ/",
+      "pos": "noun",
+      "meaning": "lễ vật, đồ cúng",
+      "example": "Families place fruit, flowers, and incense as an offering on the altar.",
+      "exampleVi": "Các gia đình đặt hoa quả, hoa tươi và hương làm lễ vật trên bàn thờ."
+    },
+    {
+      "word": "take off",
+      "ipa": "/teɪk ɒf/",
+      "pos": "phrasal verb",
+      "meaning": "cởi ra (giày, mũ, áo khoác)",
+      "example": "Please take off your shoes before you walk into the living room.",
+      "exampleVi": "Vui lòng cởi giày trước khi bước vào phòng khách."
+    },
+    {
+      "word": "pass down",
+      "ipa": "/pɑːs daʊn/",
+      "pos": "phrasal verb",
+      "meaning": "truyền lại (cho thế hệ sau)",
+      "example": "Grandparents pass down folk stories and recipes to younger generations.",
+      "exampleVi": "Ông bà truyền lại những câu chuyện dân gian và công thức nấu ăn cho các thế hệ trẻ."
+    }
+  ],
+  "grammar": {
+    "title": "Mệnh đề quan hệ xác định (Defining relative clauses)",
+    "intro": "Mệnh đề quan hệ xác định dùng để bổ sung thông tin cần thiết nhằm xác định rõ người, vật, địa điểm hoặc sự sở hữu mà ta đang nhắc đến. Nếu bỏ mệnh đề này đi, câu sẽ không đủ nghĩa rõ ràng. Ta dùng các đại từ và trạng từ quan hệ: who, which, that, where, whose.",
+    "sections": [
+      {
+        "heading": "1. Đại từ quan hệ: who, which, that",
+        "explanation": "Dùng 'who' cho người, 'which' cho vật/sự việc/động vật. Trong mệnh đề quan hệ xác định, 'that' có thể thay thế cho cả 'who' và 'which' (rất phổ biến trong văn nói và văn viết hằng ngày).",
+        "table": [
+          ["Đại từ", "Dùng cho", "Ví dụ"],
+          ["who / that", "Người", "The woman who/that lives next door is Japanese."],
+          ["which / that", "Vật, sự việc, phong tục", "Tet is a festival which/that brings families together."]
+        ],
+        "examples": [
+          {
+            "en": "A host is a person who invites guests to their home.",
+            "vi": "Chủ nhà là người mời khách đến nhà của họ."
+          },
+          {
+            "en": "Ao dai is a traditional dress which Vietnamese women wear on special occasions.",
+            "vi": "Áo dài là trang phục truyền thống mà phụ nữ Việt Nam mặc vào những dịp đặc biệt."
+          },
+          {
+            "en": "I met a tour guide that spoke four languages.",
+            "vi": "Tôi đã gặp một hướng dẫn viên nói được bốn thứ tiếng."
+          },
+          {
+            "en": "The customs that we follow today started centuries ago.",
+            "vi": "Những phong tục mà chúng ta giữ gìn hôm nay đã bắt đầu từ nhiều thế kỷ trước."
+          }
+        ]
+      },
+      {
+        "heading": "2. Trạng từ quan hệ 'where' và đại từ sở hữu 'whose'",
+        "explanation": "Dùng 'where' để chỉ nơi chốn (tương đương 'in which' / 'at which'). Dùng 'whose' để chỉ sự sở hữu (của ai, của cái gì), và ngay sau 'whose' luôn là một danh từ.",
+        "table": [
+          ["Từ quan hệ", "Chức năng", "Cấu trúc", "Ví dụ"],
+          ["where", "Chỉ nơi chốn (nơi mà...)", "N (địa điểm) + where + S + V", "Hoi An is a town where people hang colourful lanterns."],
+          ["whose", "Chỉ sở hữu (có ... là ...)", "N + whose + N + V", "I have a friend whose family celebrates two New Years."]
+        ],
+        "examples": [
+          {
+            "en": "This is the pagoda where my grandparents go every Tet.",
+            "vi": "Đây là ngôi chùa nơi ông bà tôi đến vào mỗi dịp Tết."
+          },
+          {
+            "en": "Japan is a country where people bow to greet each other.",
+            "vi": "Nhật Bản là quốc gia nơi mọi người cúi chào để chào hỏi nhau."
+          },
+          {
+            "en": "She is a writer whose books explain Asian etiquette.",
+            "vi": "Cô ấy là một nhà văn có những cuốn sách giải thích về phép lịch sự châu Á."
+          },
+          {
+            "en": "We stayed with a host whose house was over a hundred years old.",
+            "vi": "Chúng tôi đã ở nhà một người chủ có ngôi nhà hơn một trăm năm tuổi."
+          }
+        ]
+      },
+      {
+        "heading": "3. Khi nào có thể lược bỏ who / which / that?",
+        "explanation": "Khi who, which, hoặc that đóng vai trò TÂN NGỮ (ngay sau nó có một chủ ngữ khác + động từ), ta có thể bỏ nó đi. Khi nó đóng vai trò CHỦ NGỮ (ngay sau nó là động từ), ta KHÔNG được bỏ.",
+        "table": [
+          ["Vai trò", "Có thể bỏ?", "Ví dụ"],
+          ["Chủ ngữ (theo sau là V)", "Không", "The guest who arrived early brought flowers. (Không bỏ 'who')"],
+          ["Tân ngữ (theo sau là S + V)", "Có", "The gift (which/that) she gave me was a silk scarf."]
+        ],
+        "examples": [
+          {
+            "en": "The food (that) my grandmother cooked for Tet was delicious.",
+            "vi": "Món ăn mà bà tôi nấu cho dịp Tết rất ngon."
+          },
+          {
+            "en": "The people (who) we met in Hue were very polite.",
+            "vi": "Những người chúng tôi gặp ở Huế rất lịch sự."
+          },
+          {
+            "en": "The festival which happens in autumn is my favourite.",
+            "vi": "Lễ hội diễn ra vào mùa thu là lễ hội tôi thích nhất. (Không bỏ được 'which')"
+          }
+        ]
+      },
+      {
+        "heading": "4. Phân biệt 'where' và 'which' với danh từ chỉ địa điểm",
+        "explanation": "Không phải cứ thấy địa điểm là dùng 'where'! Nếu địa điểm đó là nơi hành động xảy ra ('ở đó'), dùng 'where' + S + V. Nếu địa điểm đó là chủ ngữ hoặc tân ngữ của động từ trong mệnh đề quan hệ, dùng 'which' hoặc 'that'.",
+        "table": [
+          ["Từ", "Ý nghĩa", "Ví dụ"],
+          ["where", "nơi mà (ở đó có chuyện gì xảy ra)", "That is the restaurant where we had dinner."],
+          ["which / that", "cái mà (được miêu tả hoặc là tân ngữ)", "That is the restaurant which serves traditional food."]
+        ],
+        "examples": [
+          {
+            "en": "Hue is a city where emperors lived in the past.",
+            "vi": "Huế là thành phố nơi các vị vua từng sinh sống trong quá khứ."
+          },
+          {
+            "en": "Hue is a city which has rich cultural heritage.",
+            "vi": "Huế là một thành phố có di sản văn hóa phong phú."
+          },
+          {
+            "en": "The museum that we visited yesterday was very crowded.",
+            "vi": "Bảo tàng mà chúng tôi đã ghé thăm hôm qua rất đông người."
+          }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay lặp lại đại từ trong mệnh đề quan hệ: ❌ The gift which I bought it was expensive → ✅ The gift which I bought was expensive.",
+      "Đừng nhầm 'whose' (của ai) với 'who's' (= who is / who has): ❌ The student who's parents live in Hanoi → ✅ The student whose parents live in Hanoi.",
+      "Kiểm tra động từ sau danh từ chỉ địa điểm trước khi chọn 'where' hay 'which': nếu ngay sau chỗ trống là động từ (is, has, attracts...), phải dùng 'which/that', KHÔNG dùng 'where'.",
+      "Trong mệnh đề quan hệ xác định, KHÔNG đặt dấu phẩy trước who/which/that/where/whose."
+    ]
+  },
+  "reading": {
+    "title": "Customs That Connect Us Across Cultures",
+    "text": "Every country has traditions that have been passed down from one generation to the next. In Vietnam, Tet — the Lunar New Year — is the most important festival of the year. It is a time when families gather to celebrate new beginnings and remember their ancestors. Before Tet, people clean their houses carefully and prepare offerings of fruit, flowers, and traditional food for the family altar. During the celebration, older relatives give children red envelopes which contain lucky money. Red is a colour that is a symbol of good fortune and happiness.\n\nAlthough festivals are joyful, visitors who travel to another country often notice how different everyday etiquette can be. For example, in Vietnam and Japan, guests usually take off their shoes before entering someone's home. In Japan, people bow when they greet each other, and the depth of the bow shows the level of respect. Meanwhile, in many European countries, people who meet for the first time usually shake hands and make direct eye contact.\n\nSmall gestures that seem polite in one culture can sometimes look rude in another. In Vietnam, it is respectful to pass an object to an older person using both hands. In contrast, pointing directly at someone with one finger is a gesture that many people find impolite. Understanding the customs of a place where you are travelling is not difficult, and it makes a big difference. Hosts whose guests try to follow local etiquette almost always feel appreciated. When we respect cultural heritage and stay open-minded, we build friendships that cross borders.",
+    "translation": "Mỗi quốc gia đều có những truyền thống đã được truyền lại từ thế hệ này sang thế hệ khác. Ở Việt Nam, Tết — Tết Nguyên đán — là lễ hội quan trọng nhất trong năm. Đây là thời điểm các gia đình sum họp để ăn mừng khởi đầu mới và tưởng nhớ tổ tiên của họ. Trước Tết, mọi người dọn dẹp nhà cửa cẩn thận và chuẩn bị lễ vật gồm hoa quả, hoa tươi và món ăn truyền thống cho bàn thờ gia đình. Trong dịp lễ, người thân lớn tuổi tặng trẻ em những phong bao đỏ đựng tiền lì xì. Màu đỏ là màu sắc tượng trưng cho may mắn và hạnh phúc.\n\nMặc dù các lễ hội rất vui tươi, những du khách đi đến một quốc gia khác thường nhận thấy phép lịch sự hằng ngày có thể khác biệt đến mức nào. Ví dụ, ở Việt Nam và Nhật Bản, khách thường cởi giày trước khi bước vào nhà ai đó. Ở Nhật Bản, mọi người cúi chào khi gặp nhau, và độ sâu của cái cúi đầu thể hiện mức độ tôn trọng. Trong khi đó, ở nhiều nước châu Âu, những người gặp nhau lần đầu thường bắt tay và nhìn thẳng vào mắt nhau.\n\nNhững cử chỉ nhỏ tưởng chừng lịch sự ở nền văn hóa này đôi khi lại có vẻ bất lịch sự ở nền văn hóa khác. Ở Việt Nam, đưa một vật cho người lớn tuổi bằng cả hai tay là hành động thể hiện sự tôn trọng. Ngược lại, chỉ thẳng vào ai đó bằng một ngón tay là cử chỉ mà nhiều người thấy bất lịch sự. Hiểu biết về phong tục của nơi bạn đang du lịch không hề khó, và nó tạo ra sự khác biệt lớn. Những chủ nhà có vị khách cố gắng tuân theo phép lịch sự địa phương hầu như luôn cảm thấy được trân trọng. Khi chúng ta tôn trọng di sản văn hóa và giữ tâm thế cởi mở, chúng ta sẽ xây dựng được những tình bạn vượt qua biên giới."
+  },
+  "listening": {
+    "title": "Dinner at a Vietnamese Home",
+    "context": "Mark lần đầu được mời đến nhà bố mẹ của Linh ăn tối nên hỏi Linh về phép lịch sự ở Việt Nam.",
+    "lines": [
+      {
+        "speaker": "Mark",
+        "gender": "male",
+        "text": "Linh, thanks again for inviting me to dinner at your parents' house tonight. I'm really excited, but I'm a little nervous about local etiquette."
+      },
+      {
+        "speaker": "Linh",
+        "gender": "female",
+        "text": "Don't worry, Mark! My parents are very relaxed, and they love meeting friends who come from other countries."
+      },
+      {
+        "speaker": "Mark",
+        "gender": "male",
+        "text": "Should I bring a small gift for your parents? In my country, guests who are invited to dinner usually bring flowers or dessert."
+      },
+      {
+        "speaker": "Linh",
+        "gender": "female",
+        "text": "That's a lovely idea. A basket of fruit is a gift that Vietnamese hosts always appreciate."
+      },
+      {
+        "speaker": "Mark",
+        "gender": "male",
+        "text": "Great, I'll buy some fruit at the market near my flat. What should I do when I arrive at the door?"
+      },
+      {
+        "speaker": "Linh",
+        "gender": "female",
+        "text": "First, take off your shoes at the entrance. You'll see a rack where everyone leaves their shoes."
+      },
+      {
+        "speaker": "Mark",
+        "gender": "male",
+        "text": "Got it. And how should I greet your parents and your grandmother?"
+      },
+      {
+        "speaker": "Linh",
+        "gender": "female",
+        "text": "Greet my grandmother first, because she is the oldest person in the house. A warm smile and a slight bow of your head is very respectful."
+      },
+      {
+        "speaker": "Mark",
+        "gender": "male",
+        "text": "Should I use both hands when I give them the fruit?"
+      },
+      {
+        "speaker": "Linh",
+        "gender": "female",
+        "text": "Yes, definitely! Passing something with both hands is a gesture that shows respect for older generations."
+      },
+      {
+        "speaker": "Mark",
+        "gender": "male",
+        "text": "What about at the dinner table? Is there any custom that I should remember?"
+      },
+      {
+        "speaker": "Linh",
+        "gender": "female",
+        "text": "Wait until my grandmother picks up her chopsticks before you start eating. Also, never stick your chopsticks straight up into a bowl of rice."
+      },
+      {
+        "speaker": "Mark",
+        "gender": "male",
+        "text": "Oh, really? Why is that?"
+      },
+      {
+        "speaker": "Linh",
+        "gender": "female",
+        "text": "Because it looks like incense sticks which people burn as an offering for ancestors. It's considered unlucky at the table."
+      }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a paragraph (110–140 words) describing a traditional festival or custom in Vietnam that you think foreign visitors should know about. Explain what happens, why it is meaningful, and any etiquette guests should follow.",
+    "promptVi": "Viết một đoạn văn (110–140 từ) mô tả một lễ hội hoặc phong tục truyền thống ở Việt Nam mà bạn nghĩ du khách nước ngoài nên biết. Giải thích những gì diễn ra, ý nghĩa của nó và các phép lịch sự khách nên tuân theo.",
+    "minWords": 110,
+    "checklist": [
+      "Giới thiệu tên lễ hội hoặc phong tục và thời điểm diễn ra",
+      "Mô tả các hoạt động, biểu tượng hoặc món ăn đặc trưng",
+      "Nêu ý nghĩa văn hóa và một lưu ý về phép lịch sự cho khách",
+      "Sử dụng ít nhất 3 mệnh đề quan hệ xác định (who, which, that, where, whose)"
+    ],
+    "usefulPhrases": [
+      "One of the most meaningful festivals in Vietnam is ...",
+      "It is a tradition that has been passed down for generations.",
+      "People who celebrate this festival usually ...",
+      "It takes place in ..., where families ...",
+      "Guests should remember to ... to show respect.",
+      "It is a symbol of ..."
+    ],
+    "sampleAnswer": "One of the most colourful traditions in Vietnam is the Mid-Autumn Festival, which takes place on the fifteenth day of the eighth lunar month. It is a celebration that brings families together and honours children. During the evening, streets where people gather become bright with star-shaped lanterns and lively lion dance parades. Families share mooncakes, which are round pastries that are a symbol of unity and good luck. In addition, many households prepare a tray of fruit as an offering to thank their ancestors for a good harvest. Foreign visitors who join a local family for this festival should greet older relatives politely and accept food with both hands. It is a wonderful cultural heritage that has been passed down for generations."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Giving lucky money in red envelopes is a popular Vietnamese ___.",
+      "options": ["custom", "parade", "host", "lantern"],
+      "answer": 0,
+      "explanation": "'custom' (phong tục) phù hợp nhất với việc lì xì đầu năm."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "It is considered ___ to interrupt someone while they are speaking.",
+      "options": ["traditional", "respectful", "rude", "cultural"],
+      "answer": 2,
+      "explanation": "'rude' nghĩa là bất lịch sự, thô lỗ."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The dove is widely known as a ___ of peace around the world.",
+      "options": ["ceremony", "symbol", "guest", "offering"],
+      "answer": 1,
+      "explanation": "'symbol' nghĩa là biểu tượng (a symbol of peace: biểu tượng của hòa bình)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "In Japan, people usually ___ slightly when they meet someone new.",
+      "options": ["celebrate", "greet", "pass down", "bow"],
+      "answer": 3,
+      "explanation": "'bow' nghĩa là cúi chào, phù hợp với trạng từ 'slightly' (hơi cúi đầu)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Before entering a Vietnamese home, guests are expected to ___ their shoes.",
+      "options": ["take off", "pass down", "celebrate", "bow"],
+      "answer": 0,
+      "explanation": "'take off' là cụm động từ nghĩa là cởi (giày, mũ, áo khoác)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Hue's Imperial City is an important part of Vietnam's cultural ___.",
+      "options": ["etiquette", "heritage", "gesture", "generation"],
+      "answer": 1,
+      "explanation": "'cultural heritage' nghĩa là di sản văn hóa."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "During Tet, families prepare food and fruit to remember their ___ (tổ tiên).",
+      "answer": "ancestors",
+      "accept": ["ancestors"],
+      "hint": "Danh từ số nhiều, bắt đầu bằng 'a'",
+      "explanation": "'ancestors' nghĩa là tổ tiên."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Old folk songs are often ___ (truyền lại) from grandparents to grandchildren.",
+      "answer": "passed down",
+      "accept": ["passed down"],
+      "hint": "Cụm động từ ở dạng phân từ 2 (bị động)",
+      "explanation": "'pass down' (truyền lại) ở câu bị động chia là 'passed down'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Always thank your ___ (chủ nhà) warmly before leaving a dinner party.",
+      "answer": "host",
+      "accept": ["host", "hosts"],
+      "hint": "Danh từ chỉ người mời và tiếp đón khách",
+      "explanation": "'host' nghĩa là chủ nhà, người tiếp đón."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Before travelling to a new country, it is helpful to learn basic table ___ (phép lịch sự).",
+      "answer": "etiquette",
+      "accept": ["etiquette"],
+      "hint": "Danh từ không đếm được, bắt đầu bằng 'e'",
+      "explanation": "'table etiquette' nghĩa là phép lịch sự trên bàn ăn."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "A host is a person ___ welcomes guests into their home.",
+      "options": ["which", "who", "where", "whose"],
+      "answer": 1,
+      "explanation": "Dùng 'who' để thay thế cho danh từ chỉ người ('a person') làm chủ ngữ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "That is the ancient town ___ colourful lanterns light up the streets every night.",
+      "options": ["who", "which", "where", "whose"],
+      "answer": 2,
+      "explanation": "Dùng 'where' cho địa điểm khi hành động xảy ra ở đó ('trong thị trấn cổ đó, đèn lồng thắp sáng...')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I have a Korean friend ___ family owns a traditional restaurant.",
+      "options": ["who", "who's", "which", "whose"],
+      "answer": 3,
+      "explanation": "Dùng 'whose' để chỉ sự sở hữu ('gia đình của người bạn đó')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Hoi An is a historic town ___ attracts visitors from all over the world.",
+      "options": ["which", "where", "who", "whose"],
+      "answer": 0,
+      "explanation": "Ngay sau chỗ trống là động từ 'attracts', nên ta cần chủ ngữ 'which' (hoặc 'that'), không dùng 'where'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Which sentence is grammatically CORRECT?",
+      "options": [
+        "The festival which we celebrated it last week was amazing.",
+        "The festival which we celebrated last week was amazing.",
+        "The festival who we celebrated last week was amazing.",
+        "The festival where we celebrated last week was amazing."
+      ],
+      "answer": 1,
+      "explanation": "Không lặp lại tân ngữ 'it' khi đã có 'which'; 'festival' là sự kiện nên dùng 'which'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "In which sentence can you OMIT (bỏ) the relative pronoun?",
+      "options": [
+        "The guest who arrived first brought fruit.",
+        "The lantern which hangs by the door is red.",
+        "The etiquette book that you lent me is very useful.",
+        "The teacher whose class we joined is from Japan."
+      ],
+      "answer": 2,
+      "explanation": "Trong câu C, 'that' là tân ngữ (sau nó là chủ ngữ 'you' + động từ 'lent') nên có thể lược bỏ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We visited a temple ___ people leave offerings of flowers and incense.",
+      "options": ["which", "who", "whose", "where"],
+      "answer": 3,
+      "explanation": "Đền thờ là nơi mọi người đặt lễ vật (ở đó), nên dùng trạng từ quan hệ 'where'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The tour guide ___ showed us around Hue was very knowledgeable. (chỉ người)",
+      "answer": "who",
+      "accept": ["who", "that"],
+      "hint": "Đại từ quan hệ chỉ người",
+      "explanation": "Dùng 'who' hoặc 'that' cho danh từ chỉ người 'the tour guide'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Banh chung is a traditional cake ___ people make for Tet. (chỉ vật)",
+      "answer": "which",
+      "accept": ["which", "that"],
+      "hint": "Đại từ quan hệ chỉ vật",
+      "explanation": "Dùng 'which' hoặc 'that' cho danh từ chỉ vật 'a traditional cake'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She is the student ___ parents moved to Vietnam ten years ago. (chỉ sở hữu)",
+      "answer": "whose",
+      "accept": ["whose"],
+      "hint": "Đại từ quan hệ chỉ sự sở hữu",
+      "explanation": "'whose parents' nghĩa là 'có bố mẹ là...'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "This is the village ___ my grandmother grew up. (chỉ nơi chốn)",
+      "answer": "where",
+      "accept": ["where"],
+      "hint": "Trạng từ quan hệ chỉ nơi chốn",
+      "explanation": "Dùng 'where' vì ngôi làng là nơi bà lớn lên."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Kyoto is a city ___ has hundreds of ancient temples. (chỉ vật/địa điểm làm chủ ngữ)",
+      "answer": "which",
+      "accept": ["which", "that"],
+      "hint": "Chú ý ngay sau chỗ trống là động từ 'has'",
+      "explanation": "Ngay sau chỗ trống là động từ 'has', cần đại từ quan hệ làm chủ ngữ ('which' hoặc 'that'), không dùng 'where'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "According to the passage, what do Vietnamese people do BEFORE Tet?",
+      "options": [
+        "They bow to greet their neighbours.",
+        "They clean their houses and prepare offerings for the altar.",
+        "They travel to European countries.",
+        "They hang red lanterns on every street."
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 1 nêu rõ: 'Before Tet, people clean their houses carefully and prepare offerings of fruit, flowers, and traditional food for the family altar.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "In Vietnamese culture, what does the colour red symbolise?",
+      "options": [
+        "Respect for elders",
+        "Peace and quiet",
+        "Good fortune and happiness",
+        "Long friendships"
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 1 viết: 'Red is a colour that is a symbol of good fortune and happiness.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What shows the level of respect when people greet each other in Japan?",
+      "options": [
+        "How deeply they bow",
+        "How loudly they speak",
+        "Whether they shake hands",
+        "How long they make eye contact"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 2 viết: 'the depth of the bow shows the level of respect.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "According to the passage, which gesture is considered impolite in Vietnam?",
+      "options": [
+        "Taking off your shoes at the door",
+        "Passing an object with both hands",
+        "Making eye contact with friends",
+        "Pointing directly at someone with one finger"
+      ],
+      "answer": 3,
+      "explanation": "Đoạn 3 nêu rõ: 'pointing directly at someone with one finger is a gesture that many people find impolite.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How do hosts usually feel when guests try to follow local etiquette?",
+      "options": [
+        "Surprised",
+        "Appreciated",
+        "Nervous",
+        "Confused"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 3 viết: 'Hosts whose guests try to follow local etiquette almost always feel appreciated.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "In both Vietnam and Japan, guests usually take off their shoes before entering someone's home.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 2 viết: 'in Vietnam and Japan, guests usually take off their shoes before entering someone's home.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "In many European countries, people bow when they meet for the first time.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 2 cho biết ở nhiều nước châu Âu, người gặp lần đầu thường bắt tay và nhìn thẳng vào mắt nhau ('shake hands and make direct eye contact')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer believes that learning about local customs while travelling is very difficult.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 3 viết: 'Understanding the customs of a place where you are travelling is not difficult'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What gift does Linh suggest Mark should bring to her parents?",
+      "options": [
+        "A bouquet of flowers",
+        "A traditional cake",
+        "A basket of fruit",
+        "A box of green tea"
+      ],
+      "answer": 2,
+      "explanation": "Linh nói: 'A basket of fruit is a gift that Vietnamese hosts always appreciate.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Who should Mark greet first when he arrives at Linh's house?",
+      "options": [
+        "Linh's grandmother",
+        "Linh's father",
+        "Linh's mother",
+        "Linh's younger brother"
+      ],
+      "answer": 0,
+      "explanation": "Linh dặn: 'Greet my grandmother first, because she is the oldest person in the house.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why shouldn't Mark stick his chopsticks straight up into a bowl of rice?",
+      "options": [
+        "Because it makes the rice cold.",
+        "Because it looks like incense sticks burned for ancestors.",
+        "Because it is difficult to pick up food.",
+        "Because only the host is allowed to do that."
+      ],
+      "answer": 1,
+      "explanation": "Linh giải thích: 'Because it looks like incense sticks which people burn as an offering for ancestors.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Mark has already had dinner at Linh's parents' house many times before.",
+      "answer": false,
+      "explanation": "Sai. Mark lo lắng về phép lịch sự vì đây là lần đầu anh đến ăn tối nhà bố mẹ Linh."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Mark should wait for Linh's grandmother to pick up her chopsticks before he starts eating.",
+      "answer": true,
+      "explanation": "Đúng. Linh nói: 'Wait until my grandmother picks up her chopsticks before you start eating.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Please take off your shoes at the entrance.",
+      "explanation": "Câu mẫu nhắc phép lịch sự cởi giày ở lối vào ('take off your shoes')."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "A basket of fruit is a gift that hosts always appreciate.",
+      "explanation": "Câu dùng mệnh đề quan hệ xác định với 'that' và từ vựng 'hosts'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Passing something with both hands shows respect for older generations.",
+      "explanation": "Câu chứa từ vựng trọng tâm 'respect' và 'generations'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Đây là lễ hội mang các gia đình lại gần nhau.",
+      "words": ["brings", "This", "the", "that", "festival", "is", "families", "together."],
+      "answer": "This is the festival that brings families together.",
+      "explanation": "Mệnh đề quan hệ xác định với 'that' bổ nghĩa cho 'the festival'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Hội An là thị trấn nơi mọi người treo những chiếc đèn lồng đầy màu sắc.",
+      "words": ["lanterns.", "town", "Hoi", "a", "where", "hang", "An", "colourful", "people", "is"],
+      "answer": "Hoi An is a town where people hang colourful lanterns.",
+      "explanation": "Dùng 'where' sau 'a town' để chỉ nơi diễn ra hành động treo đèn lồng."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi có một người bạn mà gia đình cậu ấy sống ở Nhật Bản.",
+      "words": ["lives", "whose", "I", "in", "a", "family", "have", "friend", "Japan."],
+      "answer": "I have a friend whose family lives in Japan.",
+      "explanation": "Dùng 'whose + danh từ (family)' để chỉ sự sở hữu."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Người phụ nữ mà chúng tôi đã gặp hôm qua rất lịch sự.",
+      "words": ["woman", "very", "yesterday", "who", "met", "The", "we", "was", "polite."],
+      "answer": "The woman who we met yesterday was very polite.",
+      "explanation": "'who we met yesterday' là mệnh đề quan hệ xác định bổ nghĩa cho 'The woman'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Nhật Bản là một đất nước nơi mọi người cúi chào để chào hỏi nhau.",
+      "answer": "Japan is a country where people bow to greet each other.",
+      "accept": [
+        "Japan is a country where people bow to greet each other.",
+        "Japan is a country where people bow to greet one another."
+      ],
+      "explanation": "Dùng 'a country where + S + V' kết hợp với 'bow to greet each other'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Đưa quà bằng cả hai tay là một phong tục thể hiện sự tôn trọng.",
+      "answer": "Giving a gift with both hands is a custom that shows respect.",
+      "accept": [
+        "Giving a gift with both hands is a custom that shows respect.",
+        "Giving a gift with both hands is a custom which shows respect.",
+        "Giving gifts with both hands is a custom that shows respect.",
+        "Giving gifts with both hands is a custom which shows respect."
+      ],
+      "explanation": "Dùng danh động từ 'Giving a gift...' làm chủ ngữ và mệnh đề quan hệ 'that/which shows respect'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Ông bà tôi sống trong một ngôi nhà mà đã hơn 100 năm tuổi.",
+      "answer": "My grandparents live in a house which is over 100 years old.",
+      "accept": [
+        "My grandparents live in a house which is over 100 years old.",
+        "My grandparents live in a house that is over 100 years old.",
+        "My grandparents live in a house which is more than 100 years old.",
+        "My grandparents live in a house that is more than 100 years old.",
+        "My grandparents live in a house which is over a hundred years old.",
+        "My grandparents live in a house that is over a hundred years old."
+      ],
+      "explanation": "Vì ngay sau đại từ quan hệ là động từ 'is', ta dùng 'which' hoặc 'that' (không dùng 'where')."
+    }
+  ]
+}

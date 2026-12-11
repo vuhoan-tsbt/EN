@@ -1,0 +1,757 @@
+{
+  "id": 22,
+  "level": "B1",
+  "title": "Learning and education",
+  "titleVi": "Học tập & giáo dục",
+  "objectives": [
+    "Sử dụng vốn từ vựng trình độ B1 về hệ thống giáo dục, học tập, thi cử và kỷ niệm thời đi học",
+    "Hiểu và dùng chính xác thì quá khứ tiếp diễn (was/were + V-ing) để mô tả bối cảnh và hành động đang diễn ra trong quá khứ",
+    "Phân biệt và kết hợp linh hoạt quá khứ tiếp diễn với quá khứ đơn cùng when và while",
+    "Kể lại một kỷ niệm học đường đáng nhớ bằng tiếng Anh mạch lạc"
+  ],
+  "vocabulary": [
+    {
+      "word": "primary school",
+      "ipa": "/ˈpraɪməri skuːl/",
+      "pos": "noun",
+      "meaning": "trường tiểu học",
+      "example": "Children in Vietnam usually start primary school at the age of six.",
+      "exampleVi": "Trẻ em ở Việt Nam thường bắt đầu học tiểu học lúc sáu tuổi."
+    },
+    {
+      "word": "secondary school",
+      "ipa": "/ˈsekəndri skuːl/",
+      "pos": "noun",
+      "meaning": "trường trung học",
+      "example": "I made most of my closest friends at secondary school.",
+      "exampleVi": "Tôi đã kết thân với hầu hết bạn thân nhất của mình ở trường trung học."
+    },
+    {
+      "word": "boarding school",
+      "ipa": "/ˈbɔːdɪŋ skuːl/",
+      "pos": "noun",
+      "meaning": "trường nội trú",
+      "example": "My cousin went to a boarding school and only came home at weekends.",
+      "exampleVi": "Anh họ tôi học trường nội trú và chỉ về nhà vào cuối tuần."
+    },
+    {
+      "word": "university",
+      "ipa": "/ˌjuːnɪˈvɜːsəti/",
+      "pos": "noun",
+      "meaning": "trường đại học",
+      "example": "She hopes to study economics at a top university in Hanoi.",
+      "exampleVi": "Cô ấy hy vọng sẽ học ngành kinh tế tại một trường đại học hàng đầu ở Hà Nội."
+    },
+    {
+      "word": "campus",
+      "ipa": "/ˈkæmpəs/",
+      "pos": "noun",
+      "meaning": "khuôn viên trường đại học",
+      "example": "The university campus has a modern library and several quiet cafés.",
+      "exampleVi": "Khuôn viên trường đại học có một thư viện hiện đại và vài quán cà phê yên tĩnh."
+    },
+    {
+      "word": "curriculum",
+      "ipa": "/kəˈrɪkjələm/",
+      "pos": "noun",
+      "meaning": "chương trình học",
+      "example": "Computer science is now an important part of the school curriculum.",
+      "exampleVi": "Khoa học máy tính hiện là một phần quan trọng trong chương trình học ở trường."
+    },
+    {
+      "word": "term",
+      "ipa": "/tɜːm/",
+      "pos": "noun",
+      "meaning": "học kỳ",
+      "example": "Our final term ends in late May, right before the summer holiday.",
+      "exampleVi": "Học kỳ cuối của chúng tôi kết thúc vào cuối tháng Năm, ngay trước kỳ nghỉ hè."
+    },
+    {
+      "word": "lecture",
+      "ipa": "/ˈlektʃə(r)/",
+      "pos": "noun",
+      "meaning": "bài giảng (ở đại học)",
+      "example": "Nearly two hundred students attended the history lecture this morning.",
+      "exampleVi": "Gần hai trăm sinh viên đã tham dự bài giảng lịch sử sáng nay."
+    },
+    {
+      "word": "essay",
+      "ipa": "/ˈeseɪ/",
+      "pos": "noun",
+      "meaning": "bài tiểu luận, bài luận",
+      "example": "We have to write a 1,000-word essay about climate change.",
+      "exampleVi": "Chúng tôi phải viết một bài luận dài 1.000 từ về biến đổi khí hậu."
+    },
+    {
+      "word": "assignment",
+      "ipa": "/əˈsaɪnmənt/",
+      "pos": "noun",
+      "meaning": "bài tập được giao, bài tập lớn",
+      "example": "He stayed up late to finish his group assignment on time.",
+      "exampleVi": "Cậu ấy đã thức khuya để hoàn thành bài tập nhóm đúng hạn."
+    },
+    {
+      "word": "revision",
+      "ipa": "/rɪˈvɪʒn/",
+      "pos": "noun",
+      "meaning": "sự ôn tập",
+      "example": "Good revision notes can save you a lot of time before finals.",
+      "exampleVi": "Ghi chú ôn tập tốt có thể giúp bạn tiết kiệm nhiều thời gian trước kỳ thi cuối kỳ."
+    },
+    {
+      "word": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "pos": "verb",
+      "meaning": "ôn tập (cho kỳ thi)",
+      "example": "I was revising for my biology exam when the power went out.",
+      "exampleVi": "Tôi đang ôn tập cho bài thi sinh học thì bị mất điện."
+    },
+    {
+      "word": "memorise",
+      "ipa": "/ˈmeməraɪz/",
+      "pos": "verb",
+      "meaning": "ghi nhớ, học thuộc lòng",
+      "example": "It is easier to memorise new vocabulary if you use it in sentences.",
+      "exampleVi": "Sẽ dễ ghi nhớ từ vựng mới hơn nếu bạn dùng chúng trong câu."
+    },
+    {
+      "word": "concentrate",
+      "ipa": "/ˈkɒnsntreɪt/",
+      "pos": "verb",
+      "meaning": "tập trung",
+      "example": "I couldn't concentrate on my homework because of the noisy street.",
+      "exampleVi": "Tôi không thể tập trung làm bài tập về nhà vì con đường ồn ào."
+    },
+    {
+      "word": "attend",
+      "ipa": "/əˈtend/",
+      "pos": "verb",
+      "meaning": "tham dự, theo học",
+      "example": "All first-year students must attend the safety workshop.",
+      "exampleVi": "Tất cả sinh viên năm nhất phải tham dự buổi hướng dẫn an toàn."
+    },
+    {
+      "word": "graduate",
+      "ipa": "/ˈɡrædʒueɪt/",
+      "pos": "verb",
+      "meaning": "tốt nghiệp",
+      "example": "My older brother graduated from university in 2022.",
+      "exampleVi": "Anh trai tôi đã tốt nghiệp đại học vào năm 2022."
+    },
+    {
+      "word": "degree",
+      "ipa": "/dɪˈɡriː/",
+      "pos": "noun",
+      "meaning": "bằng đại học",
+      "example": "She has a degree in software engineering.",
+      "exampleVi": "Cô ấy có bằng đại học ngành kỹ thuật phần mềm."
+    },
+    {
+      "word": "qualification",
+      "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "pos": "noun",
+      "meaning": "bằng cấp, chứng chỉ chuyên môn",
+      "example": "You need a teaching qualification to work at this language centre.",
+      "exampleVi": "Bạn cần có chứng chỉ giảng dạy để làm việc tại trung tâm ngoại ngữ này."
+    },
+    {
+      "word": "scholarship",
+      "ipa": "/ˈskɒləʃɪp/",
+      "pos": "noun",
+      "meaning": "học bổng",
+      "example": "Because of her excellent grades, she won a full scholarship.",
+      "exampleVi": "Nhờ điểm số xuất sắc, cô ấy đã giành được học bổng toàn phần."
+    },
+    {
+      "word": "tuition fee",
+      "ipa": "/tjuˈɪʃn fiː/",
+      "pos": "noun",
+      "meaning": "học phí",
+      "example": "He works part-time at a bookshop to help pay his tuition fee.",
+      "exampleVi": "Cậu ấy làm thêm ở hiệu sách để phụ trả học phí."
+    },
+    {
+      "word": "grade",
+      "ipa": "/ɡreɪd/",
+      "pos": "noun",
+      "meaning": "điểm số, xếp loại",
+      "example": "I was thrilled when I got a high grade in my English essay.",
+      "exampleVi": "Tôi đã rất vui mừng khi đạt điểm cao trong bài luận tiếng Anh."
+    },
+    {
+      "word": "pass an exam",
+      "ipa": "/pɑːs ən ɪɡˈzæm/",
+      "pos": "phrase",
+      "meaning": "thi đỗ, vượt qua kỳ thi",
+      "example": "If you revise regularly, you will easily pass the exam.",
+      "exampleVi": "Nếu bạn ôn tập đều đặn, bạn sẽ dễ dàng vượt qua kỳ thi."
+    },
+    {
+      "word": "fail an exam",
+      "ipa": "/feɪl ən ɪɡˈzæm/",
+      "pos": "phrase",
+      "meaning": "thi trượt",
+      "example": "He failed the maths exam because he did not practise enough.",
+      "exampleVi": "Cậu ấy đã trượt bài thi toán vì không luyện tập đủ."
+    },
+    {
+      "word": "retake",
+      "ipa": "/ˌriːˈteɪk/",
+      "pos": "verb",
+      "meaning": "thi lại, học lại",
+      "example": "Students who do not pass can retake the test in August.",
+      "exampleVi": "Những học sinh không đỗ có thể thi lại vào tháng Tám."
+    },
+    {
+      "word": "cheat",
+      "ipa": "/tʃiːt/",
+      "pos": "verb",
+      "meaning": "gian lận (trong thi cử)",
+      "example": "The teacher warned us never to cheat during an exam.",
+      "exampleVi": "Giáo viên cảnh báo chúng tôi không bao giờ được gian lận trong kỳ thi."
+    },
+    {
+      "word": "strict",
+      "ipa": "/strɪkt/",
+      "pos": "adjective",
+      "meaning": "nghiêm khắc",
+      "example": "Our physics teacher was strict, but we learnt a lot from him.",
+      "exampleVi": "Thầy dạy vật lý của chúng tôi rất nghiêm khắc, nhưng chúng tôi học được rất nhiều từ thầy."
+    },
+    {
+      "word": "encouraging",
+      "ipa": "/ɪnˈkʌrɪdʒɪŋ/",
+      "pos": "adjective",
+      "meaning": "mang tính khích lệ, động viên",
+      "example": "Her encouraging words gave me the confidence to speak in class.",
+      "exampleVi": "Những lời động viên của cô ấy đã cho tôi sự tự tin để phát biểu trong lớp."
+    },
+    {
+      "word": "hand in",
+      "ipa": "/hænd ɪn/",
+      "pos": "phrasal verb",
+      "meaning": "nộp (bài tập, bài thi)",
+      "example": "Please hand in your essays before Friday afternoon.",
+      "exampleVi": "Vui lòng nộp bài luận của các em trước chiều thứ Sáu."
+    }
+  ],
+  "grammar": {
+    "title": "Thì Quá khứ tiếp diễn & Quá khứ tiếp diễn vs. Quá khứ đơn (when / while)",
+    "intro": "Khi kể lại một kỷ niệm hay câu chuyện trong quá khứ, ta không chỉ dùng thì quá khứ đơn mà còn cần thì quá khứ tiếp diễn để miêu tả hành động đang diễn ra tại một thời điểm cụ thể hoặc làm nền cho một sự việc bất ngờ xen vào. Hiểu rõ cách kết hợp hai thì này với when và while sẽ giúp câu chuyện của bạn sinh động và chính xác hơn nhiều.",
+    "sections": [
+      {
+        "heading": "1. Cấu trúc và cách dùng thì Quá khứ tiếp diễn",
+        "explanation": "Thì quá khứ tiếp diễn (Past continuous) dùng để nói về một hành động đang diễn ra tại một thời điểm xác định trong quá khứ (ví dụ: at 8 p.m. last night), hoặc để mô tả bối cảnh mở đầu của một câu chuyện.",
+        "table": [
+          ["Dạng câu", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + was/were + V-ing", "I was revising for my exam at 9 p.m."],
+          ["Phủ định", "S + wasn't/weren't + V-ing", "They weren't listening to the lecture."],
+          ["Nghi vấn", "Was/Were + S + V-ing?", "Were you studying in the library yesterday afternoon?"]
+        ],
+        "examples": [
+          { "en": "At 10 p.m. last night, I was writing my history essay.", "vi": "Lúc 10 giờ tối qua, tôi đang viết bài luận lịch sử." },
+          { "en": "The sun was shining and students were walking across the campus.", "vi": "Trời đang nắng và sinh viên đang đi bộ qua khuôn viên trường." },
+          { "en": "We weren't talking during the test.", "vi": "Chúng tôi đã không nói chuyện trong giờ kiểm tra." }
+        ]
+      },
+      {
+        "heading": "2. Hai hành động diễn ra song song với while",
+        "explanation": "Khi hai hành động kéo dài diễn ra cùng một lúc trong quá khứ, ta dùng thì quá khứ tiếp diễn cho cả hai vế và thường nối bằng liên từ 'while' (trong khi).",
+        "examples": [
+          { "en": "While I was memorising vocabulary, my roommate was practising her presentation.", "vi": "Trong khi tôi đang học thuộc từ vựng, bạn cùng phòng của tôi đang luyện thuyết trình." },
+          { "en": "The professor was explaining the assignment while the students were taking notes.", "vi": "Giáo sư đang giải thích bài tập trong khi sinh viên đang ghi chép." }
+        ]
+      },
+      {
+        "heading": "3. Quá khứ tiếp diễn kết hợp với Quá khứ đơn (when / while)",
+        "explanation": "Ta dùng quá khứ tiếp diễn cho hành động dài đang xảy ra (làm nền), và dùng quá khứ đơn cho hành động ngắn hơn bất ngờ xen vào. Thông thường, 'while' đi với quá khứ tiếp diễn, còn 'when' thường đi với quá khứ đơn (hoặc cả hai).",
+        "table": [
+          ["Cấu trúc", "Ý nghĩa", "Ví dụ"],
+          ["Past continuous + when + Past simple", "Đang làm A thì B xảy ra", "I was revising when my friend called."],
+          ["While + Past continuous, Past simple", "Trong khi đang làm A thì B xảy ra", "While we were taking the exam, the bell rang."],
+          ["When + Past simple, Past continuous", "Khi B xảy ra thì A đang diễn ra", "When the teacher walked in, we were chatting."]
+        ],
+        "examples": [
+          { "en": "I was walking to the lecture hall when it started to rain.", "vi": "Tôi đang đi bộ đến giảng đường thì trời bắt đầu mưa." },
+          { "en": "While she was handing in her essay, she dropped her notebook.", "vi": "Trong khi cô ấy đang nộp bài luận, cô ấy làm rơi cuốn vở." },
+          { "en": "When the power went out, we were finishing our group assignment.", "vi": "Khi mất điện, chúng tôi đang hoàn thành bài tập nhóm." }
+        ]
+      },
+      {
+        "heading": "4. Lưu ý quan trọng: Động từ trạng thái & trình tự hành động",
+        "explanation": "Không dùng thì quá khứ tiếp diễn với các động từ trạng thái (stative verbs) như know, understand, remember, want, need — hãy dùng quá khứ đơn. Ngoài ra, nếu hai hành động xảy ra nối tiếp nhau (hành động 1 xong rồi mới đến hành động 2), ta dùng quá khứ đơn cho cả hai.",
+        "examples": [
+          { "en": "I didn't understand the question at first. (NOT: I wasn't understanding)", "vi": "Ban đầu tôi đã không hiểu câu hỏi." },
+          { "en": "When the bell rang, the students stood up and handed in their papers. (hai hành động nối tiếp)", "vi": "Khi chuông reo, học sinh đứng dậy và nộp bài." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay quên 'was/were' khi chia quá khứ tiếp diễn: ❌ Yesterday at 8 p.m., I studying English → ✅ Yesterday at 8 p.m., I was studying English.",
+      "Nhớ chia đúng was (I, he, she, it, danh từ số ít) và were (you, we, they, danh từ số nhiều): ❌ We was revising → ✅ We were revising.",
+      "Hành động ngắn xen vào phải dùng quá khứ đơn, không dùng tiếp diễn: ❌ I was reading when the phone was ringing → ✅ I was reading when the phone rang.",
+      "Không chia tiếp diễn cho động từ trạng thái: ❌ She was knowing the answer → ✅ She knew the answer."
+    ]
+  },
+  "reading": {
+    "title": "A School Memory I Will Never Forget",
+    "text": "One of my clearest memories from secondary school happened during my final term in grade twelve. Everyone in my class was feeling nervous because our university entrance exam was only three weeks away. At that time, I wanted to study architecture and win a scholarship to help my parents with the tuition fee, so I was doing extra revision every single evening.\n\nOur maths teacher, Mr. Hung, was famous for being very strict. He gave us a difficult practice test every Friday, and nobody dared to cheat or hand in their work late. On one hot Friday afternoon, the classroom was completely silent. While thirty students were concentrating hard on their exam papers, dark clouds suddenly covered the sky and a heavy storm began. Suddenly, the lights went off and all the fans stopped working.\n\nFor a few seconds, nobody moved. Then, while we were sitting in the dark and worrying about our grades, Mr. Hung calmly walked to the front of the room. He opened every window to let in the light and told us to take a short break. Instead of being angry about the interruption, he was surprisingly encouraging. He shared a funny story about how he failed an exam at university and had to retake it during the summer.\n\nHearing that story changed my attitude completely. When the electricity came back twenty minutes later, we finished the test with much less stress. In the end, I passed my final exams with high grades and entered my dream university. Today, whenever I walk across the campus or prepare for a tough assignment, I still remember that stormy afternoon and Mr. Hung's kindness.",
+    "translation": "Một trong những kỷ niệm rõ nét nhất của tôi thời trung học đã xảy ra trong học kỳ cuối năm lớp mười hai. Mọi người trong lớp tôi đều đang cảm thấy lo lắng vì kỳ thi tuyển sinh đại học chỉ còn ba tuần nữa. Lúc đó, tôi muốn học ngành kiến trúc và giành một suất học bổng để phụ bố mẹ trả học phí, nên tôi ôn tập thêm vào mỗi buổi tối.\n\nThầy dạy toán của chúng tôi, thầy Hùng, nổi tiếng là rất nghiêm khắc. Thầy cho chúng tôi làm một bài kiểm tra thử khó vào mỗi thứ Sáu, và không ai dám gian lận hay nộp bài muộn. Vào một buổi chiều thứ Sáu oi bức, lớp học hoàn toàn im lặng. Trong khi ba mươi học sinh đang tập trung cao độ vào bài thi, mây đen bất ngờ kéo đến kín bầu trời và một cơn bão lớn bắt đầu. Đột nhiên, đèn tắt phụt và tất cả quạt ngừng quay.\n\nTrong vài giây, không ai nhúc nhích. Sau đó, trong khi chúng tôi đang ngồi trong bóng tối và lo lắng về điểm số của mình, thầy Hùng bình tĩnh bước lên đầu lớp. Thầy mở tất cả cửa sổ để đón ánh sáng và bảo chúng tôi nghỉ giải lao ngắn. Thay vì tức giận về sự gián đoạn, thầy lại khích lệ chúng tôi một cách đáng ngạc nhiên. Thầy kể một câu chuyện hài hước về việc thầy từng thi trượt một môn ở đại học và phải thi lại vào mùa hè.\n\nNghe câu chuyện đó đã thay đổi hoàn toàn thái độ của tôi. Khi có điện trở lại hai mươi phút sau đó, chúng tôi hoàn thành bài kiểm tra với tâm trạng nhẹ nhàng hơn nhiều. Cuối cùng, tôi đã đỗ các kỳ thi cuối kỳ với điểm số cao và vào được ngôi trường đại học mơ ước. Ngày nay, mỗi khi đi bộ qua khuôn viên trường hay chuẩn bị cho một bài tập lớn khó khăn, tôi vẫn nhớ buổi chiều giông bão ấy và sự tốt bụng của thầy Hùng."
+  },
+  "listening": {
+    "title": "A Crazy Day on Campus",
+    "context": "Minh và David trò chuyện trong khuôn viên trường đại học về buổi học và bài tập hôm qua.",
+    "lines": [
+      { "speaker": "David", "gender": "male", "text": "Hey Minh! Why did you look so tired in the economics lecture this morning?" },
+      { "speaker": "Minh", "gender": "female", "text": "Oh, don't ask! I was revising for my statistics quiz until midnight last night." },
+      { "speaker": "David", "gender": "male", "text": "Really? Why didn't you study in the library yesterday afternoon?" },
+      { "speaker": "Minh", "gender": "female", "text": "I tried! I was reading my revision notes on the second floor when the fire alarm suddenly went off." },
+      { "speaker": "David", "gender": "male", "text": "No way! What happened next?" },
+      { "speaker": "Minh", "gender": "female", "text": "Everyone had to leave the building immediately. While we were waiting outside on the campus, it started pouring with rain." },
+      { "speaker": "David", "gender": "male", "text": "Oh no! Did your notes get wet?" },
+      { "speaker": "Minh", "gender": "female", "text": "Luckily, no, because they were in my backpack. But it was impossible to concentrate after that. What were you doing when the alarm rang?" },
+      { "speaker": "David", "gender": "male", "text": "I was sitting in Professor Grant's office. I was handing in my final essay for this term." },
+      { "speaker": "Minh", "gender": "female", "text": "Professor Grant is really strict about deadlines, isn't he?" },
+      { "speaker": "David", "gender": "male", "text": "Yes, he is! Last term I failed his midterm test and had to retake it. That's why I'm working so hard for a good grade now." },
+      { "speaker": "Minh", "gender": "female", "text": "Same here. I need high grades to keep my scholarship for next year." },
+      { "speaker": "David", "gender": "male", "text": "You're so hardworking, Minh. I'm sure you'll graduate with a great degree." },
+      { "speaker": "Minh", "gender": "female", "text": "Thanks, David! That's very encouraging. Let's grab some coffee before our next class." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a paragraph (110–140 words) about a memorable day or experience from your school or university years. Set the scene using the past continuous, describe what happened using the past simple and past continuous together, and explain what you learnt from the experience.",
+    "promptVi": "Viết một đoạn văn (110–140 từ) về một ngày hoặc trải nghiệm đáng nhớ thời học sinh hoặc sinh viên của bạn. Mô tả bối cảnh bằng thì quá khứ tiếp diễn, kể lại sự việc đã xảy ra bằng cách kết hợp quá khứ đơn và quá khứ tiếp diễn, và nêu bài học bạn rút ra từ trải nghiệm đó.",
+    "minWords": 110,
+    "checklist": [
+      "Sử dụng thì quá khứ tiếp diễn để mô tả bối cảnh ban đầu",
+      "Kết hợp quá khứ tiếp diễn và quá khứ đơn với when hoặc while ít nhất 2 lần",
+      "Dùng ít nhất 4 từ vựng của bài học (ví dụ: secondary school, revise, assignment, strict, encouraging, pass an exam, grade)",
+      "Đảm bảo độ dài tối thiểu 110 từ và có câu kết nêu cảm nghĩ hoặc bài học"
+    ],
+    "usefulPhrases": [
+      "One of my most memorable experiences at school happened when ...",
+      "At that time, I was revising for ... / preparing for ...",
+      "While we were ..., something unexpected happened.",
+      "I was ... when ...",
+      "Our teacher was strict, but very encouraging.",
+      "From that day on, I learnt that ..."
+    ],
+    "sampleAnswer": "One of my most memorable experiences at secondary school happened during my tenth-grade English exam. That morning, the sun was shining brightly, and all the students were revising their notes nervously in the schoolyard. I felt worried because I had trouble memorising grammar rules and wanted a good grade. While I was sitting at my desk and waiting for the teacher, I realised my favourite pen was missing. I was looking inside my bag in panic when my classmate, Tuan, quietly handed me an extra pen with an encouraging smile. That small act of kindness helped me calm down and concentrate on the essay. In the end, I passed the exam with my highest score of the term. From that day on, I learnt that staying calm is just as important as hard revision."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Before the final exams, students usually spend several weeks doing ___.",
+      "options": ["campus", "revision", "tuition", "qualification"],
+      "answer": 1,
+      "explanation": "'revision' nghĩa là sự ôn tập trước kỳ thi."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Because she got the highest grades in her class, she won a ___ to study abroad.",
+      "options": ["curriculum", "lecture", "assignment", "scholarship"],
+      "answer": 3,
+      "explanation": "'scholarship' là học bổng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Students must ___ their essays to the professor before 5 p.m. on Friday.",
+      "options": ["hand in", "retake", "memorise", "graduate"],
+      "answer": 0,
+      "explanation": "'hand in' là cụm động từ nghĩa là nộp (bài tập, bài luận)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "If you do not pass the driving test the first time, you can ___ it next month.",
+      "options": ["attend", "cheat", "concentrate", "retake"],
+      "answer": 3,
+      "explanation": "'retake' nghĩa là thi lại hoặc học lại một môn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Mr. Nam is a very ___ teacher, so nobody dares to arrive late for his class.",
+      "options": ["strict", "encouraging", "primary", "secondary"],
+      "answer": 0,
+      "explanation": "'strict' nghĩa là nghiêm khắc."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Please turn down the music! I cannot ___ on my maths homework.",
+      "options": ["graduate", "attend", "concentrate", "revise"],
+      "answer": 2,
+      "explanation": "'concentrate on something' nghĩa là tập trung vào việc gì."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "He studied medicine for six years and finally received his university ___.",
+      "answer": "degree",
+      "accept": ["degree"],
+      "hint": "Danh từ nghĩa là 'bằng đại học'",
+      "explanation": "'degree' nghĩa là bằng đại học."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "You should never ___ in an exam by copying your classmate's answers.",
+      "answer": "cheat",
+      "accept": ["cheat"],
+      "hint": "Động từ nghĩa là 'gian lận'",
+      "explanation": "'cheat' nghĩa là gian lận trong thi cử."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Over 150 students attended the biology ___ in the main hall this morning.",
+      "answer": "lecture",
+      "accept": ["lecture"],
+      "hint": "Danh từ nghĩa là 'bài giảng đại học'",
+      "explanation": "'lecture' là bài giảng ở bậc đại học."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My sister will ___ from university next July and start looking for a job.",
+      "answer": "graduate",
+      "accept": ["graduate"],
+      "hint": "Động từ nghĩa là 'tốt nghiệp'",
+      "explanation": "'graduate from university' nghĩa là tốt nghiệp đại học."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "At 9 p.m. last night, I ___ for my English exam.",
+      "options": ["revised", "was revising", "were revising", "am revising"],
+      "answer": 1,
+      "explanation": "Hành động đang diễn ra tại thời điểm xác định trong quá khứ ('At 9 p.m. last night') dùng quá khứ tiếp diễn với 'I': 'was revising'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "While we ___ the test, the lights suddenly went out.",
+      "options": ["took", "was taking", "were taking", "are taking"],
+      "answer": 2,
+      "explanation": "Sau 'While' với hành động dài đang diễn ra và chủ ngữ 'we', ta dùng quá khứ tiếp diễn 'were taking'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She was walking across the campus ___ she met her old secondary school teacher.",
+      "options": ["when", "while", "during", "for"],
+      "answer": 0,
+      "explanation": "Dùng 'when' trước hành động ngắn xen vào ở thì quá khứ đơn ('she met...')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "What ___ when the fire alarm rang yesterday afternoon?",
+      "options": ["did you do", "was you doing", "are you doing", "were you doing"],
+      "answer": 3,
+      "explanation": "Hỏi hành động đang diễn ra vào lúc chuông báo cháy kêu: 'What were you doing...?'"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "While Minh was writing his essay, his sister ___ new vocabulary.",
+      "options": ["memorised", "was memorising", "were memorising", "memorises"],
+      "answer": 1,
+      "explanation": "Hai hành động kéo dài diễn ra song song trong quá khứ dùng quá khứ tiếp diễn cho cả hai vế: 'was memorising'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I ___ the maths question, so I asked the teacher for help.",
+      "options": ["wasn't understanding", "weren't understanding", "didn't understand", "don't understand"],
+      "answer": 2,
+      "explanation": "'understand' là động từ trạng thái, không dùng thì tiếp diễn — dùng quá khứ đơn 'didn't understand'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "When the professor entered the hall, the students ___ quietly.",
+      "options": ["were waiting", "waited", "was waiting", "wait"],
+      "answer": 0,
+      "explanation": "Hành động chờ đã đang diễn ra trước khi giáo sư bước vào: 'were waiting'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "He ___ (read) his notes when his phone rang.",
+      "answer": "was reading",
+      "accept": ["was reading"],
+      "hint": "Quá khứ tiếp diễn với chủ ngữ 'He'",
+      "explanation": "Hành động nền đang diễn ra với chủ ngữ số ít 'He': 'was reading'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "While they were running to class, Lan ___ (drop) her notebook.",
+      "answer": "dropped",
+      "accept": ["dropped"],
+      "hint": "Quá khứ đơn của 'drop' (nhân đôi phụ âm cuối)",
+      "explanation": "Hành động ngắn xen vào dùng quá khứ đơn: 'dropped'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "They ___ (not / listen) to the lecture because they were whispering.",
+      "answer": "weren't listening",
+      "accept": ["weren't listening", "were not listening"],
+      "hint": "Phủ định quá khứ tiếp diễn với 'They'",
+      "explanation": "Phủ định quá khứ tiếp diễn với 'They': 'weren't listening' hoặc 'were not listening'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ you studying in the library at 4 p.m. yesterday?",
+      "answer": "Were",
+      "accept": ["Were", "were"],
+      "hint": "Trợ động từ quá khứ tiếp diễn với 'you'",
+      "explanation": "Câu hỏi quá khứ tiếp diễn với 'you' bắt đầu bằng 'Were'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I fell asleep ___ I was revising for my history test.",
+      "answer": "while",
+      "accept": ["while", "when"],
+      "hint": "Liên từ nghĩa là 'trong khi'",
+      "explanation": "Dùng 'while' (hoặc 'when') trước mệnh đề quá khứ tiếp diễn 'I was revising...'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why was the writer doing extra revision every evening?",
+      "options": [
+        "Because she failed her maths test",
+        "Because Mr. Hung forced her to stay after school",
+        "Because she missed a whole term of school",
+        "Because she wanted to study architecture and win a scholarship"
+      ],
+      "answer": 3,
+      "explanation": "Đoạn 1 nêu: 'I wanted to study architecture and win a scholarship to help my parents with the tuition fee, so I was doing extra revision every single evening.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What happened while the students were taking their Friday practice test?",
+      "options": [
+        "The school bell rang early.",
+        "A student tried to cheat.",
+        "A heavy storm started and the lights went off.",
+        "Mr. Hung cancelled the exam."
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 2 viết: 'a heavy storm began. Suddenly, the lights went off and all the fans stopped working.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How did Mr. Hung react to the power cut?",
+      "options": [
+        "He calmly opened the windows and told an encouraging story.",
+        "He became very angry and shouted.",
+        "He sent all the students home immediately.",
+        "He gave everyone a low grade."
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 3 mô tả: thầy bình tĩnh mở cửa sổ, cho nghỉ ngắn và kể câu chuyện động viên."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What was Mr. Hung's funny story about?",
+      "options": [
+        "Getting lost on his university campus",
+        "Failing an exam at university and retaking it in the summer",
+        "Forgetting to hand in an important essay",
+        "Teaching his first secondary school class"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 3 nêu rõ: 'about how he failed an exam at university and had to retake it during the summer.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How long did the class wait before the electricity came back?",
+      "options": [
+        "Ten minutes",
+        "Fifteen minutes",
+        "Twenty minutes",
+        "One hour"
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 4 viết: 'When the electricity came back twenty minutes later...'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "This memory took place during the writer's final term of secondary school.",
+      "answer": true,
+      "explanation": "Đúng. Câu đầu đoạn 1 viết: 'One of my clearest memories from secondary school happened during my final term in grade twelve.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Mr. Hung was famous for being relaxed about students handing in work late.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 2 nói thầy Hùng nổi tiếng rất nghiêm khắc và không ai dám gian lận hay nộp bài muộn."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer eventually passed her final exams and got into her dream university.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 4 khẳng định: 'In the end, I passed my final exams with high grades and entered my dream university.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why did Minh look tired in the economics lecture?",
+      "options": [
+        "She attended a party last night.",
+        "She was revising for her statistics quiz until midnight.",
+        "She was writing a long essay all night.",
+        "She could not sleep because of the rain."
+      ],
+      "answer": 1,
+      "explanation": "Minh nói: 'I was revising for my statistics quiz until midnight last night.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What happened while Minh was studying in the library yesterday afternoon?",
+      "options": [
+        "She lost her backpack.",
+        "Her laptop broke down.",
+        "Professor Grant called her.",
+        "The fire alarm suddenly went off."
+      ],
+      "answer": 3,
+      "explanation": "Minh kể: 'I was reading my revision notes on the second floor when the fire alarm suddenly went off.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What was David doing when the fire alarm rang?",
+      "options": [
+        "He was handing in his final essay in Professor Grant's office.",
+        "He was drinking coffee on campus.",
+        "He was retaking his midterm test.",
+        "He was attending an economics lecture."
+      ],
+      "answer": 0,
+      "explanation": "David nói: 'I was sitting in Professor Grant's office. I was handing in my final essay for this term.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Minh's revision notes got wet in the rain.",
+      "answer": false,
+      "explanation": "Sai. Minh nói: 'Luckily, no, because they were in my backpack.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Minh needs high grades to keep her scholarship for next year.",
+      "answer": true,
+      "explanation": "Đúng. Minh nói: 'I need high grades to keep my scholarship for next year.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I was revising for my statistics quiz until midnight last night.",
+      "explanation": "Chú ý thì quá khứ tiếp diễn 'was revising' và danh từ 'statistics quiz'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "While we were waiting outside on the campus, it started pouring with rain.",
+      "explanation": "Chú ý kết hợp quá khứ tiếp diễn ('were waiting') với quá khứ đơn ('started') và từ 'campus'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I need high grades to keep my scholarship for next year.",
+      "explanation": "Chú ý từ vựng 'grades' và 'scholarship'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi đang ôn tập cho kỳ thi thì bạn tôi gọi điện.",
+      "words": ["called.", "for", "was", "my", "when", "I", "revising", "exam", "friend", "my"],
+      "answer": "I was revising for my exam when my friend called.",
+      "explanation": "Cấu trúc: Past continuous (I was revising...) + when + Past simple (my friend called)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Trong khi chúng tôi đang làm bài kiểm tra, trời bắt đầu mưa.",
+      "words": ["test,", "While", "rain.", "the", "were", "it", "we", "taking", "started", "to"],
+      "answer": "While we were taking the test, it started to rain.",
+      "explanation": "Cấu trúc: While + Past continuous, Past simple."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn đã làm gì lúc 8 giờ tối qua?",
+      "words": ["at", "doing", "last", "What", "you", "8", "were", "p.m.", "night?"],
+      "answer": "What were you doing at 8 p.m. last night?",
+      "explanation": "Câu hỏi quá khứ tiếp diễn: What + were + you + doing + thời điểm quá khứ?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy đã nộp bài tiểu luận trước chiều thứ Sáu.",
+      "words": ["essay", "afternoon.", "handed", "her", "She", "in", "Friday", "before"],
+      "answer": "She handed in her essay before Friday afternoon.",
+      "explanation": "Cụm động từ 'hand in' (quá khứ: handed in) + danh từ 'her essay'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Khi giáo viên bước vào, học sinh đang nói chuyện.",
+      "answer": "When the teacher walked in, the students were talking.",
+      "accept": [
+        "When the teacher walked in, the students were talking.",
+        "When the teacher came in, the students were talking.",
+        "When the teacher entered, the students were talking.",
+        "The students were talking when the teacher walked in.",
+        "The students were talking when the teacher came in."
+      ],
+      "explanation": "Hành động xen vào dùng quá khứ đơn ('walked in / came in'), hành động đang diễn ra dùng quá khứ tiếp diễn ('were talking')."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Trong khi tôi đang viết bài luận, điện thoại của tôi reo.",
+      "answer": "While I was writing my essay, my phone rang.",
+      "accept": [
+        "While I was writing my essay, my phone rang.",
+        "While I was writing an essay, my phone rang.",
+        "My phone rang while I was writing my essay.",
+        "While I was writing the essay, my phone rang."
+      ],
+      "explanation": "Dùng 'While' + quá khứ tiếp diễn ('was writing') và quá khứ đơn ('rang')."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Anh ấy đã giành được học bổng nhờ điểm số cao.",
+      "answer": "He won a scholarship because of his high grades.",
+      "accept": [
+        "He won a scholarship because of his high grades.",
+        "He got a scholarship because of his high grades.",
+        "He won a scholarship thanks to his high grades.",
+        "He received a scholarship because of his high grades."
+      ],
+      "explanation": "Sử dụng các từ vựng trọng tâm của bài: 'scholarship' (học bổng) và 'high grades' (điểm số cao)."
+    }
+  ]
+}

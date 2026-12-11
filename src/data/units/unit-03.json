@@ -1,0 +1,674 @@
+{
+  "id": 3,
+  "level": "A1",
+  "title": "Things around me",
+  "titleVi": "Đồ vật quanh tôi",
+  "objectives": [
+    "Gọi tên các đồ vật quen thuộc trong lớp học và đồ dùng cá nhân",
+    "Mô tả đồ vật bằng màu sắc và các tính từ cơ bản (big, small, new, old)",
+    "Sử dụng đúng mạo từ a / an và danh từ số nhiều có quy tắc, bất quy tắc",
+    "Phân biệt và sử dụng thành thạo this, that, these, those để chỉ đồ vật ở gần và ở xa"
+  ],
+  "vocabulary": [
+    {
+      "word": "bag",
+      "ipa": "/bæɡ/",
+      "pos": "noun",
+      "meaning": "cái túi, cặp sách",
+      "example": "My bag is blue and big.",
+      "exampleVi": "Cặp sách của tôi màu xanh dương và to."
+    },
+    {
+      "word": "book",
+      "ipa": "/bʊk/",
+      "pos": "noun",
+      "meaning": "quyển sách",
+      "example": "This is my English book.",
+      "exampleVi": "Đây là quyển sách tiếng Anh của tôi."
+    },
+    {
+      "word": "notebook",
+      "ipa": "/ˈnəʊtbʊk/",
+      "pos": "noun",
+      "meaning": "quyển vở",
+      "example": "That notebook is new.",
+      "exampleVi": "Quyển vở kia là vở mới."
+    },
+    {
+      "word": "pen",
+      "ipa": "/pen/",
+      "pos": "noun",
+      "meaning": "cái bút mực, bút bi",
+      "example": "Is this a black pen?",
+      "exampleVi": "Đây có phải là một cái bút mực đen không?"
+    },
+    {
+      "word": "pencil",
+      "ipa": "/ˈpensl/",
+      "pos": "noun",
+      "meaning": "cái bút chì",
+      "example": "These pencils are yellow.",
+      "exampleVi": "Những cái bút chì này màu vàng."
+    },
+    {
+      "word": "desk",
+      "ipa": "/desk/",
+      "pos": "noun",
+      "meaning": "cái bàn học, bàn làm việc",
+      "example": "Her desk is very big.",
+      "exampleVi": "Bàn học của cô ấy rất to."
+    },
+    {
+      "word": "chair",
+      "ipa": "/tʃeə(r)/",
+      "pos": "noun",
+      "meaning": "cái ghế",
+      "example": "Those chairs are old.",
+      "exampleVi": "Những cái ghế kia đã cũ rồi."
+    },
+    {
+      "word": "phone",
+      "ipa": "/fəʊn/",
+      "pos": "noun",
+      "meaning": "điện thoại",
+      "example": "My phone is white and small.",
+      "exampleVi": "Điện thoại của tôi màu trắng và nhỏ."
+    },
+    {
+      "word": "key",
+      "ipa": "/kiː/",
+      "pos": "noun",
+      "meaning": "chìa khóa",
+      "example": "Are these your keys?",
+      "exampleVi": "Những chiếc chìa khóa này có phải của bạn không?"
+    },
+    {
+      "word": "watch",
+      "ipa": "/wɒtʃ/",
+      "pos": "noun",
+      "meaning": "đồng hồ đeo tay",
+      "example": "Tom's watch is new.",
+      "exampleVi": "Đồng hồ đeo tay của Tom còn mới."
+    },
+    {
+      "word": "glasses",
+      "ipa": "/ˈɡlɑːsɪz/",
+      "pos": "noun",
+      "meaning": "kính mắt",
+      "example": "My father's glasses are black.",
+      "exampleVi": "Kính mắt của bố tôi màu đen."
+    },
+    {
+      "word": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pos": "noun",
+      "meaning": "cái ô, cái dù",
+      "example": "That is an umbrella.",
+      "exampleVi": "Kia là một cái ô."
+    },
+    {
+      "word": "box",
+      "ipa": "/bɒks/",
+      "pos": "noun",
+      "meaning": "cái hộp",
+      "example": "These boxes are small.",
+      "exampleVi": "Những cái hộp này nhỏ."
+    },
+    {
+      "word": "eraser",
+      "ipa": "/ɪˈreɪzə(r)/",
+      "pos": "noun",
+      "meaning": "cục tẩy, gôm",
+      "example": "This is an eraser.",
+      "exampleVi": "Đây là một cục tẩy."
+    },
+    {
+      "word": "dictionary",
+      "ipa": "/ˈdɪkʃənri/",
+      "pos": "noun",
+      "meaning": "từ điển",
+      "example": "His dictionary is big and heavy.",
+      "exampleVi": "Quyển từ điển của anh ấy to và nặng."
+    },
+    {
+      "word": "red",
+      "ipa": "/red/",
+      "pos": "adjective",
+      "meaning": "màu đỏ",
+      "example": "Anna's umbrella is red.",
+      "exampleVi": "Cái ô của Anna màu đỏ."
+    },
+    {
+      "word": "blue",
+      "ipa": "/bluː/",
+      "pos": "adjective",
+      "meaning": "màu xanh dương",
+      "example": "This is a blue pen.",
+      "exampleVi": "Đây là một cái bút màu xanh dương."
+    },
+    {
+      "word": "green",
+      "ipa": "/ɡriːn/",
+      "pos": "adjective",
+      "meaning": "màu xanh lá cây",
+      "example": "Those notebooks are green.",
+      "exampleVi": "Những quyển vở kia màu xanh lá cây."
+    },
+    {
+      "word": "black",
+      "ipa": "/blæk/",
+      "pos": "adjective",
+      "meaning": "màu đen",
+      "example": "My bag is black.",
+      "exampleVi": "Cái túi của tôi màu đen."
+    },
+    {
+      "word": "white",
+      "ipa": "/waɪt/",
+      "pos": "adjective",
+      "meaning": "màu trắng",
+      "example": "This eraser is white.",
+      "exampleVi": "Cục tẩy này màu trắng."
+    },
+    {
+      "word": "yellow",
+      "ipa": "/ˈjeləʊ/",
+      "pos": "adjective",
+      "meaning": "màu vàng",
+      "example": "That box is yellow.",
+      "exampleVi": "Cái hộp kia màu vàng."
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "pos": "adjective",
+      "meaning": "to, lớn",
+      "example": "Our classroom is big.",
+      "exampleVi": "Lớp học của chúng tôi to."
+    },
+    {
+      "word": "small",
+      "ipa": "/smɔːl/",
+      "pos": "adjective",
+      "meaning": "nhỏ, bé",
+      "example": "It is a small key.",
+      "exampleVi": "Nó là một chiếc chìa khóa nhỏ."
+    },
+    {
+      "word": "new",
+      "ipa": "/njuː/",
+      "pos": "adjective",
+      "meaning": "mới",
+      "example": "These phones are new.",
+      "exampleVi": "Những chiếc điện thoại này mới."
+    },
+    {
+      "word": "old",
+      "ipa": "/əʊld/",
+      "pos": "adjective",
+      "meaning": "cũ",
+      "example": "My dictionary is old.",
+      "exampleVi": "Quyển từ điển của tôi cũ rồi."
+    }
+  ],
+  "grammar": {
+    "title": "Mạo từ a/an, Danh từ số nhiều & This/That/These/Those",
+    "intro": "Khi gọi tên đồ vật trong tiếng Anh, ta cần biết danh từ đó ở số ít (một cái) hay số nhiều (từ hai cái trở lên). Với danh từ số ít đếm được, ta dùng mạo từ a hoặc an. Để chỉ đồ vật ở gần hay ở xa, ta dùng this, that, these và those.",
+    "sections": [
+      {
+        "heading": "1. Mạo từ a / an (Một)",
+        "explanation": "Dùng a hoặc an trước danh từ đếm được số ít. Dùng 'a' trước từ bắt đầu bằng âm phụ âm, và dùng 'an' trước từ bắt đầu bằng âm nguyên âm (a, e, i, o, u). Không dùng a/an với danh từ số nhiều.",
+        "table": [
+          ["Mạo từ", "Cách dùng", "Ví dụ"],
+          ["a", "Trước âm phụ âm", "a book, a pen, a blue bag, a new watch"],
+          ["an", "Trước âm nguyên âm (a, e, i, o, u)", "an umbrella, an eraser, an old desk"]
+        ],
+        "examples": [
+          { "en": "This is a pencil.", "vi": "Đây là một cái bút chì." },
+          { "en": "That is an umbrella.", "vi": "Kia là một cái ô." },
+          { "en": "It is an old book.", "vi": "Nó là một quyển sách cũ." },
+          { "en": "Her bag is a big red bag.", "vi": "Cái túi của cô ấy là một cái túi to màu đỏ." }
+        ]
+      },
+      {
+        "heading": "2. Danh từ số nhiều (Regular & Irregular Plurals)",
+        "explanation": "Hầu hết danh từ số nhiều thêm -s. Danh từ kết thúc bằng -ch, -sh, -s, -x, -o thêm -es. Danh từ kết thúc bằng phụ âm + y đổi y thành -ies. Một số danh từ bất quy tắc thay đổi hoàn toàn dạng từ.",
+        "table": [
+          ["Quy tắc", "Số ít", "Số nhiều"],
+          ["Thông thường: + s", "book, pen, key", "books, pens, keys"],
+          ["Tận cùng -ch, -sh, -s, -x: + es", "watch, box", "watches, boxes"],
+          ["Phụ âm + y → ies", "dictionary", "dictionaries"],
+          ["Bất quy tắc (Irregular)", "man, woman, child, person", "men, women, children, people"]
+        ],
+        "examples": [
+          { "en": "These are my English books.", "vi": "Đây là những quyển sách tiếng Anh của tôi." },
+          { "en": "Those watches are new.", "vi": "Những chiếc đồng hồ đeo tay kia mới." },
+          { "en": "Two dictionaries are blue.", "vi": "Hai quyển từ điển có màu xanh dương." },
+          { "en": "Three children are in the room.", "vi": "Ba đứa trẻ ở trong phòng." }
+        ]
+      },
+      {
+        "heading": "3. Từ chỉ định: this / that / these / those",
+        "explanation": "Dùng this (số ít) và these (số nhiều) cho đồ vật ở gần người nói. Dùng that (số ít) và those (số nhiều) cho đồ vật ở xa người nói. Chú ý động từ to be đi kèm: this/that + is, these/those + are.",
+        "table": [
+          ["Khoảng cách", "Số ít (+ is)", "Số nhiều (+ are)"],
+          ["Ở gần (Near)", "this (này / đây)", "these (những ... này)"],
+          ["Ở xa (Far)", "that (kia / đó)", "those (những ... kia)"]
+        ],
+        "examples": [
+          { "en": "This is my phone.", "vi": "Đây là điện thoại của tôi." },
+          { "en": "That desk is very old.", "vi": "Cái bàn kia rất cũ." },
+          { "en": "These pens are black.", "vi": "Những cái bút này màu đen." },
+          { "en": "Are those your glasses?", "vi": "Kia có phải kính mắt của bạn không?" }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay quên mạo từ a/an trước danh từ số ít: ❌ This is pen → ✅ This is a pen.",
+      "Đừng quên thêm -s/-es khi nói về số nhiều (từ 2 trở lên hoặc sau these/those): ❌ These book are new → ✅ These books are new.",
+      "Chọn a hay an dựa vào từ đứng NGAY SAU nó: a book, nhưng an old book (vì 'old' bắt đầu bằng nguyên âm).",
+      "Danh từ 'glasses' (kính mắt) luôn ở dạng số nhiều và đi với 'are': ✅ My glasses are black (❌ My glasses is black)."
+    ]
+  },
+  "reading": {
+    "title": "My Desk and My Bag",
+    "text": "Hello! I am Linh. This is my classroom, and that big desk is my desk. My desk is old, but it is clean. This blue bag is my bag. It is new and very big.\n\nThese are my things on the desk. This is an English book, and these two notebooks are green. That is a small yellow box. Inside the box, these are three black pens, two pencils, and a white eraser. This big red book is my dictionary. It is an old dictionary, but it is very good.\n\nThose things on the chair are my personal items. That is a red umbrella, and those are my keys. My phone is black and small. Are those my glasses? No, they are not my glasses. They are Minh's glasses. His glasses are black, and his watch is blue.",
+    "translation": "Xin chào! Tôi là Linh. Đây là lớp học của tôi, và cái bàn to kia là bàn của tôi. Cái bàn của tôi cũ, nhưng nó sạch sẽ. Cái túi màu xanh dương này là túi của tôi. Nó mới và rất to.\n\nĐây là những đồ vật của tôi ở trên bàn. Đây là một quyển sách tiếng Anh, và hai quyển vở này màu xanh lá cây. Kia là một cái hộp nhỏ màu vàng. Ở trong hộp, đây là ba cái bút mực màu đen, hai cái bút chì và một cục tẩy màu trắng. Quyển sách to màu đỏ này là từ điển của tôi. Nó là một quyển từ điển cũ, nhưng nó rất tốt.\n\nNhững đồ vật kia ở trên ghế là đồ dùng cá nhân của tôi. Kia là một cái ô màu đỏ, và kia là những chiếc chìa khóa của tôi. Điện thoại của tôi màu đen và nhỏ. Kia có phải là kính mắt của tôi không? Không, chúng không phải kính mắt của tôi. Chúng là kính mắt của Minh. Kính mắt của anh ấy màu đen, và đồng hồ đeo tay của anh ấy màu xanh dương."
+  },
+  "listening": {
+    "title": "After Class",
+    "context": "Nam và Mai đang thu dọn đồ đạc trong lớp học sau giờ học.",
+    "lines": [
+      { "speaker": "Nam", "gender": "male", "text": "Hi, Mai! Is this your green bag?" },
+      { "speaker": "Mai", "gender": "female", "text": "No, it isn't. My bag is black and small." },
+      { "speaker": "Nam", "gender": "male", "text": "Oh, look at that desk. Is that your notebook?" },
+      { "speaker": "Mai", "gender": "female", "text": "Yes, it is! It is my new yellow notebook." },
+      { "speaker": "Nam", "gender": "male", "text": "And are these your pens?" },
+      { "speaker": "Mai", "gender": "female", "text": "No, they aren't. My pens are blue. These pens are red." },
+      { "speaker": "Nam", "gender": "male", "text": "Wait, is this an eraser?" },
+      { "speaker": "Mai", "gender": "female", "text": "Yes, that's my white eraser. Thank you, Nam!" },
+      { "speaker": "Nam", "gender": "male", "text": "Are those your keys on the chair?" },
+      { "speaker": "Mai", "gender": "female", "text": "No, those are the teacher's keys. My keys are in my bag." },
+      { "speaker": "Nam", "gender": "male", "text": "Oh, and that blue umbrella! Is it yours?" },
+      { "speaker": "Mai", "gender": "female", "text": "Yes, it is! It is a big blue umbrella. Thanks!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph describing 4-5 things in your bag or on your desk. Mention their colours and whether they are big, small, new, or old.",
+    "promptVi": "Viết một đoạn văn ngắn mô tả 4-5 đồ vật trong cặp hoặc trên bàn của bạn. Nêu rõ màu sắc và chúng to, nhỏ, mới hay cũ.",
+    "minWords": 40,
+    "checklist": [
+      "Giới thiệu ít nhất 4 đồ vật quen thuộc (bag, book, pen, phone, notebook...)",
+      "Dùng ít nhất 2 màu sắc và 2 tính từ (big, small, new, old)",
+      "Sử dụng đúng mạo từ a/an và danh từ số nhiều (-s/-es)",
+      "Sử dụng ít nhất 2 từ chỉ định (this, that, these, those)"
+    ],
+    "usefulPhrases": [
+      "This is my ...",
+      "That is a/an ...",
+      "These are my ...",
+      "My ... is blue / black / red.",
+      "It is big / small / new / old.",
+      "They are ..."
+    ],
+    "sampleAnswer": "This is my school bag. It is blue and big. These are my things in my bag. This is an English book and two green notebooks. That small box is yellow. These three pens are black, and this eraser is white. My phone is small and new, and my red umbrella is old."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "What does 'umbrella' mean in Vietnamese?",
+      "options": ["cái ô, cái dù", "cái hộp", "cục tẩy", "chìa khóa"],
+      "answer": 0,
+      "explanation": "'umbrella' có nghĩa là cái ô, cái dù."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My English ___ is very big. It has many words.",
+      "options": ["eraser", "dictionary", "key", "chair"],
+      "answer": 1,
+      "explanation": "'dictionary' (từ điển) là quyển sách chứa nhiều từ vựng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Choose the opposite of 'big':",
+      "options": ["new", "old", "small", "red"],
+      "answer": 2,
+      "explanation": "Từ trái nghĩa của 'big' (to) là 'small' (nhỏ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Choose the opposite of 'new':",
+      "options": ["black", "small", "blue", "old"],
+      "answer": 3,
+      "explanation": "Từ trái nghĩa của 'new' (mới) là 'old' (cũ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My father's ___ are black. He wears them to read.",
+      "options": ["glasses", "desks", "boxes", "chairs"],
+      "answer": 0,
+      "explanation": "'glasses' có nghĩa là kính mắt."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Which word is a colour?",
+      "options": ["watch", "yellow", "pencil", "notebook"],
+      "answer": 1,
+      "explanation": "'yellow' (màu vàng) là màu sắc; các từ còn lại là đồ vật."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You write in a ___ with a pen or pencil.",
+      "options": ["key", "watch", "notebook", "umbrella"],
+      "answer": 2,
+      "explanation": "'notebook' là quyển vở dùng để viết."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "This is my white ___ (cục tẩy).",
+      "answer": "eraser",
+      "accept": ["eraser"],
+      "hint": "Bắt đầu bằng chữ e",
+      "explanation": "'eraser' nghĩa là cục tẩy."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Tom's ___ (đồng hồ đeo tay) is new and black.",
+      "answer": "watch",
+      "accept": ["watch"],
+      "hint": "Bắt đầu bằng chữ w",
+      "explanation": "'watch' nghĩa là đồng hồ đeo tay."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My school ___ (cặp sách) is blue.",
+      "answer": "bag",
+      "accept": ["bag"],
+      "hint": "Từ có 3 chữ cái",
+      "explanation": "'bag' nghĩa là cái túi, cặp sách."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "This is ___ umbrella.",
+      "options": ["a", "an", "these", "those"],
+      "answer": 1,
+      "explanation": "'umbrella' bắt đầu bằng âm nguyên âm /ʌ/, nên dùng 'an'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "That is ___ new phone.",
+      "options": ["an", "are", "a", "these"],
+      "answer": 2,
+      "explanation": "'new' bắt đầu bằng âm phụ âm /n/, nên dùng 'a'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ pens here are blue.",
+      "options": ["This", "That", "It", "These"],
+      "answer": 3,
+      "explanation": "'pens' là số nhiều và 'here' chỉ ở gần, nên dùng 'These'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ chair over there is very old.",
+      "options": ["That", "These", "Those", "This"],
+      "answer": 0,
+      "explanation": "'chair' là số ít và 'over there' chỉ ở xa, nên dùng 'That'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "What is the plural of 'dictionary'?",
+      "options": ["dictionarys", "dictionaries", "dictionaryes", "dictionaris"],
+      "answer": 1,
+      "explanation": "Danh từ kết thúc bằng phụ âm + y đổi 'y' thành 'ies': dictionary → dictionaries."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "What is the plural of 'child'?",
+      "options": ["childs", "childes", "children", "childrens"],
+      "answer": 2,
+      "explanation": "'child' là danh từ bất quy tắc, số nhiều là 'children'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Are ___ your keys over there?",
+      "options": ["this", "that", "these", "those"],
+      "answer": 3,
+      "explanation": "'keys' là số nhiều và 'over there' chỉ ở xa, nên dùng 'those'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "It is ___ (a/an) old desk.",
+      "answer": "an",
+      "accept": ["an"],
+      "hint": "'old' bắt đầu bằng nguyên âm",
+      "explanation": "'old' bắt đầu bằng nguyên âm /əʊ/ nên dùng 'an'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "These two ___ (watch) are new.",
+      "answer": "watches",
+      "accept": ["watches"],
+      "hint": "Tận cùng là -ch thêm -es",
+      "explanation": "Danh từ kết thúc bằng -ch thêm -es ở số nhiều: watch → watches."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Those three ___ (box) are yellow.",
+      "answer": "boxes",
+      "accept": ["boxes"],
+      "hint": "Tận cùng là -x thêm -es",
+      "explanation": "Danh từ kết thúc bằng -x thêm -es ở số nhiều: box → boxes."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "These ___ (be) my green notebooks.",
+      "answer": "are",
+      "accept": ["are"],
+      "hint": "These đi với động từ to be số nhiều",
+      "explanation": "'These' luôn đi với động từ to be số nhiều 'are'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Two ___ (woman) are in the classroom.",
+      "answer": "women",
+      "accept": ["women"],
+      "hint": "Danh từ số nhiều bất quy tắc của woman",
+      "explanation": "Số nhiều bất quy tắc của 'woman' là 'women'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What colour is Linh's bag?",
+      "options": ["blue", "red", "black", "green"],
+      "answer": 0,
+      "explanation": "Trong bài đọc: 'This blue bag is my bag.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How many black pens are in Linh's yellow box?",
+      "options": ["two", "three", "four", "one"],
+      "answer": 1,
+      "explanation": "Trong bài đọc: 'Inside the box, these are three black pens, two pencils, and a white eraser.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What colour is Linh's umbrella?",
+      "options": ["blue", "yellow", "red", "white"],
+      "answer": 2,
+      "explanation": "Trong bài đọc: 'That is a red umbrella'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Whose glasses are on the chair?",
+      "options": ["Linh's", "the teacher's", "Anna's", "Minh's"],
+      "answer": 3,
+      "explanation": "Trong bài đọc: 'No, they are not my glasses. They are Minh's glasses.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Linh's desk is new.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: 'My desk is old, but it is clean.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Linh's two notebooks are green.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nói: 'these two notebooks are green.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Linh's phone is big and white.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: 'My phone is black and small.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh's watch is blue.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nói: 'his watch is blue.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What colour is Mai's bag?",
+      "options": ["green", "black", "blue", "red"],
+      "answer": 1,
+      "explanation": "Mai nói: 'My bag is black and small.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What colour is Mai's new notebook?",
+      "options": ["white", "green", "yellow", "blue"],
+      "answer": 2,
+      "explanation": "Mai nói: 'It is my new yellow notebook.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Whose keys are on the chair?",
+      "options": ["Mai's", "Nam's", "Minh's", "the teacher's"],
+      "answer": 3,
+      "explanation": "Mai nói: 'No, those are the teacher's keys.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "The red pens are Mai's pens.",
+      "answer": false,
+      "explanation": "Sai. Mai nói: 'No, they aren't. My pens are blue. These pens are red.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Mai's umbrella is big and blue.",
+      "answer": true,
+      "explanation": "Đúng. Mai nói: 'Yes, it is! It is a big blue umbrella.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "My bag is black and small.",
+      "explanation": "Câu mẫu trong bài nghe: 'My bag is black and small.' (Cặp của tôi màu đen và nhỏ.)"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Are these your pens?",
+      "explanation": "Câu hỏi số nhiều với 'these': 'Are these your pens?' (Những cái bút này có phải của bạn không?)"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "That is my white eraser.",
+      "explanation": "Câu với 'that' và màu sắc: 'That is my white eraser.' (Kia là cục tẩy màu trắng của tôi.)"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Đây là một cái ô màu đỏ.",
+      "words": ["red", "is", "This", "umbrella.", "a"],
+      "answer": "This is a red umbrella.",
+      "explanation": "Trật tự câu khẳng định: This + is + a + tính từ màu sắc (red) + danh từ (umbrella)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Những cái ghế kia cũ rồi.",
+      "words": ["chairs", "old.", "are", "Those"],
+      "answer": "Those chairs are old.",
+      "explanation": "Trật tự câu: Those + danh từ số nhiều (chairs) + are + tính từ (old)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Những chiếc chìa khóa này có phải của bạn không?",
+      "words": ["your", "these", "Are", "keys?"],
+      "answer": "Are these your keys?",
+      "explanation": "Câu hỏi Yes/No với to be: Are + these + your keys?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Quyển từ điển của tôi to và mới.",
+      "words": ["new.", "is", "and", "dictionary", "My", "big"],
+      "answer": "My dictionary is big and new.",
+      "explanation": "Chủ ngữ (My dictionary) + is + tính từ (big and new)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Đây là một cục tẩy.",
+      "answer": "This is an eraser.",
+      "accept": ["This is an eraser.", "This's an eraser."],
+      "explanation": "'eraser' bắt đầu bằng nguyên âm nên dùng 'an': This is an eraser."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Những cái hộp này nhỏ.",
+      "answer": "These boxes are small.",
+      "accept": ["These boxes are small."],
+      "explanation": "Số nhiều của 'box' là 'boxes', đi với 'These' và 'are'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cái túi kia màu xanh dương.",
+      "answer": "That bag is blue.",
+      "accept": ["That bag is blue.", "That's a blue bag."],
+      "explanation": "Dùng 'That' cho vật ở xa số ít: That bag is blue."
+    }
+  ]
+}

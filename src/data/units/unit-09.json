@@ -1,0 +1,695 @@
+{
+  "id": 9,
+  "level": "A1",
+  "title": "I can do it!",
+  "titleVi": "Khả năng & thể thao",
+  "objectives": [
+    "Gọi tên các môn thể thao, kỹ năng và nhạc cụ phổ biến",
+    "Dùng can và can't để nói về khả năng và xin phép",
+    "Đặt câu hỏi và trả lời ngắn với Can you / Can he / Can she...?",
+    "Diễn đạt sở thích với like, love, hate + V-ing"
+  ],
+  "vocabulary": [
+    {
+      "word": "sport",
+      "ipa": "/spɔːt/",
+      "pos": "noun",
+      "meaning": "thể thao",
+      "example": "My favorite sport is badminton.",
+      "exampleVi": "Môn thể thao yêu thích của tôi là cầu lông."
+    },
+    {
+      "word": "football",
+      "ipa": "/ˈfʊtbɔːl/",
+      "pos": "noun",
+      "meaning": "bóng đá",
+      "example": "Minh can play football very well.",
+      "exampleVi": "Minh có thể chơi bóng đá rất giỏi."
+    },
+    {
+      "word": "basketball",
+      "ipa": "/ˈbɑːskɪtbɔːl/",
+      "pos": "noun",
+      "meaning": "bóng rổ",
+      "example": "We play basketball at school on Fridays.",
+      "exampleVi": "Chúng tôi chơi bóng rổ ở trường vào các ngày thứ Sáu."
+    },
+    {
+      "word": "tennis",
+      "ipa": "/ˈtenɪs/",
+      "pos": "noun",
+      "meaning": "quần vợt",
+      "example": "Can your sister play tennis?",
+      "exampleVi": "Chị gái bạn có biết chơi quần vợt không?"
+    },
+    {
+      "word": "badminton",
+      "ipa": "/ˈbædmɪntən/",
+      "pos": "noun",
+      "meaning": "cầu lông",
+      "example": "I love playing badminton in the park.",
+      "exampleVi": "Tôi thích chơi cầu lông ở công viên."
+    },
+    {
+      "word": "swim",
+      "ipa": "/swɪm/",
+      "pos": "verb",
+      "meaning": "bơi",
+      "example": "She can swim across the pool easily.",
+      "exampleVi": "Cô ấy có thể bơi qua hồ bơi một cách dễ dàng."
+    },
+    {
+      "word": "run",
+      "ipa": "/rʌn/",
+      "pos": "verb",
+      "meaning": "chạy",
+      "example": "Tom can run very fast.",
+      "exampleVi": "Tom có thể chạy rất nhanh."
+    },
+    {
+      "word": "jump",
+      "ipa": "/dʒʌmp/",
+      "pos": "verb",
+      "meaning": "nhảy",
+      "example": "He is tall and he can jump very high.",
+      "exampleVi": "Anh ấy cao và anh ấy có thể nhảy rất cao."
+    },
+    {
+      "word": "dance",
+      "ipa": "/dɑːns/",
+      "pos": "verb",
+      "meaning": "nhảy múa, khiêu vũ",
+      "example": "My mother loves dancing at parties.",
+      "exampleVi": "Mẹ tôi rất thích khiêu vũ ở các bữa tiệc."
+    },
+    {
+      "word": "sing",
+      "ipa": "/sɪŋ/",
+      "pos": "verb",
+      "meaning": "hát",
+      "example": "Lan can sing English songs.",
+      "exampleVi": "Lan có thể hát các bài hát tiếng Anh."
+    },
+    {
+      "word": "draw",
+      "ipa": "/drɔː/",
+      "pos": "verb",
+      "meaning": "vẽ (bằng bút)",
+      "example": "My little brother can draw cute animals.",
+      "exampleVi": "Em trai tôi có thể vẽ những con vật dễ thương."
+    },
+    {
+      "word": "paint",
+      "ipa": "/peɪnt/",
+      "pos": "verb",
+      "meaning": "vẽ tranh màu, sơn",
+      "example": "She loves painting flowers on weekends.",
+      "exampleVi": "Cô ấy thích vẽ tranh màu về hoa vào cuối tuần."
+    },
+    {
+      "word": "drive",
+      "ipa": "/draɪv/",
+      "pos": "verb",
+      "meaning": "lái xe (ô tô)",
+      "example": "I can't drive a car yet.",
+      "exampleVi": "Tôi vẫn chưa biết lái ô tô."
+    },
+    {
+      "word": "ride a bike",
+      "ipa": "/raɪd ə baɪk/",
+      "pos": "phrase",
+      "meaning": "đi xe đạp",
+      "example": "All my friends can ride a bike to school.",
+      "exampleVi": "Tất cả bạn của tôi đều có thể đi xe đạp đến trường."
+    },
+    {
+      "word": "ski",
+      "ipa": "/skiː/",
+      "pos": "verb",
+      "meaning": "trượt tuyết",
+      "example": "They can ski in the mountains in winter.",
+      "exampleVi": "Họ có thể trượt tuyết trên núi vào mùa đông."
+    },
+    {
+      "word": "guitar",
+      "ipa": "/ɡɪˈtɑː(r)/",
+      "pos": "noun",
+      "meaning": "đàn ghi-ta",
+      "example": "Nam can play the guitar and sing.",
+      "exampleVi": "Nam có thể chơi đàn ghi-ta và hát."
+    },
+    {
+      "word": "piano",
+      "ipa": "/piˈænəʊ/",
+      "pos": "noun",
+      "meaning": "đàn piano, đàn dương cầm",
+      "example": "There is an old piano in our living room.",
+      "exampleVi": "Có một cây đàn piano cũ trong phòng khách nhà chúng tôi."
+    },
+    {
+      "word": "drum",
+      "ipa": "/drʌm/",
+      "pos": "noun",
+      "meaning": "cái trống",
+      "example": "He loves playing the drums in a school band.",
+      "exampleVi": "Cậu ấy thích chơi trống trong ban nhạc của trường."
+    },
+    {
+      "word": "violin",
+      "ipa": "/ˌvaɪəˈlɪn/",
+      "pos": "noun",
+      "meaning": "đàn vi-ô-lông",
+      "example": "The violin is a difficult instrument to learn.",
+      "exampleVi": "Đàn vi-ô-lông là một nhạc cụ khó học."
+    },
+    {
+      "word": "instrument",
+      "ipa": "/ˈɪnstrəmənt/",
+      "pos": "noun",
+      "meaning": "nhạc cụ",
+      "example": "Can you play a musical instrument?",
+      "exampleVi": "Bạn có biết chơi nhạc cụ nào không?"
+    },
+    {
+      "word": "team",
+      "ipa": "/tiːm/",
+      "pos": "noun",
+      "meaning": "đội, nhóm",
+      "example": "Our school football team has eleven players.",
+      "exampleVi": "Đội bóng đá trường tôi có mười một cầu thủ."
+    },
+    {
+      "word": "match",
+      "ipa": "/mætʃ/",
+      "pos": "noun",
+      "meaning": "trận đấu",
+      "example": "There is a big tennis match on TV tonight.",
+      "exampleVi": "Tối nay có một trận đấu quần vợt lớn trên TV."
+    },
+    {
+      "word": "win",
+      "ipa": "/wɪn/",
+      "pos": "verb",
+      "meaning": "thắng, chiến thắng",
+      "example": "Our team is very strong and we often win.",
+      "exampleVi": "Đội của chúng tôi rất mạnh và chúng tôi thường thắng."
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "pos": "noun",
+      "meaning": "kỹ năng",
+      "example": "Swimming is a very useful skill.",
+      "exampleVi": "Bơi lội là một kỹ năng rất hữu ích."
+    },
+    {
+      "word": "well",
+      "ipa": "/wel/",
+      "pos": "adverb",
+      "meaning": "giỏi, tốt",
+      "example": "She speaks English and plays the piano very well.",
+      "exampleVi": "Cô ấy nói tiếng Anh và chơi đàn piano rất giỏi."
+    }
+  ],
+  "grammar": {
+    "title": "CAN / CAN'T (Khả năng & Xin phép) và LIKE / LOVE / HATE + V-ing",
+    "intro": "Trong bài này, bạn học cách dùng động từ khuyết thiếu can / can't để nói về khả năng (biết làm gì hoặc không biết làm gì) và để xin phép. Bạn cũng học cách diễn đạt mức độ yêu thích một hoạt động bằng like, love, hate + động từ thêm -ing.",
+    "sections": [
+      {
+        "heading": "1. CAN / CAN'T diễn tả khả năng (Khẳng định & Phủ định)",
+        "explanation": "Dùng can + động từ nguyên mẫu (không có 'to') để nói ai đó có thể hoặc biết làm việc gì. Dạng phủ định là can't (viết đầy đủ là cannot). Hình thức của can/can't giống nhau với mọi chủ ngữ (I, you, he, she, it, we, they).",
+        "table": [
+          ["Chủ ngữ", "Khẳng định (+)", "Phủ định (-)", "Ví dụ"],
+          ["I / You / We / They", "can + V", "can't + V", "I can swim, but I can't ski."],
+          ["He / She / It", "can + V", "can't + V", "She can play the piano. He can't drive."]
+        ],
+        "examples": [
+          { "en": "I can ride a bike.", "vi": "Tôi có thể đi xe đạp." },
+          { "en": "He can play football very well.", "vi": "Anh ấy có thể chơi bóng đá rất giỏi." },
+          { "en": "They can't speak French.", "vi": "Họ không thể nói tiếng Pháp." },
+          { "en": "My sister can't cook, but she can paint.", "vi": "Em gái tôi không biết nấu ăn, nhưng em ấy có thể vẽ tranh." }
+        ]
+      },
+      {
+        "heading": "2. Câu hỏi với CAN và câu trả lời ngắn",
+        "explanation": "Để đặt câu hỏi Có/Không, ta đảo Can lên trước chủ ngữ. Không dùng do hoặc does với can. Trong câu trả lời ngắn, ta dùng lại can hoặc can't.",
+        "table": [
+          ["Câu hỏi", "Trả lời Có", "Trả lời Không"],
+          ["Can you swim?", "Yes, I can.", "No, I can't."],
+          ["Can she play the guitar?", "Yes, she can.", "No, she can't."],
+          ["Can they dance?", "Yes, they can.", "No, they can't."]
+        ],
+        "examples": [
+          { "en": "Can you play badminton? – Yes, I can.", "vi": "Bạn có biết chơi cầu lông không? – Có, tôi biết." },
+          { "en": "Can Nam drive a car? – No, he can't.", "vi": "Nam có biết lái ô tô không? – Không, cậu ấy không biết." },
+          { "en": "What instruments can you play?", "vi": "Bạn có thể chơi những nhạc cụ nào?" }
+        ]
+      },
+      {
+        "heading": "3. CAN dùng để xin phép (Permission)",
+        "explanation": "Chúng ta dùng Can I...? hoặc Can we...? để xin phép làm điều gì đó một cách lịch sự, thân mật trong giao tiếp hằng ngày.",
+        "examples": [
+          { "en": "Can I open the window?", "vi": "Tôi mở cửa sổ được không?" },
+          { "en": "Can I use your pen, please?", "vi": "Cho tôi mượn bút của bạn được không?" },
+          { "en": "Can we sit here? – Yes, of course!", "vi": "Chúng tôi ngồi đây được không? – Vâng, tất nhiên rồi!" }
+        ]
+      },
+      {
+        "heading": "4. LIKE / LOVE / HATE + V-ing",
+        "explanation": "Khi muốn nói mình thích, rất thích hay ghét làm một hoạt động nào đó, ta dùng động từ thêm -ing sau like, love hoặc hate. Lưu ý vẫn chia -s với chủ ngữ ngôi thứ ba số ít (he/she/it likes, loves, hates).",
+        "table": [
+          ["Quy tắc thêm -ing", "Ví dụ động từ gốc", "Dạng V-ing"],
+          ["Đa số động từ: thêm -ing", "play, sing, draw", "playing, singing, drawing"],
+          ["Tận cùng bằng -e: bỏ e rồi thêm -ing", "dance, drive, ride", "dancing, driving, riding"],
+          ["1 âm tiết kết thúc phụ âm-nguyên âm-phụ âm: gấp đôi phụ âm cuối", "swim, run", "swimming, running"]
+        ],
+        "examples": [
+          { "en": "I love swimming in the summer.", "vi": "Tôi rất thích bơi vào mùa hè." },
+          { "en": "She likes playing the violin.", "vi": "Cô ấy thích chơi đàn vi-ô-lông." },
+          { "en": "He hates running in the rain.", "vi": "Anh ấy ghét chạy bộ dưới mưa." },
+          { "en": "Do you like dancing?", "vi": "Bạn có thích nhảy múa không?" }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay thêm 'to' sau 'can': ❌ I can to swim. → ✅ I can swim.",
+      "Không bao giờ thêm '-s' vào 'can' hay động từ chính sau 'can': ❌ She cans sings. → ✅ She can sing.",
+      "Không dùng 'do/does' trong câu hỏi hoặc phủ định với 'can': ❌ Do you can swim? → ✅ Can you swim?",
+      "Với nhạc cụ, luôn dùng 'the' sau 'play' (play the guitar, play the piano), còn với thể thao thì KHÔNG dùng 'the' (play football, play tennis)."
+    ]
+  },
+  "reading": {
+    "title": "Our Talented Family",
+    "text": "Everyone in my family has a special skill. My father loves sports. He can play football and tennis very well. Every Saturday morning, he plays a football match with his local team. They often win! He can also drive a car, and he rides a bike to work on sunny days. However, he hates dancing and he can't sing at all.\n\nMy mother is very creative. She can't play any sports, and she hates running, but she can paint beautiful pictures and play the piano. She loves listening to music in the evening. My younger brother, Nam, is twelve years old. He can play the guitar and the drums, and he can swim very fast. He wants a violin, too, because he loves learning new musical instruments.\n\nWhat about me? I can play badminton and basketball with my friends after school. I can also draw comics, and I love swimming in the summer. I can't ski because there is no snow in my town, and I can't play the piano well. Still, we always have a great time together!",
+    "translation": "Mọi người trong gia đình tôi đều có một kỹ năng đặc biệt. Bố tôi rất yêu thể thao. Ông có thể chơi bóng đá và quần vợt rất giỏi. Sáng thứ Bảy nào ông cũng chơi một trận bóng đá với đội địa phương của mình. Họ thường xuyên chiến thắng! Ông cũng biết lái ô tô và đi xe đạp đi làm vào những ngày nắng. Tuy nhiên, ông ghét nhảy múa và hoàn toàn không biết hát.\n\nMẹ tôi rất sáng tạo. Bà không biết chơi môn thể thao nào và ghét chạy bộ, nhưng bà có thể vẽ những bức tranh màu tuyệt đẹp và chơi đàn piano. Bà rất thích nghe nhạc vào buổi tối. Em trai tôi, Nam, mười hai tuổi. Em ấy có thể chơi đàn ghi-ta và trống, và em ấy có thể bơi rất nhanh. Em ấy cũng muốn có một cây đàn vi-ô-lông vì em ấy thích học các nhạc cụ mới.\n\nCòn tôi thì sao? Tôi có thể chơi cầu lông và bóng rổ với bạn bè sau giờ học. Tôi cũng có thể vẽ truyện tranh và tôi rất thích bơi vào mùa hè. Tôi không biết trượt tuyết vì thị trấn của tôi không có tuyết, và tôi không thể chơi đàn piano giỏi. Dù vậy, chúng tôi luôn có khoảng thời gian tuyệt vời bên nhau!"
+  },
+  "listening": {
+    "title": "Joining a School Club",
+    "context": "Linh và Minh nói chuyện ở trường về việc tham gia câu lạc bộ thể thao và câu lạc bộ âm nhạc.",
+    "lines": [
+      { "speaker": "Linh", "gender": "female", "text": "Hi Minh! There are two new clubs at school this term: the Sports Club and the Music Club." },
+      { "speaker": "Minh", "gender": "male", "text": "Oh, great! Which club do you want to join, Linh?" },
+      { "speaker": "Linh", "gender": "female", "text": "I love playing badminton and basketball, so I want to join the Sports Club. Can you play basketball?" },
+      { "speaker": "Minh", "gender": "male", "text": "No, I can't. I'm not very tall, and I can't jump high. But I can swim and run fast!" },
+      { "speaker": "Linh", "gender": "female", "text": "That's cool! The Sports Club has a swimming team, too. They practice on Tuesdays and Thursdays." },
+      { "speaker": "Minh", "gender": "male", "text": "Really? I love swimming! What about the Music Club? Can you play an instrument?" },
+      { "speaker": "Linh", "gender": "female", "text": "Yes, I can play the piano a little, and I love singing. Can you play the guitar?" },
+      { "speaker": "Minh", "gender": "male", "text": "Yes, I can! I have a guitar at home, and I can also play the drums." },
+      { "speaker": "Linh", "gender": "female", "text": "Wow, you're very talented! Can I try your guitar after class?" },
+      { "speaker": "Minh", "gender": "male", "text": "Of course you can! Wait – do you like dancing?" },
+      { "speaker": "Linh", "gender": "female", "text": "Hmm, not really. I hate dancing in front of people." },
+      { "speaker": "Minh", "gender": "male", "text": "Me too! Let's join the Sports Club together on Tuesday!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph about your abilities, sports, and hobbies. Mention at least two things you can do, two things you can't do, and what you love or hate doing.",
+    "promptVi": "Viết một đoạn văn ngắn về khả năng, thể thao và sở thích của bạn. Nêu ít nhất hai việc bạn có thể làm, hai việc bạn không thể làm và điều bạn thích hoặc ghét làm.",
+    "minWords": 40,
+    "checklist": [
+      "Nêu ít nhất 2 khả năng bạn làm được với 'can'",
+      "Nêu ít nhất 2 việc bạn không làm được với 'can't'",
+      "Dùng ít nhất 2 câu với 'like / love / hate + V-ing'",
+      "Sử dụng ít nhất 4 từ vựng về thể thao, kỹ năng hoặc nhạc cụ"
+    ],
+    "usefulPhrases": [
+      "I can ... very well.",
+      "I can't ... at all.",
+      "My favorite sport is ...",
+      "I love playing ...",
+      "I hate ...",
+      "Can you ...?"
+    ],
+    "sampleAnswer": "I love sports and music. I can play badminton very well, and I can ride a bike to school every day. I can also draw pictures in my free time. However, I can't swim and I can't play the piano at all. I love listening to guitar music, but I hate running in the hot weather."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Which word means 'nhạc cụ'?",
+      "options": ["instrument", "team", "match", "skill"],
+      "answer": 0,
+      "explanation": "'instrument' có nghĩa là nhạc cụ; 'team' là đội, 'match' là trận đấu, 'skill' là kỹ năng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You hit a small white birdie over a net in this sport. What sport is it?",
+      "options": ["football", "badminton", "basketball", "ski"],
+      "answer": 1,
+      "explanation": "'badminton' (cầu lông) là môn thể thao đánh cầu qua lưới."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My sister can play the ___ very well. It has black and white keys.",
+      "options": ["drum", "guitar", "piano", "violin"],
+      "answer": 2,
+      "explanation": "Đàn 'piano' (dương cầm) có các phím màu đen và trắng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Our football ___ has eleven players, and we play every Sunday.",
+      "options": ["skill", "sport", "match", "team"],
+      "answer": 3,
+      "explanation": "'team' có nghĩa là đội (đội bóng đá có 11 cầu thủ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You need snow in the mountains to do this activity.",
+      "options": ["swim", "ski", "draw", "drive"],
+      "answer": 1,
+      "explanation": "'ski' có nghĩa là trượt tuyết, cần có tuyết trên núi."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "She uses pencils to ___ pictures of animals in her notebook.",
+      "options": ["draw", "sing", "win", "jump"],
+      "answer": 0,
+      "explanation": "'draw' có nghĩa là vẽ bằng bút chì/bút mực."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My brother can ___ a bike to school every morning.",
+      "answer": "ride",
+      "accept": ["ride"],
+      "hint": "Cụm từ 'đi xe đạp' bắt đầu bằng r...",
+      "explanation": "Cụm động từ 'ride a bike' có nghĩa là đi xe đạp."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "He can play the ___ very well. (đàn ghi-ta)",
+      "answer": "guitar",
+      "accept": ["guitar"],
+      "hint": "Nhạc cụ có 6 dây, bắt đầu bằng g...",
+      "explanation": "'guitar' có nghĩa là đàn ghi-ta."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Our team plays very well, so we often ___ the match.",
+      "answer": "win",
+      "accept": ["win"],
+      "hint": "Động từ có nghĩa là 'thắng'",
+      "explanation": "'win' có nghĩa là thắng, chiến thắng trận đấu."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Lan plays tennis very ___. Everyone likes watching her.",
+      "answer": "well",
+      "accept": ["well"],
+      "hint": "Trạng từ có nghĩa là 'giỏi, tốt'",
+      "explanation": "Ta dùng trạng từ 'well' (giỏi, tốt) để bổ nghĩa cho động từ 'plays'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She ___ play the violin very well.",
+      "options": ["cans", "can", "can to", "is can"],
+      "answer": 1,
+      "explanation": "'can' không thêm '-s' với chủ ngữ 'she' và không đi với 'to'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ you speak English?",
+      "options": ["Do can", "Are", "Can", "Does"],
+      "answer": 2,
+      "explanation": "Đặt câu hỏi về khả năng bằng cách đảo 'Can' lên đầu câu: 'Can you...?'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Can Minh drive a car? – No, ___.",
+      "options": ["he doesn't", "he isn't", "he can", "he can't"],
+      "answer": 3,
+      "explanation": "Câu trả lời ngắn phủ định cho câu hỏi 'Can Minh...?' là 'No, he can't.'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I love ___ in the sea in summer.",
+      "options": ["swimming", "swim", "swiming", "swims"],
+      "answer": 0,
+      "explanation": "Sau 'love' dùng V-ing; 'swim' gấp đôi phụ âm 'm' thành 'swimming'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My brother hates ___ up early on Sundays.",
+      "options": ["get", "getting", "gets", "geting"],
+      "answer": 1,
+      "explanation": "Sau 'hate' dùng V-ing; 'get' gấp đôi chữ 't' thành 'getting'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "They can't ___ football today because the park is closed.",
+      "options": ["playing", "to play", "play", "plays"],
+      "answer": 2,
+      "explanation": "Sau 'can't' luôn dùng động từ nguyên mẫu không 'to': 'play'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ I open the window, please? It is very hot in here.",
+      "options": ["Am", "Do", "Does", "Can"],
+      "answer": 3,
+      "explanation": "Dùng 'Can I...?' để xin phép làm một việc gì đó."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She likes ___ at parties with her friends.",
+      "options": ["dancing", "dance", "danceing", "dances"],
+      "answer": 0,
+      "explanation": "Sau 'likes' dùng V-ing; 'dance' tận cùng bằng 'e' nên bỏ 'e' thêm '-ing' thành 'dancing'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "My father ___ (can / not) sing, so he never goes to karaoke.",
+      "answer": "can't",
+      "accept": ["can't", "cannot"],
+      "hint": "Dạng phủ định của can",
+      "explanation": "Dạng phủ định của 'can' là 'can't' hoặc 'cannot'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Tom loves ___ (run) in the park every morning.",
+      "answer": "running",
+      "accept": ["running"],
+      "hint": "Thêm -ing vào 'run' (chú ý gấp đôi phụ âm cuối)",
+      "explanation": "Sau 'loves' dùng V-ing; 'run' gấp đôi chữ 'n' thành 'running'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ your sister play the piano? – Yes, she can.",
+      "answer": "Can",
+      "accept": ["Can"],
+      "hint": "Động từ khuyết thiếu hỏi về khả năng",
+      "explanation": "Dùng 'Can' ở đầu câu để hỏi về khả năng."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "We like ___ (play) badminton after school.",
+      "answer": "playing",
+      "accept": ["playing"],
+      "hint": "Dạng V-ing của 'play'",
+      "explanation": "Sau 'like' dùng động từ thêm '-ing': 'playing'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "When does the writer's father play a football match?",
+      "options": ["Every Sunday evening", "Every Saturday morning", "Every Friday afternoon", "Every Monday morning"],
+      "answer": 1,
+      "explanation": "Đoạn 1 nói: 'Every Saturday morning, he plays a football match with his local team.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What can the writer's mother do?",
+      "options": ["Play tennis and swim", "Play the guitar and sing", "Paint pictures and play the piano", "Drive a car and ski"],
+      "answer": 2,
+      "explanation": "Đoạn 2 nói: 'she can paint beautiful pictures and play the piano.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How old is Nam?",
+      "options": ["Ten", "Eleven", "Thirteen", "Twelve"],
+      "answer": 3,
+      "explanation": "Đoạn 2 nói: 'My younger brother, Nam, is twelve years old.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why does Nam want a violin?",
+      "options": ["Because he loves learning new musical instruments", "Because his mother plays the violin", "Because his school team needs one", "Because he hates the guitar"],
+      "answer": 0,
+      "explanation": "Đoạn 2 nói: 'He wants a violin, too, because he loves learning new musical instruments.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why can't the writer ski?",
+      "options": ["Because he hates winter", "Because there is no snow in his town", "Because he is too young", "Because he has no time"],
+      "answer": 1,
+      "explanation": "Đoạn 3 nói: 'I can't ski because there is no snow in my town'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer's father can sing very well.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 1 nói: 'he hates dancing and he can't sing at all.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer's mother hates running.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 2 nói: 'She can't play any sports, and she hates running'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer can play badminton and basketball after school.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 3 nói: 'I can play badminton and basketball with my friends after school.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Which two new clubs are at school this term?",
+      "options": ["Art Club and Sports Club", "English Club and Music Club", "Sports Club and Music Club", "Dance Club and Swimming Club"],
+      "answer": 2,
+      "explanation": "Linh nói: 'There are two new clubs at school this term: the Sports Club and the Music Club.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why can't Minh play basketball?",
+      "options": ["He hates sports", "He doesn't have time", "He doesn't have a ball", "He is not very tall and can't jump high"],
+      "answer": 3,
+      "explanation": "Minh nói: 'I'm not very tall, and I can't jump high.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "When does the swimming team practice?",
+      "options": ["On Tuesdays and Thursdays", "On Mondays and Wednesdays", "On Saturdays and Sundays", "Every day after school"],
+      "answer": 0,
+      "explanation": "Linh nói: 'They practice on Tuesdays and Thursdays.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What musical instruments can Minh play?",
+      "options": ["The piano and the violin", "The guitar and the drums", "The piano and the guitar", "Only the drums"],
+      "answer": 1,
+      "explanation": "Minh nói: 'I have a guitar at home, and I can also play the drums.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Both Linh and Minh love dancing in front of people.",
+      "answer": false,
+      "explanation": "Sai. Linh nói 'I hate dancing in front of people' và Minh đồng tình 'Me too!'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I can swim and run fast.",
+      "explanation": "Nghe và chép lại câu nói về khả năng với 'can': 'I can swim and run fast.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Can you play the guitar?",
+      "explanation": "Nghe và chép lại câu hỏi về nhạc cụ với 'Can you play the...?'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I love playing badminton and basketball.",
+      "explanation": "Nghe và chép lại câu diễn đạt sở thích với 'love + V-ing'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy có thể chơi đàn piano rất giỏi.",
+      "words": ["play", "well.", "She", "piano", "can", "very", "the"],
+      "answer": "She can play the piano very well.",
+      "explanation": "Cấu trúc: Chủ ngữ + can + play the + nhạc cụ + very well."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn có biết đi xe đạp không?",
+      "words": ["a", "you", "bike?", "Can", "ride"],
+      "answer": "Can you ride a bike?",
+      "explanation": "Câu hỏi với Can: Can + chủ ngữ + động từ nguyên mẫu?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi thích bơi vào mùa hè.",
+      "words": ["in", "swimming", "summer.", "I", "the", "love"],
+      "answer": "I love swimming in the summer.",
+      "explanation": "Sau 'love' dùng động từ thêm '-ing': 'love swimming'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh trai tôi không biết lái ô tô.",
+      "words": ["drive", "My", "car.", "can't", "brother", "a"],
+      "answer": "My brother can't drive a car.",
+      "explanation": "Cấu trúc phủ định: Chủ ngữ + can't + động từ nguyên mẫu."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi có thể chơi bóng đá, nhưng tôi không thể bơi.",
+      "answer": "I can play football, but I can't swim.",
+      "accept": [
+        "I can play football, but I can't swim.",
+        "I can play football, but I cannot swim.",
+        "I can play soccer, but I can't swim.",
+        "I can play soccer, but I cannot swim."
+      ],
+      "explanation": "Dùng 'can' cho khả năng và 'can't / cannot' cho điều không làm được, nối bằng 'but'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi mở cửa sổ được không?",
+      "answer": "Can I open the window?",
+      "accept": [
+        "Can I open the window?",
+        "Can I open the window, please?"
+      ],
+      "explanation": "Dùng 'Can I + V...?' để xin phép làm điều gì đó."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy ghét chạy bộ.",
+      "answer": "She hates running.",
+      "accept": [
+        "She hates running.",
+        "She hates jogging."
+      ],
+      "explanation": "Chủ ngữ ngôi thứ ba số ít 'She' nên chia 'hates', sau đó dùng V-ing 'running'."
+    }
+  ]
+}

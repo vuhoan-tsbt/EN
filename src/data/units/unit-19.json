@@ -1,0 +1,721 @@
+{
+  "id": 19,
+  "level": "A2",
+  "title": "Films and music",
+  "titleVi": "Phim ảnh & âm nhạc",
+  "objectives": [
+    "Gọi tên các thể loại phim ảnh, âm nhạc và hoạt động giải trí phổ biến",
+    "Phân biệt và sử dụng đúng tính từ đuôi -ed và -ing để nêu cảm xúc, nhận xét",
+    "Sử dụng trạng từ chỉ cách thức (adverbs of manner) để miêu tả hành động",
+    "Dùng cấu trúc too và enough để đưa ra ý kiến và đánh giá phim, buổi hòa nhạc"
+  ],
+  "vocabulary": [
+    {
+      "word": "comedy",
+      "ipa": "/ˈkɒmədi/",
+      "pos": "noun",
+      "meaning": "phim hài",
+      "example": "We watched a funny comedy on Saturday night.",
+      "exampleVi": "Chúng tôi đã xem một bộ phim hài vui nhộn vào tối thứ Bảy."
+    },
+    {
+      "word": "action film",
+      "ipa": "/ˈækʃn fɪlm/",
+      "pos": "noun",
+      "meaning": "phim hành động",
+      "example": "My brother loves fast and exciting action films.",
+      "exampleVi": "Anh trai tôi rất thích những bộ phim hành động nhanh và gay cấn."
+    },
+    {
+      "word": "horror film",
+      "ipa": "/ˈhɒrə fɪlm/",
+      "pos": "noun",
+      "meaning": "phim kinh dị",
+      "example": "I never watch horror films alone because they are too frightening.",
+      "exampleVi": "Tôi không bao giờ xem phim kinh dị một mình vì chúng quá đáng sợ."
+    },
+    {
+      "word": "cartoon",
+      "ipa": "/kɑːˈtuːn/",
+      "pos": "noun",
+      "meaning": "phim hoạt hình",
+      "example": "Children and adults both enjoy that colourful cartoon.",
+      "exampleVi": "Cả trẻ em lẫn người lớn đều thích bộ phim hoạt hình đầy màu sắc đó."
+    },
+    {
+      "word": "documentary",
+      "ipa": "/ˌdɒkjuˈmentri/",
+      "pos": "noun",
+      "meaning": "phim tài liệu",
+      "example": "Last night I saw an interesting documentary about wild animals.",
+      "exampleVi": "Tối qua tôi đã xem một bộ phim tài liệu thú vị về động vật hoang dã."
+    },
+    {
+      "word": "science fiction",
+      "ipa": "/ˌsaɪəns ˈfɪkʃn/",
+      "pos": "noun",
+      "meaning": "khoa học viễn tưởng",
+      "example": "This science fiction film takes place on Mars in the year 2100.",
+      "exampleVi": "Bộ phim khoa học viễn tưởng này lấy bối cảnh trên sao Hỏa vào năm 2100."
+    },
+    {
+      "word": "actor",
+      "ipa": "/ˈæktə/",
+      "pos": "noun",
+      "meaning": "diễn viên",
+      "example": "The main actor played his role very well.",
+      "exampleVi": "Nam diễn viên chính đã đóng vai của anh ấy rất tốt."
+    },
+    {
+      "word": "director",
+      "ipa": "/daɪˈrektə/",
+      "pos": "noun",
+      "meaning": "đạo diễn",
+      "example": "That Vietnamese director won an international prize last year.",
+      "exampleVi": "Vị đạo diễn người Việt Nam đó đã giành một giải thưởng quốc tế vào năm ngoái."
+    },
+    {
+      "word": "character",
+      "ipa": "/ˈkærəktə/",
+      "pos": "noun",
+      "meaning": "nhân vật",
+      "example": "My favourite character in the film is a clever young detective.",
+      "exampleVi": "Nhân vật yêu thích của tôi trong phim là một thám tử trẻ thông minh."
+    },
+    {
+      "word": "cinema",
+      "ipa": "/ˈsɪnəmə/",
+      "pos": "noun",
+      "meaning": "rạp chiếu phim",
+      "example": "Let's go to the cinema this evening to see the new film.",
+      "exampleVi": "Tối nay chúng ta đi rạp chiếu phim để xem bộ phim mới nhé."
+    },
+    {
+      "word": "screen",
+      "ipa": "/skriːn/",
+      "pos": "noun",
+      "meaning": "màn ảnh, màn hình",
+      "example": "Our seats were too close to the big screen.",
+      "exampleVi": "Ghế của chúng tôi quá gần màn ảnh lớn."
+    },
+    {
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "pos": "noun",
+      "meaning": "vé",
+      "example": "I bought two concert tickets online yesterday.",
+      "exampleVi": "Hôm qua tôi đã mua hai vé hòa nhạc trực tuyến."
+    },
+    {
+      "word": "concert",
+      "ipa": "/ˈkɒnsət/",
+      "pos": "noun",
+      "meaning": "buổi hòa nhạc",
+      "example": "Have you ever been to an outdoor rock concert?",
+      "exampleVi": "Bạn đã bao giờ đi xem một buổi hòa nhạc rock ngoài trời chưa?"
+    },
+    {
+      "word": "band",
+      "ipa": "/bænd/",
+      "pos": "noun",
+      "meaning": "ban nhạc",
+      "example": "A local band played live music at the festival.",
+      "exampleVi": "Một ban nhạc địa phương đã chơi nhạc sống tại lễ hội."
+    },
+    {
+      "word": "singer",
+      "ipa": "/ˈsɪŋə/",
+      "pos": "noun",
+      "meaning": "ca sĩ",
+      "example": "The singer has a warm voice and sings beautifully.",
+      "exampleVi": "Ca sĩ đó có giọng hát ấm áp và hát rất hay."
+    },
+    {
+      "word": "stage",
+      "ipa": "/steɪdʒ/",
+      "pos": "noun",
+      "meaning": "sân khấu",
+      "example": "Everyone cheered loudly when the band walked onto the stage.",
+      "exampleVi": "Mọi người reo hò thật to khi ban nhạc bước lên sân khấu."
+    },
+    {
+      "word": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "pos": "noun",
+      "meaning": "khán giả",
+      "example": "The audience clapped happily at the end of the show.",
+      "exampleVi": "Khán giả vỗ tay vui vẻ vào cuối buổi diễn."
+    },
+    {
+      "word": "album",
+      "ipa": "/ˈælbəm/",
+      "pos": "noun",
+      "meaning": "album nhạc",
+      "example": "Her new album has twelve songs about love and travel.",
+      "exampleVi": "Album mới của cô ấy có mười hai bài hát về tình yêu và du lịch."
+    },
+    {
+      "word": "pop music",
+      "ipa": "/ˈpɒp mjuːzɪk/",
+      "pos": "noun",
+      "meaning": "nhạc pop",
+      "example": "Most teenagers in my class listen to pop music every day.",
+      "exampleVi": "Hầu hết thanh thiếu niên trong lớp tôi nghe nhạc pop mỗi ngày."
+    },
+    {
+      "word": "classical music",
+      "ipa": "/ˈklæsɪkl mjuːzɪk/",
+      "pos": "noun",
+      "meaning": "nhạc cổ điển",
+      "example": "I often play classical music quietly while I study.",
+      "exampleVi": "Tôi thường mở nhạc cổ điển nho nhỏ trong khi học bài."
+    },
+    {
+      "word": "perform",
+      "ipa": "/pəˈfɔːm/",
+      "pos": "verb",
+      "meaning": "biểu diễn",
+      "example": "The famous group will perform in Ho Chi Minh City next month.",
+      "exampleVi": "Nhóm nhạc nổi tiếng sẽ biểu diễn tại Thành phố Hồ Chí Minh vào tháng tới."
+    },
+    {
+      "word": "review",
+      "ipa": "/rɪˈvjuː/",
+      "pos": "noun",
+      "meaning": "bài đánh giá, nhận xét",
+      "example": "I always read a few film reviews before I buy a ticket.",
+      "exampleVi": "Tôi luôn đọc vài bài đánh giá phim trước khi mua vé."
+    },
+    {
+      "word": "exciting",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "pos": "adjective",
+      "meaning": "thú vị, hào hứng",
+      "example": "The final scene of the action film was really exciting.",
+      "exampleVi": "Cảnh cuối của bộ phim hành động thực sự rất gay cấn."
+    },
+    {
+      "word": "boring",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "pos": "adjective",
+      "meaning": "nhàm chán",
+      "example": "The story was too slow and boring, so I fell asleep.",
+      "exampleVi": "Câu chuyện quá chậm và nhàm chán nên tôi đã ngủ quên."
+    },
+    {
+      "word": "frightening",
+      "ipa": "/ˈfraɪtnɪŋ/",
+      "pos": "adjective",
+      "meaning": "đáng sợ",
+      "example": "The dark house in the horror film looked very frightening.",
+      "exampleVi": "Ngôi nhà tối tăm trong phim kinh dị trông rất đáng sợ."
+    },
+    {
+      "word": "surprised",
+      "ipa": "/səˈpraɪzd/",
+      "pos": "adjective",
+      "meaning": "ngạc nhiên",
+      "example": "We were surprised by the unexpected ending of the film.",
+      "exampleVi": "Chúng tôi rất ngạc nhiên trước cái kết bất ngờ của bộ phim."
+    },
+    {
+      "word": "disappointed",
+      "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+      "pos": "adjective",
+      "meaning": "thất vọng",
+      "example": "He felt disappointed because the concert was too short.",
+      "exampleVi": "Anh ấy cảm thấy thất vọng vì buổi hòa nhạc quá ngắn."
+    },
+    {
+      "word": "loudly",
+      "ipa": "/ˈlaʊdli/",
+      "pos": "adverb",
+      "meaning": "to tiếng, ầm ĩ",
+      "example": "Please don't talk loudly inside the cinema.",
+      "exampleVi": "Làm ơn đừng nói chuyện to tiếng trong rạp chiếu phim."
+    }
+  ],
+  "grammar": {
+    "title": "Tính từ -ed / -ing, Trạng từ chỉ cách thức, và Too / Enough",
+    "intro": "Khi nhận xét về phim ảnh, âm nhạc hay một buổi biểu diễn, chúng ta cần miêu tả cảm xúc của mình, cách nghệ sĩ biểu diễn và mức độ vừa đủ hay quá mức. Ba điểm ngữ pháp trong bài này sẽ giúp bạn đưa ra nhận xét tự nhiên và chính xác bằng tiếng Anh.",
+    "sections": [
+      {
+        "heading": "1. Tính từ đuôi -ed và -ing (bored vs boring)",
+        "explanation": "Tính từ đuôi -ing dùng để miêu tả bản chất của sự vật, bộ phim, bản nhạc hoặc con người (thứ gây ra cảm xúc). Tính từ đuôi -ed dùng để miêu tả cảm xúc bên trong của con người (người bị tác động).",
+        "table": [
+          ["Đuôi -ing (Gây ra cảm giác)", "Đuôi -ed (Cảm nhận của người)", "Nghĩa tiếng Việt"],
+          ["boring", "bored", "nhàm chán / cảm thấy chán"],
+          ["exciting", "excited", "thú vị, gay cấn / hào hứng"],
+          ["interesting", "interested", "thú vị / có hứng thú"],
+          ["frightening", "frightened", "đáng sợ / sợ hãi"],
+          ["surprising", "surprised", "gây ngạc nhiên / ngạc nhiên"],
+          ["disappointing", "disappointed", "gây thất vọng / cảm thấy thất vọng"]
+        ],
+        "examples": [
+          { "en": "The film was really boring, so I felt bored.", "vi": "Bộ phim thực sự nhàm chán, nên tôi cảm thấy chán." },
+          { "en": "We are excited about the rock concert tonight.", "vi": "Chúng tôi rất hào hứng về buổi hòa nhạc rock tối nay." },
+          { "en": "That horror film was too frightening for my little sister.", "vi": "Bộ phim kinh dị đó quá đáng sợ đối với em gái tôi." },
+          { "en": "She was disappointed because the tickets were sold out.", "vi": "Cô ấy thất vọng vì vé đã bán hết." }
+        ]
+      },
+      {
+        "heading": "2. Trạng từ chỉ cách thức (Adverbs of manner)",
+        "explanation": "Trạng từ chỉ cách thức cho biết một hành động được thực hiện NHƯ THẾ NÀO và thường đứng sau động từ (hoặc sau tân ngữ). Đa số trạng từ được tạo bằng cách thêm -ly vào tính từ, nhưng có một số dạng bất quy tắc cần nhớ.",
+        "table": [
+          ["Quy tắc", "Tính từ", "Trạng từ"],
+          ["Thông thường (+ ly)", "quick / loud / slow / beautiful", "quickly / loudly / slowly / beautifully"],
+          ["Tận cùng bằng -y (đổi y → ily)", "happy / easy / angry", "happily / easily / angrily"],
+          ["Bất quy tắc", "good / fast / hard / late", "well / fast / hard / late"]
+        ],
+        "examples": [
+          { "en": "The singer sang beautifully on stage.", "vi": "Ca sĩ đã hát rất hay trên sân khấu." },
+          { "en": "The audience laughed loudly during the comedy.", "vi": "Khán giả đã cười rất to trong suốt bộ phim hài." },
+          { "en": "He played the guitar very well.", "vi": "Anh ấy chơi đàn guitar rất giỏi." },
+          { "en": "They worked hard to finish the film on time.", "vi": "Họ đã làm việc chăm chỉ để hoàn thành bộ phim đúng hạn." }
+        ]
+      },
+      {
+        "heading": "3. Cấu trúc too và enough",
+        "explanation": "Dùng 'too + tính từ/trạng từ' để nói điều gì đó QUÁ mức (mang nghĩa tiêu cực). Dùng 'tính từ/trạng từ + enough' hoặc 'enough + danh từ' để nói điều gì đó ĐỦ (hoặc 'not ... enough' = chưa đủ). Có thể thêm 'to + V' ở phía sau.",
+        "table": [
+          ["Cấu trúc", "Ý nghĩa", "Ví dụ"],
+          ["too + adj / adv (+ to V)", "quá ... (để làm gì)", "The music is too loud. / It's too late to go out."],
+          ["adj / adv + enough (+ to V)", "đủ ... (để làm gì)", "He is old enough to watch this film."],
+          ["not + adj / adv + enough", "chưa đủ ...", "The screen wasn't big enough."],
+          ["enough + danh từ", "đủ (cái gì)", "We don't have enough money for VIP tickets."]
+        ],
+        "examples": [
+          { "en": "The cinema tickets were too expensive for us.", "vi": "Vé xem phim quá đắt đối với chúng tôi." },
+          { "en": "My brother isn't old enough to see that horror film.", "vi": "Em trai tôi chưa đủ tuổi để xem bộ phim kinh dị đó." },
+          { "en": "Do we have enough time to buy popcorn before the film?", "vi": "Chúng ta có đủ thời gian để mua bỏng ngô trước khi phim chiếu không?" },
+          { "en": "The actor spoke clearly enough for everyone to understand.", "vi": "Diễn viên nói đủ rõ ràng để mọi người đều hiểu." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay nhầm -ed và -ing khi nói về bản thân: ❌ I am boring (Tôi là người nhàm chán) → ✅ I am bored (Tôi đang cảm thấy chán).",
+      "Đừng thêm -ly vào các trạng từ bất quy tắc: ❌ He sings goodly / fastly → ✅ He sings well / fast.",
+      "Chú ý vị trí của 'enough': đứng SAU tính từ (big enough), nhưng đứng TRƯỚC danh từ (enough money). ❌ enough big / money enough → ✅ big enough / enough money.",
+      "Phân biệt 'very' và 'too': 'very loud' chỉ là rất to, còn 'too loud' là quá to đến mức gây khó chịu hoặc không thể chịu nổi."
+    ]
+  },
+  "reading": {
+    "title": "A Night at the Outdoor Film Festival",
+    "text": "Last Friday, my friends and I went to an outdoor film festival in the city park. We were very excited because the organisers planned to show two films on a huge screen under the stars. Before the first film started, a young local band performed on a small stage. The singer had a lovely voice and sang pop music beautifully, so the audience clapped loudly after every song.\n\nThe first film was a new comedy about a family on holiday. The main actor played his character really well, and everyone laughed happily from beginning to end. It was light, funny, and interesting enough for both adults and children. During the short break, we wanted to buy some snacks, but the queue was too long and we didn't have enough time before the second film.\n\nThe second film was a science fiction story. I expected an exciting adventure, so I was quite disappointed. The plot moved too slowly, and the dialogue wasn't clear enough to follow easily. After an hour, my friend Minh looked bored and almost fell asleep. However, we still enjoyed the evening. In my review online, I gave the festival four out of five stars. Next year, I will definitely bring my own snacks and a warm jacket!",
+    "translation": "Thứ Sáu tuần trước, tôi và các bạn đã đi dự một liên hoan phim ngoài trời ở công viên thành phố. Chúng tôi rất hào hứng vì ban tổ chức dự định chiếu hai bộ phim trên một màn ảnh khổng lồ dưới bầu trời sao. Trước khi bộ phim đầu tiên bắt đầu, một ban nhạc trẻ địa phương đã biểu diễn trên một sân khấu nhỏ. Ca sĩ có giọng hát ngọt ngào và hát nhạc pop rất hay, nên khán giả vỗ tay thật to sau mỗi bài hát.\n\nBộ phim đầu tiên là một bộ phim hài mới về một gia đình đi nghỉ mát. Nam diễn viên chính đóng nhân vật của anh ấy rất tốt, và mọi người cười vui vẻ từ đầu đến cuối. Phim nhẹ nhàng, hài hước và đủ thú vị cho cả người lớn lẫn trẻ em. Trong giờ giải lao ngắn, chúng tôi muốn mua chút đồ ăn vặt, nhưng hàng chờ quá dài và chúng tôi không có đủ thời gian trước bộ phim thứ hai.\n\nBộ phim thứ hai là một câu chuyện khoa học viễn tưởng. Tôi đã mong đợi một cuộc phiêu lưu gay cấn, nên tôi khá thất vọng. Cốt truyện diễn ra quá chậm, và lời thoại không đủ rõ ràng để dễ dàng theo dõi. Sau một tiếng, bạn tôi là Minh trông rất chán và suýt ngủ quên. Tuy nhiên, chúng tôi vẫn tận hưởng buổi tối đó. Trong bài đánh giá trực tuyến của mình, tôi đã chấm liên hoan phim bốn trên năm sao. Năm sau, tôi chắc chắn sẽ tự mang đồ ăn vặt và một chiếc áo khoác ấm!"
+  },
+  "listening": {
+    "title": "Choosing a Film or a Concert",
+    "context": "Linh và David đang bàn kế hoạch giải trí cho tối thứ Bảy.",
+    "lines": [
+      { "speaker": "David", "gender": "male", "text": "Hey Linh, are you free on Saturday evening? Do you want to go to the cinema?" },
+      { "speaker": "Linh", "gender": "female", "text": "Sure! What films are on at the moment?" },
+      { "speaker": "David", "gender": "male", "text": "There is a new horror film called Dark House. People say it's really frightening." },
+      { "speaker": "Linh", "gender": "female", "text": "Oh no, I hate horror films! I get frightened too easily and then I can't sleep." },
+      { "speaker": "David", "gender": "male", "text": "Fair enough! What about the new action film? The reviews online are amazing." },
+      { "speaker": "Linh", "gender": "female", "text": "I read those reviews too, and I love the director. Let's check the ticket prices." },
+      { "speaker": "David", "gender": "male", "text": "Wait—before we book, did you hear about the jazz concert at the Youth Theatre?" },
+      { "speaker": "Linh", "gender": "female", "text": "Really? Who is performing?" },
+      { "speaker": "David", "gender": "male", "text": "A famous band from Hanoi. My sister saw them last month and said they played brilliantly." },
+      { "speaker": "Linh", "gender": "female", "text": "That sounds exciting! How much are the concert tickets?" },
+      { "speaker": "David", "gender": "male", "text": "Let me look on my phone... Oh, they are 600,000 dong each." },
+      { "speaker": "Linh", "gender": "female", "text": "Hmm, that's too expensive for me this month. I don't have enough money right now." },
+      { "speaker": "David", "gender": "male", "text": "No problem! The cinema tickets are much cheaper. Let's watch the action film at 7:30." },
+      { "speaker": "Linh", "gender": "female", "text": "Great idea! Let's arrive early so we can sit far enough from the screen." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short review (70–90 words) of a film you watched or a concert you went to recently. Describe what kind of film or music it was, how the actors or musicians performed, and give your opinion using -ed/-ing adjectives and too/enough.",
+    "promptVi": "Viết một bài đánh giá ngắn (70–90 từ) về một bộ phim bạn mới xem hoặc một buổi hòa nhạc bạn mới tham dự gần đây. Miêu tả thể loại phim/nhạc, diễn viên hoặc nghệ sĩ biểu diễn thế nào, và nêu ý kiến của bạn bằng tính từ -ed/-ing cùng cấu trúc too/enough.",
+    "minWords": 70,
+    "checklist": [
+      "Nêu tên và thể loại bộ phim hoặc buổi hòa nhạc, bạn xem khi nào và ở đâu",
+      "Dùng ít nhất 2 tính từ đuôi -ed / -ing (ví dụ: exciting, disappointed, surprised)",
+      "Dùng ít nhất 1 trạng từ chỉ cách thức (ví dụ: well, beautifully, loudly)",
+      "Dùng ít nhất 1 cấu trúc với too hoặc enough để nêu nhận xét"
+    ],
+    "usefulPhrases": [
+      "Last weekend I watched ...",
+      "It is a comedy / an action film / a pop concert.",
+      "The main actor / singer performed really well.",
+      "I was really excited / surprised / disappointed because ...",
+      "The story was interesting enough to ...",
+      "However, it was a bit too long / loud."
+    ],
+    "sampleAnswer": "Last weekend I went to the cinema with my sister to watch a new cartoon called Sky Island. Before the film started, I wasn't very interested because I usually prefer action films. However, I was really surprised! The characters were funny, and the voice actors spoke clearly and naturally. The music in the film was also exciting and matched every scene well. The film was interesting enough for adults, not just children. My only problem was that the sound in the cinema was a bit too loud. Overall, I loved it and give it five stars."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A film that makes people laugh is a ___.",
+      "options": ["horror film", "comedy", "documentary", "science fiction"],
+      "answer": 1,
+      "explanation": "'Comedy' là phim hài, bộ phim khiến người xem bật cười."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The person who tells the actors what to do in a film is the ___.",
+      "options": ["director", "singer", "audience", "character"],
+      "answer": 0,
+      "explanation": "'Director' là đạo diễn – người chỉ đạo diễn viên khi làm phim."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Before you go to a concert, you should buy a ___ online.",
+      "options": ["stage", "screen", "ticket", "review"],
+      "answer": 2,
+      "explanation": "'Ticket' nghĩa là vé (vé hòa nhạc, vé xem phim)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I love watching ___ because I can learn real facts about nature and history.",
+      "options": ["cartoons", "horror films", "action films", "documentaries"],
+      "answer": 3,
+      "explanation": "'Documentary' là phim tài liệu, cung cấp kiến thức thực tế về tự nhiên và lịch sử."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Hundreds of people sat in the hall. The ___ clapped for five minutes after the show.",
+      "options": ["band", "audience", "album", "cinema"],
+      "answer": 1,
+      "explanation": "'Audience' là khán giả xem chương trình hoặc buổi biểu diễn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My favourite singer just released a new ___ with ten wonderful songs.",
+      "options": ["album", "screen", "ticket", "character"],
+      "answer": 0,
+      "explanation": "'Album' là album nhạc gồm nhiều bài hát."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The band walked onto the ___ and started playing their first song.",
+      "answer": "stage",
+      "accept": ["stage"],
+      "hint": "Nơi ca sĩ, ban nhạc đứng biểu diễn (5 chữ cái)",
+      "explanation": "'Stage' nghĩa là sân khấu."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Always read a film ___ before you spend money at the cinema.",
+      "answer": "review",
+      "accept": ["review"],
+      "hint": "Bài đánh giá, nhận xét (6 chữ cái)",
+      "explanation": "'Review' nghĩa là bài đánh giá, nhận xét."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The famous pop group will ___ in Da Nang next summer.",
+      "answer": "perform",
+      "accept": ["perform"],
+      "hint": "Động từ: biểu diễn (7 chữ cái)",
+      "explanation": "'Perform' nghĩa là biểu diễn trước khán giả."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My grandmother relaxes by listening to ___ music like Mozart and Beethoven.",
+      "answer": "classical",
+      "accept": ["classical"],
+      "hint": "Nhạc cổ điển",
+      "explanation": "'Classical music' là nhạc cổ điển (như nhạc của Mozart, Beethoven)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "That horror film was really ___. I couldn't sleep all night!",
+      "options": ["frightened", "frightening", "frighten", "frighteningly"],
+      "answer": 1,
+      "explanation": "Miêu tả tính chất của bộ phim (gây ra sự sợ hãi) nên dùng tính từ đuôi -ing: 'frightening'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We were very ___ when the singer cancelled the concert.",
+      "options": ["disappointing", "disappoint", "disappointed", "disappointment"],
+      "answer": 2,
+      "explanation": "Miêu tả cảm xúc của con người ('we') nên dùng tính từ đuôi -ed: 'disappointed'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The young pianist played ___ at the school concert.",
+      "options": ["beautiful", "beauty", "more beautiful", "beautifully"],
+      "answer": 3,
+      "explanation": "Cần một trạng từ chỉ cách thức để bổ nghĩa cho động từ 'played' → 'beautifully'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The main actor speaks very ___ in this film, so I understand every word.",
+      "options": ["clearly", "clear", "clearing", "clearness"],
+      "answer": 0,
+      "explanation": "Bổ nghĩa cho động từ 'speaks' cần trạng từ 'clearly'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My brother is a great musician. He plays the guitar really ___.",
+      "options": ["good", "goodly", "well", "bestly"],
+      "answer": 2,
+      "explanation": "Trạng từ của 'good' là dạng bất quy tắc 'well' (không có 'goodly')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I didn't buy the concert ticket because it was ___ expensive.",
+      "options": ["enough", "too", "many", "much"],
+      "answer": 1,
+      "explanation": "'Too + tính từ' diễn tả mức độ quá mức (quá đắt để mua)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Our living room isn't ___ for a huge cinema screen.",
+      "options": ["enough big", "too big", "big enough", "enough bigger"],
+      "answer": 2,
+      "explanation": "'Enough' đứng SAU tính từ: 'big enough'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I'm really ___ (excite) about the new science fiction film next week.",
+      "answer": "excited",
+      "accept": ["excited"],
+      "hint": "Cảm xúc của người dùng -ed hay -ing?",
+      "explanation": "Nói về cảm xúc hào hứng của 'I' nên dùng tính từ đuôi -ed: 'excited'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The documentary was so ___ (bore) that I turned off the TV.",
+      "answer": "boring",
+      "accept": ["boring"],
+      "hint": "Miêu tả tính chất của bộ phim tài liệu",
+      "explanation": "Miêu tả bộ phim tài liệu gây chán nên dùng tính từ đuôi -ing: 'boring'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The children laughed ___ (happy) while watching the cartoon.",
+      "answer": "happily",
+      "accept": ["happily"],
+      "hint": "Tính từ tận cùng bằng -y đổi thành -ily",
+      "explanation": "Trạng từ của 'happy' là 'happily' (đổi y thành i rồi thêm ly)."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Do we have ___ (enough / chairs) for all the guests?",
+      "answer": "enough chairs",
+      "accept": ["enough chairs"],
+      "hint": "enough đứng trước hay sau danh từ?",
+      "explanation": "'Enough' đứng TRƯỚC danh từ: 'enough chairs'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The music at the club was ___ (too / loud) for me to hear my friends.",
+      "answer": "too loud",
+      "accept": ["too loud"],
+      "hint": "Cấu trúc too + tính từ",
+      "explanation": "Dùng 'too + tính từ' ('too loud') để diễn tả âm nhạc quá to đến mức không nghe thấy bạn bè."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where did the outdoor film festival take place?",
+      "options": ["At a local cinema", "In the city park", "At the Youth Theatre", "On a beach"],
+      "answer": 1,
+      "explanation": "Đoạn 1 nêu rõ: 'went to an outdoor film festival in the city park'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What happened before the first film started?",
+      "options": ["The director gave a speech.", "A local band performed pop music.", "The audience bought snacks.", "A cartoon was shown on the screen."],
+      "answer": 1,
+      "explanation": "Đoạn 1: 'Before the first film started, a young local band performed on a small stage. The singer... sang pop music beautifully'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why didn't the writer and friends buy snacks during the break?",
+      "options": ["The snacks were too expensive.", "They weren't hungry.", "The queue was too long and they didn't have enough time.", "The snack shop was already closed."],
+      "answer": 2,
+      "explanation": "Đoạn 2: 'the queue was too long and we didn't have enough time before the second film'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What kind of film was the second film?",
+      "options": ["A comedy", "A horror film", "A documentary", "A science fiction film"],
+      "answer": 3,
+      "explanation": "Đoạn 3: 'The second film was a science fiction story.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How many stars did the writer give the festival in the online review?",
+      "options": ["Four out of five", "Five out of five", "Three out of five", "Two out of five"],
+      "answer": 0,
+      "explanation": "Đoạn 3: 'In my review online, I gave the festival four out of five stars.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The first film was only interesting for children.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: 'It was light, funny, and interesting enough for both adults and children.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer felt disappointed with the second film because the plot was too slow.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc viết: 'I was quite disappointed. The plot moved too slowly'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Next year, the writer plans to bring snacks and a warm jacket.",
+      "answer": true,
+      "explanation": "Đúng. Câu cuối bài: 'Next year, I will definitely bring my own snacks and a warm jacket!'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why doesn't Linh want to watch Dark House?",
+      "options": ["She already saw it last week.", "The tickets are too expensive.", "She gets frightened too easily by horror films.", "She doesn't like the main actor."],
+      "answer": 2,
+      "explanation": "Linh nói: 'I hate horror films! I get frightened too easily and then I can't sleep.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What kind of concert is happening at the Youth Theatre?",
+      "options": ["A jazz concert", "A rock concert", "A classical music concert", "A pop concert"],
+      "answer": 0,
+      "explanation": "David hỏi: 'did you hear about the jazz concert at the Youth Theatre?'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What do Linh and David decide to do in the end?",
+      "options": ["Go to the jazz concert", "Watch the action film at 7:30", "Watch the horror film", "Stay at home and listen to music"],
+      "answer": 1,
+      "explanation": "David đề nghị và Linh đồng ý: 'Let's watch the action film at 7:30.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "David's sister went to see the band from Hanoi last month.",
+      "answer": true,
+      "explanation": "Đúng. David nói: 'My sister saw them last month and said they played brilliantly.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Linh thinks the concert tickets are cheap enough for her.",
+      "answer": false,
+      "explanation": "Sai. Linh nói: 'that's too expensive for me this month. I don't have enough money right now.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "The reviews online are amazing.",
+      "explanation": "Câu trong hội thoại: 'The reviews online are amazing.' (Các bài đánh giá trên mạng rất tuyệt vời.)"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I don't have enough money right now.",
+      "explanation": "Câu trong hội thoại: 'I don't have enough money right now.' (Hiện tại tôi không có đủ tiền.)"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Let's arrive early so we can sit far enough from the screen.",
+      "explanation": "Câu cuối hội thoại: 'Let's arrive early so we can sit far enough from the screen.' (Hãy đến sớm để chúng ta có thể ngồi đủ xa màn hình.)"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bộ phim hành động đó thực sự rất thú vị.",
+      "words": ["exciting.", "action", "was", "film", "That", "really"],
+      "answer": "That action film was really exciting.",
+      "explanation": "Trật tự câu: Chủ ngữ (That action film) + động từ to be (was) + trạng từ mức độ (really) + tính từ -ing (exciting)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Ca sĩ đã hát rất hay trên sân khấu.",
+      "words": ["stage.", "beautifully", "singer", "on", "The", "sang"],
+      "answer": "The singer sang beautifully on stage.",
+      "explanation": "Trạng từ chỉ cách thức 'beautifully' đứng ngay sau động từ 'sang', trước cụm nơi chốn 'on stage'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Vé hòa nhạc quá đắt đối với tôi.",
+      "words": ["me.", "too", "were", "tickets", "concert", "for", "The", "expensive"],
+      "answer": "The concert tickets were too expensive for me.",
+      "explanation": "Cấu trúc: S + be + too + adj + for somebody."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Em trai tôi chưa đủ tuổi để xem phim kinh dị.",
+      "words": ["horror", "old", "My", "watch", "isn't", "to", "brother", "enough", "films."],
+      "answer": "My brother isn't old enough to watch horror films.",
+      "explanation": "Cấu trúc: S + isn't + adj + enough + to V."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi cảm thấy chán vì bộ phim quá dài.",
+      "answer": "I felt bored because the film was too long.",
+      "accept": [
+        "I felt bored because the film was too long.",
+        "I was bored because the film was too long.",
+        "I felt bored because the movie was too long.",
+        "I was bored because the movie was too long."
+      ],
+      "explanation": "Cảm xúc của người dùng 'bored' (-ed); 'quá dài' dùng 'too long'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Khán giả đã vỗ tay rất to sau buổi hòa nhạc.",
+      "answer": "The audience clapped very loudly after the concert.",
+      "accept": [
+        "The audience clapped very loudly after the concert.",
+        "The audience clapped loudly after the concert.",
+        "The audience applauded very loudly after the concert."
+      ],
+      "explanation": "'Khán giả' là 'the audience'; trạng từ 'loudly' bổ nghĩa cho động từ 'clapped'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Chúng tôi không có đủ thời gian để xem bộ phim tài liệu đó.",
+      "answer": "We don't have enough time to watch that documentary.",
+      "accept": [
+        "We don't have enough time to watch that documentary.",
+        "We do not have enough time to watch that documentary.",
+        "We didn't have enough time to watch that documentary.",
+        "We don't have enough time to see that documentary."
+      ],
+      "explanation": "'Enough' đứng trước danh từ 'time': 'enough time to watch...'."
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "id": 18,
+  "level": "A2",
+  "title": "Technology",
+  "titleVi": "Công nghệ & giao tiếp",
+  "objectives": [
+    "Học 28 từ vựng về thiết bị công nghệ, internet, ứng dụng và mạng xã hội",
+    "Sử dụng will / won't để đưa ra dự đoán, quyết định tức thì, lời đề nghị và lời hứa",
+    "Dùng might / might not để diễn tả khả năng có thể xảy ra trong tương lai",
+    "Phân biệt cách dùng will với be going to trong giao tiếp hằng ngày"
+  ],
+  "vocabulary": [
+    {
+      "word": "device",
+      "ipa": "/dɪˈvaɪs/",
+      "pos": "noun",
+      "meaning": "thiết bị",
+      "example": "A smartphone is the most useful device in my bag.",
+      "exampleVi": "Điện thoại thông minh là thiết bị hữu ích nhất trong túi của tôi."
+    },
+    {
+      "word": "smartphone",
+      "ipa": "/ˈsmɑːtfəʊn/",
+      "pos": "noun",
+      "meaning": "điện thoại thông minh",
+      "example": "She uses her smartphone to read news and listen to music.",
+      "exampleVi": "Cô ấy dùng điện thoại thông minh để đọc tin tức và nghe nhạc."
+    },
+    {
+      "word": "laptop",
+      "ipa": "/ˈlæptɒp/",
+      "pos": "noun",
+      "meaning": "máy tính xách tay",
+      "example": "I will bring my laptop to the café to finish my homework.",
+      "exampleVi": "Tôi sẽ mang máy tính xách tay ra quán cà phê để làm xong bài tập."
+    },
+    {
+      "word": "tablet",
+      "ipa": "/ˈtæblət/",
+      "pos": "noun",
+      "meaning": "máy tính bảng",
+      "example": "My grandfather reads e-books on his tablet every evening.",
+      "exampleVi": "Ông tôi đọc sách điện tử trên máy tính bảng mỗi tối."
+    },
+    {
+      "word": "screen",
+      "ipa": "/skriːn/",
+      "pos": "noun",
+      "meaning": "màn hình",
+      "example": "You shouldn't look at a bright screen right before bed.",
+      "exampleVi": "Bạn không nên nhìn vào màn hình sáng ngay trước khi đi ngủ."
+    },
+    {
+      "word": "keyboard",
+      "ipa": "/ˈkiːbɔːd/",
+      "pos": "noun",
+      "meaning": "bàn phím",
+      "example": "This new keyboard is very quiet when you type.",
+      "exampleVi": "Chiếc bàn phím mới này rất êm khi bạn gõ."
+    },
+    {
+      "word": "charger",
+      "ipa": "/ˈtʃɑːdʒə(r)/",
+      "pos": "noun",
+      "meaning": "cục sạc",
+      "example": "I forgot my phone charger at home today.",
+      "exampleVi": "Hôm nay tôi để quên cục sạc điện thoại ở nhà."
+    },
+    {
+      "word": "battery",
+      "ipa": "/ˈbætəri/",
+      "pos": "noun",
+      "meaning": "pin",
+      "example": "My phone battery is low, so it might turn off soon.",
+      "exampleVi": "Pin điện thoại của tôi yếu rồi, nên nó có thể sẽ tắt sớm."
+    },
+    {
+      "word": "headphones",
+      "ipa": "/ˈhedfəʊnz/",
+      "pos": "noun",
+      "meaning": "tai nghe chụp tai",
+      "example": "He always wears headphones on the bus to practise English.",
+      "exampleVi": "Anh ấy luôn đeo tai nghe trên xe buýt để luyện tiếng Anh."
+    },
+    {
+      "word": "app",
+      "ipa": "/æp/",
+      "pos": "noun",
+      "meaning": "ứng dụng",
+      "example": "I downloaded a great app for learning vocabulary.",
+      "exampleVi": "Tôi đã tải xuống một ứng dụng tuyệt vời để học từ vựng."
+    },
+    {
+      "word": "website",
+      "ipa": "/ˈwebsaɪt/",
+      "pos": "noun",
+      "meaning": "trang web",
+      "example": "You can find all the lesson notes on our school website.",
+      "exampleVi": "Bạn có thể tìm thấy tất cả ghi chú bài học trên trang web trường."
+    },
+    {
+      "word": "password",
+      "ipa": "/ˈpɑːswɜːd/",
+      "pos": "noun",
+      "meaning": "mật khẩu",
+      "example": "Never share your password with anyone online.",
+      "exampleVi": "Đừng bao giờ chia sẻ mật khẩu của bạn với bất kỳ ai trên mạng."
+    },
+    {
+      "word": "wi-fi",
+      "ipa": "/ˈwaɪ faɪ/",
+      "pos": "noun",
+      "meaning": "mạng không dây Wi-Fi",
+      "example": "The free wi-fi in this library is very fast.",
+      "exampleVi": "Wi-Fi miễn phí ở thư viện này rất nhanh."
+    },
+    {
+      "word": "online",
+      "ipa": "/ˌɒnˈlaɪn/",
+      "pos": "adverb",
+      "meaning": "trực tuyến, trên mạng",
+      "example": "Many people shop online because it saves time.",
+      "exampleVi": "Nhiều người mua sắm trực tuyến vì tiết kiệm thời gian."
+    },
+    {
+      "word": "download",
+      "ipa": "/ˌdaʊnˈləʊd/",
+      "pos": "verb",
+      "meaning": "tải xuống",
+      "example": "I will download the map before our trip tomorrow.",
+      "exampleVi": "Tôi sẽ tải bản đồ xuống trước chuyến đi ngày mai."
+    },
+    {
+      "word": "upload",
+      "ipa": "/ˌʌpˈləʊd/",
+      "pos": "verb",
+      "meaning": "tải lên",
+      "example": "She uploaded her holiday photos to her blog.",
+      "exampleVi": "Cô ấy đã tải ảnh kỳ nghỉ lên blog của mình."
+    },
+    {
+      "word": "search",
+      "ipa": "/sɜːtʃ/",
+      "pos": "verb",
+      "meaning": "tìm kiếm",
+      "example": "Let's search for a good restaurant near here.",
+      "exampleVi": "Hãy tìm kiếm một nhà hàng ngon gần đây nhé."
+    },
+    {
+      "word": "click",
+      "ipa": "/klɪk/",
+      "pos": "verb",
+      "meaning": "nhấp chuột, nhấn vào",
+      "example": "Click this button to save your document.",
+      "exampleVi": "Nhấn vào nút này để lưu tài liệu của bạn."
+    },
+    {
+      "word": "connect",
+      "ipa": "/kəˈnekt/",
+      "pos": "verb",
+      "meaning": "kết nối",
+      "example": "I can't connect my laptop to the internet.",
+      "exampleVi": "Tôi không thể kết nối máy tính xách tay của mình với internet."
+    },
+    {
+      "word": "charge",
+      "ipa": "/tʃɑːdʒ/",
+      "pos": "verb",
+      "meaning": "sạc (pin)",
+      "example": "I need to charge my phone for twenty minutes.",
+      "exampleVi": "Tôi cần sạc điện thoại trong hai mươi phút."
+    },
+    {
+      "word": "social media",
+      "ipa": "/ˌsəʊʃl ˈmiːdiə/",
+      "pos": "noun",
+      "meaning": "mạng xã hội",
+      "example": "Too much time on social media can make you tired.",
+      "exampleVi": "Dành quá nhiều thời gian trên mạng xã hội có thể làm bạn mệt mỏi."
+    },
+    {
+      "word": "post",
+      "ipa": "/pəʊst/",
+      "pos": "verb",
+      "meaning": "đăng bài, đăng tải",
+      "example": "He rarely posts photos of his family online.",
+      "exampleVi": "Anh ấy hiếm khi đăng ảnh gia đình lên mạng."
+    },
+    {
+      "word": "share",
+      "ipa": "/ʃeə(r)/",
+      "pos": "verb",
+      "meaning": "chia sẻ",
+      "example": "Can you share the link with our study group?",
+      "exampleVi": "Bạn có thể chia sẻ đường link với nhóm học của chúng ta không?"
+    },
+    {
+      "word": "comment",
+      "ipa": "/ˈkɒment/",
+      "pos": "noun",
+      "meaning": "bình luận",
+      "example": "My friend left a funny comment under my photo.",
+      "exampleVi": "Bạn tôi đã để lại một bình luận hài hước dưới bức ảnh của tôi."
+    },
+    {
+      "word": "message",
+      "ipa": "/ˈmesɪdʒ/",
+      "pos": "noun",
+      "meaning": "tin nhắn",
+      "example": "I will send you a message when I arrive.",
+      "exampleVi": "Tôi sẽ gửi tin nhắn cho bạn khi tôi đến nơi."
+    },
+    {
+      "word": "video call",
+      "ipa": "/ˈvɪdiəʊ kɔːl/",
+      "pos": "noun",
+      "meaning": "cuộc gọi video",
+      "example": "We have a video call with our grandparents every Sunday.",
+      "exampleVi": "Chúng tôi gọi video với ông bà vào mỗi Chủ nhật."
+    },
+    {
+      "word": "notification",
+      "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+      "pos": "noun",
+      "meaning": "thông báo (trên điện thoại/ứng dụng)",
+      "example": "I turn off notifications when I study for an exam.",
+      "exampleVi": "Tôi tắt thông báo khi ôn thi."
+    },
+    {
+      "word": "update",
+      "ipa": "/ʌpˈdeɪt/",
+      "pos": "verb",
+      "meaning": "cập nhật",
+      "example": "You should update your apps regularly to stay safe.",
+      "exampleVi": "Bạn nên cập nhật các ứng dụng thường xuyên để giữ an toàn."
+    }
+  ],
+  "grammar": {
+    "title": "Tương lai đơn với will / won't và động từ khuyết thiếu might",
+    "intro": "Chúng ta dùng will / won't để dự đoán về tương lai, đưa ra quyết định ngay lúc nói, đề nghị giúp đỡ hoặc hứa hẹn. Khi không chắc chắn điều gì đó có xảy ra hay không (khả năng khoảng 50%), chúng ta dùng might / might not.",
+    "sections": [
+      {
+        "heading": "1. Cấu trúc will / won't",
+        "explanation": "Will giống nhau cho tất cả các ngôi (I, you, he, she, it, we, they) và luôn đi kèm động từ nguyên thể không 'to'. Dạng rút gọn khẳng định là 'll và dạng phủ định là won't (will not).",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + will ('ll) + V", "I'll send you the link. / Phones will be faster."],
+          ["Phủ định", "S + won't (will not) + V", "I won't forget your charger. / It won't take long."],
+          ["Nghi vấn", "Will + S + V?", "Will people use laptops in 2040? – Yes, they will. / No, they won't."]
+        ],
+        "examples": [
+          { "en": "I think robots will help us with housework.", "vi": "Tôi nghĩ robot sẽ giúp chúng ta làm việc nhà." },
+          { "en": "Don't worry, I won't tell anyone your password.", "vi": "Đừng lo, tôi sẽ không nói mật khẩu của bạn cho ai đâu." },
+          { "en": "Will you help me connect to the wi-fi?", "vi": "Bạn giúp tôi kết nối Wi-Fi nhé?" }
+        ]
+      },
+      {
+        "heading": "2. Bốn cách dùng chính của will / won't",
+        "explanation": "Khác với be going to (kế hoạch đã định sẵn), will được dùng rất tự nhiên trong bốn tình huống giao tiếp sau đây.",
+        "table": [
+          ["Cách dùng", "Dấu hiệu / Tình huống", "Ví dụ"],
+          ["Dự đoán (Prediction)", "I think, probably, in 2035...", "I think batteries will charge in five minutes."],
+          ["Quyết định tức thì (Instant decision)", "Quyết định ngay tại thời điểm nói", "The wi-fi is slow. I'll use my mobile data."],
+          ["Lời đề nghị giúp đỡ (Offer)", "Tự nguyện giúp ai đó", "Your bag looks heavy. I'll carry it for you."],
+          ["Lời hứa (Promise)", "I promise, don't worry...", "I'll give your charger back tomorrow."]
+        ],
+        "examples": [
+          { "en": "Oh, my phone is ringing! I'll answer it.", "vi": "Ồ, điện thoại tôi reo kìa! Tôi sẽ nghe máy." },
+          { "en": "You forgot your headphones? I'll lend you mine.", "vi": "Bạn quên tai nghe à? Tôi sẽ cho bạn mượn của tôi." },
+          { "en": "I promise I'll call you as soon as I get home.", "vi": "Tôi hứa sẽ gọi cho bạn ngay khi tôi về đến nhà." }
+        ]
+      },
+      {
+        "heading": "3. Dùng might / might not để diễn tả khả năng",
+        "explanation": "Might có nghĩa là 'có lẽ, có thể sẽ' (không chắc chắn bằng will). Giống như will, might không thay đổi theo chủ ngữ và theo sau là động từ nguyên thể không 'to'. Phủ định là might not (không dùng dạng rút gọn thông thường).",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + might + V", "It might rain this afternoon."],
+          ["Phủ định", "S + might not + V", "She might not answer her phone now."]
+        ],
+        "examples": [
+          { "en": "I might buy a new tablet next month, but I'm not sure.", "vi": "Tôi có thể sẽ mua một chiếc máy tính bảng mới tháng sau, nhưng tôi chưa chắc." },
+          { "en": "The file is huge, so it might take ten minutes to upload.", "vi": "Tệp này rất lớn, nên có thể sẽ mất mười phút để tải lên." },
+          { "en": "He is busy, so he might not join our video call tonight.", "vi": "Anh ấy đang bận, nên có lẽ anh ấy sẽ không tham gia cuộc gọi video tối nay." }
+        ]
+      }
+    ],
+    "tips": [
+      "Sau will, won't và might luôn là động từ nguyên thể KHÔNG có 'to' và KHÔNG thêm -s/-es: ❌ She will to call you / He mights come. → ✅ She will call you / He might come.",
+      "Không dùng will cho kế hoạch đã lên lịch từ trước (dùng be going to hoặc hiện tại tiếp diễn): ❌ I already bought a ticket; I will fly to Da Nang tomorrow. → ✅ I'm flying / I'm going to fly to Da Nang tomorrow.",
+      "Cẩn thận cách viết tắt của will not là won't (không phải willn't): ❌ I willn't forget. → ✅ I won't forget.",
+      "Không dùng 'maybe' và 'might' thừa ý trong cùng một câu nếu không cần thiết: dùng ✅ It might rain. hoặc ✅ Maybe it will rain."
+    ]
+  },
+  "reading": {
+    "title": "How Will We Use Technology in 2035?",
+    "text": "Technology is changing faster than ever, and many experts are making predictions about daily life in 2035. First, our personal devices will probably look very different. Smartphones might have thin, flexible screens, so you can fold them like paper. Batteries will also be much better: your phone will charge in five minutes and last for a whole week, so you won't need to carry a heavy charger everywhere.\n\nEducation and work will change too. Students will use smart apps and online tools to practise English and other subjects every day. Teachers will upload lessons and share feedback on one simple website, and classmates from different cities will easily work together through clear video calls. Even keyboards might become less common because people will talk directly to their laptops and tablets.\n\nHowever, some people might not want to stay online all the time. Already today, many families turn off notifications during dinner so they can talk face to face. In 2035, people will still use social media to post photos and leave comments, but they might also take 'screen-free weekends' to rest their eyes. One thing is certain: strong passwords and safe online habits will be more important than ever!",
+    "translation": "Công nghệ đang thay đổi nhanh hơn bao giờ hết, và nhiều chuyên gia đang đưa ra dự đoán về cuộc sống hằng ngày vào năm 2035. Trước hết, các thiết bị cá nhân của chúng ta có lẽ sẽ trông rất khác. Điện thoại thông minh có thể sẽ có màn hình mỏng, dẻo mà bạn có thể gập lại như tờ giấy. Pin cũng sẽ tốt hơn nhiều: điện thoại của bạn sẽ sạc đầy trong năm phút và dùng được cả tuần, nên bạn sẽ không cần mang theo cục sạc nặng đi khắp nơi.\n\nGiáo dục và công việc cũng sẽ thay đổi. Học sinh sẽ dùng các ứng dụng thông minh và công cụ trực tuyến để luyện tiếng Anh và các môn học khác mỗi ngày. Giáo viên sẽ tải bài học lên và chia sẻ nhận xét trên một trang web đơn giản, còn bạn học ở các thành phố khác nhau sẽ dễ dàng làm việc chung qua những cuộc gọi video rõ nét. Ngay cả bàn phím cũng có thể trở nên ít phổ biến hơn vì mọi người sẽ nói trực tiếp với máy tính xách tay và máy tính bảng của họ.\n\nTuy nhiên, một số người có thể sẽ không muốn trực tuyến suốt cả ngày. Ngay từ hôm nay, nhiều gia đình đã tắt thông báo trong bữa tối để có thể trò chuyện trực tiếp. Vào năm 2035, mọi người vẫn sẽ dùng mạng xã hội để đăng ảnh và để lại bình luận, nhưng họ cũng có thể có những 'ngày cuối tuần không màn hình' để cho mắt nghỉ ngơi. Có một điều chắc chắn là: mật khẩu mạnh và thói quen trực tuyến an toàn sẽ quan trọng hơn bao giờ hết!"
+  },
+  "listening": {
+    "title": "My Phone Battery Is Almost Dead!",
+    "context": "Khoa và Sarah đang làm bài thuyết trình nhóm ở quán cà phê thì gặp vài sự cố công nghệ.",
+    "lines": [
+      { "speaker": "Khoa", "gender": "male", "text": "Oh no! My smartphone battery is at two percent, and I left my charger at home." },
+      { "speaker": "Sarah", "gender": "female", "text": "Don't worry, Khoa. I have an extra one in my bag. I'll lend you my charger." },
+      { "speaker": "Khoa", "gender": "male", "text": "Thanks so much! I promise I'll give it back before we leave." },
+      { "speaker": "Sarah", "gender": "female", "text": "No problem. Did you upload our slides to the class website?" },
+      { "speaker": "Khoa", "gender": "male", "text": "I'm trying now, but the café wi-fi is really slow. It won't connect properly." },
+      { "speaker": "Sarah", "gender": "female", "text": "Our file has a lot of pictures, so it might take ten minutes." },
+      { "speaker": "Khoa", "gender": "male", "text": "Hmm, I'll use my laptop instead. And once it finishes, I'll share the link with you in a message." },
+      { "speaker": "Sarah", "gender": "female", "text": "Great idea! Tonight I might download a new app to practise our speech." },
+      { "speaker": "Khoa", "gender": "male", "text": "Which app? I might try it too." },
+      { "speaker": "Sarah", "gender": "female", "text": "I'm not sure yet, I'll search for a free one when I get home. Oh, and I won't forget to update the last slide!" },
+      { "speaker": "Khoa", "gender": "male", "text": "Awesome. Should we have a short video call tomorrow evening to practise together?" },
+      { "speaker": "Sarah", "gender": "female", "text": "Yes! Let's do it at eight o'clock. My brother might watch a football match in the living room, so I'll wear my headphones." },
+      { "speaker": "Khoa", "gender": "male", "text": "Good plan. I'll turn off all my social media notifications so I can focus." },
+      { "speaker": "Sarah", "gender": "female", "text": "Perfect! I think our presentation will be really good." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph (70–90 words) about how you think technology will change your life in the next ten years. Use will, won't, and might.",
+    "promptVi": "Viết một đoạn văn ngắn (70–90 từ) về cách bạn nghĩ công nghệ sẽ thay đổi cuộc sống của bạn trong mười năm tới. Sử dụng will, won't và might.",
+    "minWords": 70,
+    "checklist": [
+      "Dùng will và won't để đưa ra ít nhất 3 dự đoán về tương lai",
+      "Dùng might hoặc might not để nói về ít nhất 2 điều có thể xảy ra",
+      "Sử dụng ít nhất 5 từ vựng công nghệ của bài (device, smartphone, app, online, battery, social media...)",
+      "Đạt tối thiểu 70 từ và câu văn rõ ràng, mạch lạc"
+    ],
+    "usefulPhrases": [
+      "In the next ten years, technology will change...",
+      "I think smartphones / laptops will...",
+      "People won't need to...",
+      "We might use ... to ...",
+      "Some people might not want to...",
+      "However, I think ... will still be important."
+    ],
+    "sampleAnswer": "In the next ten years, technology will change my daily life in many ways. First, I think devices will be smaller and faster, and phone batteries will charge in just a few minutes. People won't need to carry heavy chargers anymore. Second, I will probably study and work online more often, and I might use smart apps to learn new languages every morning. However, I might not spend much time on social media because I want more free time offline. I think video calls will still be the best way to stay close to family."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My phone ___ is only 5%. Do you have a charger?",
+      "options": ["keyboard", "battery", "website", "comment"],
+      "answer": 1,
+      "explanation": "battery nghĩa là pin (phone battery = pin điện thoại)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Never tell anyone your ___, or they can open your online account.",
+      "options": ["password", "screen", "tablet", "charger"],
+      "answer": 0,
+      "explanation": "password nghĩa là mật khẩu."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I turned off all ___ on my phone so I could study quietly.",
+      "options": ["keyboards", "devices", "notifications", "chargers"],
+      "answer": 2,
+      "explanation": "notifications nghĩa là các thông báo (trên điện thoại/ứng dụng)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "She wants to ___ a funny video of her cat to social media.",
+      "options": ["charge", "connect", "search", "upload"],
+      "answer": 3,
+      "explanation": "upload nghĩa là tải lên (mạng/trang web)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "He wears ___ on the train so he doesn't disturb other people.",
+      "options": ["headphones", "screens", "messages", "apps"],
+      "answer": 0,
+      "explanation": "headphones nghĩa là tai nghe chụp tai."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Every Sunday, we make a ___ to talk to my sister in Australia.",
+      "options": ["social media", "video call", "wi-fi", "password"],
+      "answer": 1,
+      "explanation": "video call nghĩa là cuộc gọi video."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "You can ___ this free dictionary app from the app store.",
+      "answer": "download",
+      "accept": ["download"],
+      "hint": "Động từ nghĩa là 'tải xuống'",
+      "explanation": "download nghĩa là tải xuống (ứng dụng, tệp tin)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Please ___ the blue button to send your email.",
+      "answer": "click",
+      "accept": ["click"],
+      "hint": "Động từ nghĩa là 'nhấp chuột / nhấn vào' (bắt đầu bằng c)",
+      "explanation": "click nghĩa là nhấp chuột, nhấn vào nút/liên kết."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I need to ___ my laptop before our online meeting starts.",
+      "answer": "charge",
+      "accept": ["charge"],
+      "hint": "Động từ nghĩa là 'sạc pin'",
+      "explanation": "charge nghĩa là sạc pin."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "You should ___ your apps regularly so they work smoothly.",
+      "answer": "update",
+      "accept": ["update"],
+      "hint": "Động từ nghĩa là 'cập nhật' (bắt đầu bằng u)",
+      "explanation": "update nghĩa là cập nhật phần mềm/ứng dụng."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "A: Oh, I forgot my pen! – B: Don't worry, I ___ lend you mine.",
+      "options": ["am going to", "'ll", "might not", "did"],
+      "answer": 1,
+      "explanation": "Đưa ra lời đề nghị giúp đỡ ngay lúc nói dùng will ('ll)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I promise I ___ forget to send you the slides tonight.",
+      "options": ["won't", "don't", "not will", "didn't"],
+      "answer": 0,
+      "explanation": "Lời hứa ở thể phủ định dùng won't (will not) + V nguyên thể."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Take an umbrella! It ___ rain later, though I'm not sure.",
+      "options": ["will not", "going to", "might", "mights"],
+      "answer": 2,
+      "explanation": "Dùng might để chỉ khả năng có thể xảy ra nhưng không chắc chắn (I'm not sure)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "In 2040, I think most students ___ heavy paper books to school.",
+      "options": ["won't carrying", "not carry", "don't will carry", "won't carry"],
+      "answer": 3,
+      "explanation": "Dự đoán tương lai phủ định: won't + V nguyên thể (won't carry)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ people still use keyboards in twenty years?",
+      "options": ["Do", "Will", "Are", "Might to"],
+      "answer": 1,
+      "explanation": "Câu hỏi dự đoán về tương lai dùng Will + S + V nguyên thể."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She is very busy today, so she ___ have time to reply to your message.",
+      "options": ["might not", "won't to", "doesn't might", "not might"],
+      "answer": 0,
+      "explanation": "Phủ định của might là might not + V nguyên thể."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The wi-fi isn't working here. I think I ___ go to the library instead.",
+      "options": ["going to", "was", "will", "am"],
+      "answer": 2,
+      "explanation": "Quyết định tức thì ngay lúc nói dùng will."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I think smartphones ___ (be) much thinner in the future.",
+      "answer": "will be",
+      "accept": ["will be", "'ll be"],
+      "hint": "Dự đoán tương lai với will",
+      "explanation": "Sau I think dùng will + V nguyên thể (will be) để dự đoán."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Don't worry! I ___ (not / tell) anyone your secret password.",
+      "answer": "won't tell",
+      "accept": ["won't tell", "will not tell"],
+      "hint": "Lời hứa ở thể phủ định",
+      "explanation": "Lời hứa phủ định dùng won't / will not + V nguyên thể."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "We aren't sure yet, so we ___ (might / buy) a new tablet this weekend.",
+      "answer": "might buy",
+      "accept": ["might buy"],
+      "hint": "Khả năng có thể xảy ra (không chắc chắn)",
+      "explanation": "might + V nguyên thể (buy) diễn tả khả năng có thể xảy ra."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "A: The phone is ringing. – B: I ___ (answer) it!",
+      "answer": "will answer",
+      "accept": ["will answer", "'ll answer"],
+      "hint": "Quyết định tức thì ngay lúc nói",
+      "explanation": "Quyết định ngay tại thời điểm nói dùng will / 'll + V."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "He is tired, so he ___ (might / not / join) our video call tonight.",
+      "answer": "might not join",
+      "accept": ["might not join"],
+      "hint": "Phủ định của might",
+      "explanation": "Cấu trúc phủ định: might not + V nguyên thể (join)."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "According to the passage, how long will phone batteries last in 2035?",
+      "options": ["Five minutes", "One day", "A whole week", "One month"],
+      "answer": 2,
+      "explanation": "Đoạn 1 nêu: 'your phone will charge in five minutes and last for a whole week'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why might keyboards become less common in 2035?",
+      "options": ["Because people will talk directly to their laptops and tablets.", "Because laptops will disappear.", "Because keyboards will be too expensive.", "Because students will only write on paper."],
+      "answer": 0,
+      "explanation": "Đoạn 2 viết: 'Even keyboards might become less common because people will talk directly to their laptops and tablets.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How will classmates from different cities work together?",
+      "options": ["By meeting at the library", "By sending paper letters", "Through clear video calls", "By sharing one tablet"],
+      "answer": 2,
+      "explanation": "Đoạn 2 nêu: 'classmates from different cities will easily work together through clear video calls.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why do many families turn off notifications during dinner today?",
+      "options": ["To save battery", "So they can talk face to face", "Because the wi-fi is slow", "To update their apps"],
+      "answer": 1,
+      "explanation": "Đoạn 3 viết: 'many families turn off notifications during dinner so they can talk face to face.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What does the writer say is certain about 2035?",
+      "options": ["Nobody will use social media.", "Everyone will have a robot teacher.", "All apps will be free.", "Strong passwords and safe online habits will be more important than ever."],
+      "answer": 3,
+      "explanation": "Câu cuối bài viết: 'One thing is certain: strong passwords and safe online habits will be more important than ever!'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Smartphones in 2035 might have flexible screens that you can fold like paper.",
+      "answer": true,
+      "explanation": "Đúng – đoạn 1 nêu: 'Smartphones might have thin, flexible screens, so you can fold them like paper.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "People in 2035 will need to carry heavy chargers everywhere.",
+      "answer": false,
+      "explanation": "Sai – bài đọc viết: 'you won't need to carry a heavy charger everywhere.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "People might take 'screen-free weekends' in 2035 to rest their eyes.",
+      "answer": true,
+      "explanation": "Đúng – đoạn 3 viết: 'they might also take \"screen-free weekends\" to rest their eyes.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Khoa's first problem at the café?",
+      "options": ["He forgot his laptop.", "His phone battery is at 2% and he forgot his charger.", "He forgot his password.", "His headphones are broken."],
+      "answer": 1,
+      "explanation": "Khoa nói: 'My smartphone battery is at two percent, and I left my charger at home.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why might uploading the slides take ten minutes?",
+      "options": ["Because Khoa's laptop is old.", "Because the website is closed.", "Because the file has a lot of pictures and the wi-fi is slow.", "Because Sarah hasn't finished the slides."],
+      "answer": 2,
+      "explanation": "Khoa nói Wi-Fi rất chậm và Sarah nói 'Our file has a lot of pictures, so it might take ten minutes.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why will Sarah wear headphones during tomorrow's video call?",
+      "options": ["Because she wants to listen to music.", "Because her brother might watch a football match in the living room.", "Because her laptop speaker is broken.", "Because she will be at a noisy café."],
+      "answer": 1,
+      "explanation": "Sarah nói: 'My brother might watch a football match in the living room, so I'll wear my headphones.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Sarah promises she won't forget to update the last slide.",
+      "answer": true,
+      "explanation": "Đúng – Sarah nói: 'Oh, and I won't forget to update the last slide!'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Khoa and Sarah will have their video call at nine o'clock tomorrow evening.",
+      "answer": false,
+      "explanation": "Sai – Sarah hẹn lúc 8 giờ tối: 'Let's do it at eight o'clock.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I'll lend you my charger.",
+      "explanation": "Lời đề nghị giúp đỡ ngay lúc nói: I'll lend you my charger."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "It might take ten minutes to upload.",
+      "explanation": "Dùng might + V nguyên thể (take) để nói về khả năng có thể xảy ra."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I won't forget to update the last slide.",
+      "explanation": "Lời hứa ở thể phủ định với won't + V nguyên thể."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi sẽ gửi cho bạn đường link trong một tin nhắn.",
+      "words": ["link", "send", "message.", "the", "you", "will", "in", "I", "a"],
+      "answer": "I will send you the link in a message.",
+      "explanation": "Cấu trúc tương lai đơn: S + will + V + O."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy có thể sẽ mua một chiếc máy tính bảng mới.",
+      "words": ["buy", "new", "might", "a", "She", "tablet."],
+      "answer": "She might buy a new tablet.",
+      "explanation": "Cấu trúc với might: S + might + V nguyên thể + O."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi sẽ không chia sẻ mật khẩu của tôi trực tuyến.",
+      "words": ["password", "online.", "share", "won't", "my", "I"],
+      "answer": "I won't share my password online.",
+      "explanation": "Phủ định của will là won't + V nguyên thể."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Điện thoại sẽ sạc nhanh hơn trong tương lai chứ?",
+      "words": ["faster", "Will", "the", "charge", "in", "phones", "future?"],
+      "answer": "Will phones charge faster in the future?",
+      "explanation": "Câu hỏi với will: Will + S + V + ...?"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi sẽ tải ứng dụng này xuống tối nay.",
+      "answer": "I will download this app tonight.",
+      "accept": ["I will download this app tonight.", "I'll download this app tonight.", "I will download this app tonight", "I'll download this app tonight"],
+      "explanation": "Dùng will / 'll + download (tải xuống) + this app tonight."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Anh ấy có thể sẽ không tham gia cuộc gọi video của chúng ta.",
+      "answer": "He might not join our video call.",
+      "accept": ["He might not join our video call.", "He might not join our video call"],
+      "explanation": "Phủ định của might là might not + V nguyên thể (join)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Đừng lo, tôi sẽ không quên cục sạc của bạn đâu.",
+      "answer": "Don't worry, I won't forget your charger.",
+      "accept": ["Don't worry, I won't forget your charger.", "Don't worry, I will not forget your charger.", "Do not worry, I won't forget your charger.", "Don't worry, I won't forget your charger"],
+      "explanation": "Lời hứa phủ định dùng won't / will not + forget."
+    }
+  ]
+}

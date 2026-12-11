@@ -1,0 +1,725 @@
+{
+  "id": 16,
+  "level": "A2",
+  "title": "Rules at school and work",
+  "titleVi": "Quy định ở trường & nơi làm việc",
+  "objectives": [
+    "Gọi tên các môn học ở trường và từ vựng về môi trường làm việc, nội quy, biển báo",
+    "Diễn đạt quy định bắt buộc và điều bị cấm bằng 'must / mustn't' và 'have to'",
+    "Phân biệt chính xác giữa 'mustn't' (cấm làm) và 'don't have to' (không cần phải làm)",
+    "Xin phép, cho phép hoặc từ chối bằng 'can / can't' và viết bản nội quy ngắn"
+  ],
+  "vocabulary": [
+    {
+      "word": "subject",
+      "ipa": "/ˈsʌbdʒɪkt/",
+      "pos": "noun",
+      "meaning": "môn học",
+      "example": "My favourite subject at school is English.",
+      "exampleVi": "Môn học yêu thích của tôi ở trường là tiếng Anh."
+    },
+    {
+      "word": "mathematics",
+      "ipa": "/ˌmæθəˈmætɪks/",
+      "pos": "noun",
+      "meaning": "môn toán",
+      "example": "We have mathematics three times a week.",
+      "exampleVi": "Chúng tôi có môn toán ba lần một tuần."
+    },
+    {
+      "word": "science",
+      "ipa": "/ˈsaɪəns/",
+      "pos": "noun",
+      "meaning": "môn khoa học",
+      "example": "Students must wear safety glasses in the science room.",
+      "exampleVi": "Học sinh phải đeo kính bảo hộ trong phòng khoa học."
+    },
+    {
+      "word": "history",
+      "ipa": "/ˈhɪstri/",
+      "pos": "noun",
+      "meaning": "môn lịch sử",
+      "example": "In history class, we learned about ancient Vietnam.",
+      "exampleVi": "Trong giờ lịch sử, chúng tôi học về Việt Nam cổ đại."
+    },
+    {
+      "word": "geography",
+      "ipa": "/dʒiˈɒɡrəfi/",
+      "pos": "noun",
+      "meaning": "môn địa lý",
+      "example": "We study maps and countries in geography.",
+      "exampleVi": "Chúng tôi học về bản đồ và các quốc gia trong môn địa lý."
+    },
+    {
+      "word": "chemistry",
+      "ipa": "/ˈkemɪstri/",
+      "pos": "noun",
+      "meaning": "môn hóa học",
+      "example": "Our chemistry teacher is very friendly and helpful.",
+      "exampleVi": "Giáo viên hóa học của chúng tôi rất thân thiện và nhiệt tình."
+    },
+    {
+      "word": "biology",
+      "ipa": "/baɪˈɒlədʒi/",
+      "pos": "noun",
+      "meaning": "môn sinh học",
+      "example": "She loves biology because she wants to be a doctor.",
+      "exampleVi": "Cô ấy thích môn sinh học vì cô ấy muốn làm bác sĩ."
+    },
+    {
+      "word": "literature",
+      "ipa": "/ˈlɪtrətʃə(r)/",
+      "pos": "noun",
+      "meaning": "môn văn học",
+      "example": "We have to read two short stories for literature class.",
+      "exampleVi": "Chúng tôi phải đọc hai truyện ngắn cho giờ văn học."
+    },
+    {
+      "word": "timetable",
+      "ipa": "/ˈtaɪmteɪbl/",
+      "pos": "noun",
+      "meaning": "thời khóa biểu",
+      "example": "Check your timetable to see which room the class is in.",
+      "exampleVi": "Hãy xem thời khóa biểu để biết lớp học ở phòng nào."
+    },
+    {
+      "word": "uniform",
+      "ipa": "/ˈjuːnɪfɔːm/",
+      "pos": "noun",
+      "meaning": "đồng phục",
+      "example": "All students at this school have to wear a blue uniform.",
+      "exampleVi": "Tất cả học sinh ở trường này phải mặc đồng phục màu xanh."
+    },
+    {
+      "word": "homework",
+      "ipa": "/ˈhəʊmwɜːk/",
+      "pos": "noun",
+      "meaning": "bài tập về nhà",
+      "example": "You must finish your homework before watching TV.",
+      "exampleVi": "Con phải làm xong bài tập về nhà trước khi xem TV."
+    },
+    {
+      "word": "exam",
+      "ipa": "/ɪɡˈzæm/",
+      "pos": "noun",
+      "meaning": "kỳ thi, bài kiểm tra",
+      "example": "Students mustn't talk during the final exam.",
+      "exampleVi": "Học sinh không được nói chuyện trong kỳ thi cuối kỳ."
+    },
+    {
+      "word": "rule",
+      "ipa": "/ruːl/",
+      "pos": "noun",
+      "meaning": "quy định, nội quy",
+      "example": "Everyone in the office has to follow the safety rules.",
+      "exampleVi": "Mọi người trong văn phòng đều phải tuân theo các quy định an toàn."
+    },
+    {
+      "word": "sign",
+      "ipa": "/saɪn/",
+      "pos": "noun",
+      "meaning": "biển báo",
+      "example": "Look at that sign! You mustn't park your motorbike here.",
+      "exampleVi": "Nhìn biển báo kia kìa! Bạn không được đỗ xe máy ở đây."
+    },
+    {
+      "word": "notice",
+      "ipa": "/ˈnəʊtɪs/",
+      "pos": "noun",
+      "meaning": "thông báo, bảng thông báo",
+      "example": "There is a notice on the wall about tomorrow's meeting.",
+      "exampleVi": "Có một thông báo trên tường về cuộc họp ngày mai."
+    },
+    {
+      "word": "permission",
+      "ipa": "/pəˈmɪʃn/",
+      "pos": "noun",
+      "meaning": "sự cho phép",
+      "example": "You need permission from your manager to leave early.",
+      "exampleVi": "Bạn cần sự cho phép của người quản lý để về sớm."
+    },
+    {
+      "word": "allowed",
+      "ipa": "/əˈlaʊd/",
+      "pos": "adjective",
+      "meaning": "được phép",
+      "example": "Food and drinks are not allowed inside the library.",
+      "exampleVi": "Đồ ăn và thức uống không được phép mang vào thư viện."
+    },
+    {
+      "word": "strict",
+      "ipa": "/strɪkt/",
+      "pos": "adjective",
+      "meaning": "nghiêm khắc",
+      "example": "Our maths teacher is strict, but we learn a lot from him.",
+      "exampleVi": "Thầy dạy toán của chúng tôi nghiêm khắc nhưng chúng tôi học được rất nhiều từ thầy."
+    },
+    {
+      "word": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pos": "adjective",
+      "meaning": "lịch sự",
+      "example": "Staff must always be polite to customers.",
+      "exampleVi": "Nhân viên luôn phải lịch sự với khách hàng."
+    },
+    {
+      "word": "quiet",
+      "ipa": "/ˈkwaɪət/",
+      "pos": "adjective",
+      "meaning": "yên lặng, trật tự",
+      "example": "Please be quiet in the reading room.",
+      "exampleVi": "Xin hãy giữ trật tự trong phòng đọc."
+    },
+    {
+      "word": "on time",
+      "ipa": "/ɒn ˈtaɪm/",
+      "pos": "phrase",
+      "meaning": "đúng giờ",
+      "example": "We have to arrive at work on time every morning.",
+      "exampleVi": "Chúng tôi phải đến chỗ làm đúng giờ mỗi sáng."
+    },
+    {
+      "word": "colleague",
+      "ipa": "/ˈkɒliːɡ/",
+      "pos": "noun",
+      "meaning": "đồng nghiệp",
+      "example": "My new colleague showed me around the office.",
+      "exampleVi": "Người đồng nghiệp mới đã dẫn tôi đi tham quan văn phòng."
+    },
+    {
+      "word": "manager",
+      "ipa": "/ˈmænɪdʒə(r)/",
+      "pos": "noun",
+      "meaning": "người quản lý",
+      "example": "Can I speak to the manager for a minute?",
+      "exampleVi": "Tôi có thể nói chuyện với người quản lý một phút được không?"
+    },
+    {
+      "word": "meeting",
+      "ipa": "/ˈmiːtɪŋ/",
+      "pos": "noun",
+      "meaning": "cuộc họp",
+      "example": "Our team has a short meeting every Monday at nine.",
+      "exampleVi": "Nhóm của chúng tôi có một cuộc họp ngắn vào chín giờ sáng mỗi thứ Hai."
+    },
+    {
+      "word": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pos": "noun",
+      "meaning": "hạn chót",
+      "example": "We have to finish this report before the Friday deadline.",
+      "exampleVi": "Chúng tôi phải hoàn thành báo cáo này trước hạn chót thứ Sáu."
+    },
+    {
+      "word": "badge",
+      "ipa": "/bædʒ/",
+      "pos": "noun",
+      "meaning": "thẻ nhân viên, phù hiệu",
+      "example": "You must wear your staff badge inside the building.",
+      "exampleVi": "Bạn phải đeo thẻ nhân viên khi ở trong tòa nhà."
+    },
+    {
+      "word": "entrance",
+      "ipa": "/ˈentrəns/",
+      "pos": "noun",
+      "meaning": "lối vào",
+      "example": "Please show your ID card at the main entrance.",
+      "exampleVi": "Vui lòng xuất trình thẻ căn cước tại lối vào chính."
+    },
+    {
+      "word": "exit",
+      "ipa": "/ˈeksɪt/",
+      "pos": "noun",
+      "meaning": "lối ra",
+      "example": "You mustn't leave boxes in front of the emergency exit.",
+      "exampleVi": "Bạn không được để hộp chắn trước lối thoát hiểm."
+    }
+  ],
+  "grammar": {
+    "title": "Must / mustn't, Have to / don't have to & Can (xin phép)",
+    "intro": "Khi nói về nội quy ở trường học, nơi làm việc hoặc trên biển báo, chúng ta dùng 'must / have to' để chỉ sự bắt buộc, 'mustn't' để chỉ điều bị cấm, 'don't have to' khi một việc không cần thiết phải làm, và 'can / can't' để xin phép hoặc cho phép.",
+    "sections": [
+      {
+        "heading": "1. Sự bắt buộc và cấm đoán: must / mustn't",
+        "explanation": "'Must' (phải) diễn tả quy định bắt buộc hoặc sự cần thiết rất mạnh, thường thấy trên biển báo và nội quy. 'Mustn't' (không được phép) diễn tả sự cấm đoán. Sau 'must / mustn't' luôn là động từ nguyên thể không 'to', và giữ nguyên với mọi chủ ngữ.",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Bắt buộc", "S + must + V-inf", "Students must arrive on time."],
+          ["Cấm đoán", "S + mustn't + V-inf", "You mustn't use your phone in class."]
+        ],
+        "examples": [
+          { "en": "Visitors must sign in at the main entrance.", "vi": "Khách đến thăm phải đăng ký tại lối vào chính." },
+          { "en": "You mustn't eat or drink in the science lab.", "vi": "Bạn không được ăn hoặc uống trong phòng thí nghiệm khoa học." },
+          { "en": "We must be quiet during the exam.", "vi": "Chúng ta phải giữ yên lặng trong giờ thi." }
+        ]
+      },
+      {
+        "heading": "2. Sự cần thiết và không cần thiết: have to / don't have to",
+        "explanation": "'Have to' cũng có nghĩa là 'phải' (thường dùng cho quy định từ bên ngoài như nhà trường, công ty). Khác với 'must', 'have to' chia theo chủ ngữ (have to / has to) và mượn trợ động từ 'do / does' ở thể phủ định và nghi vấn. 'Don't / doesn't have to' nghĩa là 'không cần phải' (làm hay không tùy bạn).",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + have to / has to + V-inf", "She has to wear a uniform."],
+          ["Phủ định", "S + don't / doesn't have to + V-inf", "We don't have to work on Sundays."],
+          ["Nghi vấn", "Do / Does + S + have to + V-inf?", "Do I have to bring my laptop?"]
+        ],
+        "examples": [
+          { "en": "Nam has to finish his report before 5 p.m.", "vi": "Nam phải hoàn thành báo cáo trước 5 giờ chiều." },
+          { "en": "You don't have to wear a tie on Fridays.", "vi": "Bạn không cần phải thắt cà vạt vào các ngày thứ Sáu." },
+          { "en": "Does she have to attend the morning meeting?", "vi": "Cô ấy có phải tham dự cuộc họp buổi sáng không?" }
+        ]
+      },
+      {
+        "heading": "3. Phân biệt quan trọng: mustn't vs don't have to",
+        "explanation": "Ở thể khẳng định, 'must' và 'have to' khá giống nhau về nghĩa. Tuy nhiên, ở thể phủ định, 'mustn't' và 'don't have to' mang nghĩa hoàn toàn khác nhau — đây là điểm ngữ pháp rất hay ra trong bài thi A2.",
+        "table": [
+          ["Cấu trúc", "Ý nghĩa", "Ví dụ"],
+          ["mustn't + V-inf", "CẤM làm (không được phép)", "You mustn't smoke here. (Bị cấm hút thuốc ở đây.)"],
+          ["don't / doesn't have to + V-inf", "KHÔNG CẦN làm (tự chọn)", "You don't have to bring lunch. (Không cần mang cơm trưa, có thể mua ở căn tin.)"]
+        ],
+        "examples": [
+          { "en": "You mustn't copy during the exam — it is against the rules.", "vi": "Bạn không được chép bài trong giờ thi — điều đó vi phạm nội quy." },
+          { "en": "We don't have to come to the office on Saturday, because it is a day off.", "vi": "Chúng tôi không phải đến văn phòng vào thứ Bảy vì đó là ngày nghỉ." }
+        ]
+      },
+      {
+        "heading": "4. Xin phép và cho phép với can / can't",
+        "explanation": "Dùng 'Can I / we + V-inf?' để xin phép làm điều gì đó. Dùng 'can' để nói điều gì đó được phép và 'can't' để nói không được phép.",
+        "table": [
+          ["Chức năng", "Cấu trúc", "Ví dụ"],
+          ["Xin phép", "Can I / we + V-inf?", "Can I leave my bag here?"],
+          ["Cho phép", "Yes, you can. / S + can + V-inf", "Yes, you can. You can sit anywhere."],
+          ["Từ chối / Không cho phép", "No, you can't. / S + can't + V-inf", "No, you can't. You can't take photos here."]
+        ],
+        "examples": [
+          { "en": "Can I borrow your dictionary for a minute?", "vi": "Mình có thể mượn từ điển của bạn một phút được không?" },
+          { "en": "Staff can take a one-hour lunch break at noon.", "vi": "Nhân viên được phép nghỉ trưa một tiếng vào buổi trưa." },
+          { "en": "Sorry, you can't enter this room without a badge.", "vi": "Xin lỗi, bạn không được vào phòng này nếu không có thẻ nhân viên." }
+        ]
+      }
+    ],
+    "tips": [
+      "Đừng nhầm lẫn 'mustn't' (cấm) với 'don't have to' (không cần): ❌ Tomorrow is Sunday, so I mustn't go to school → ✅ Tomorrow is Sunday, so I don't have to go to school.",
+      "Không bao giờ thêm 'to' sau 'must', 'mustn't', 'can', 'can't': ❌ You must to be polite → ✅ You must be polite.",
+      "Khi chia 'doesn't have to' hoặc câu hỏi 'Does ... have to', động từ 'have' luôn giữ nguyên dạng, KHÔNG đổi thành 'has': ❌ She doesn't has to work → ✅ She doesn't have to work.",
+      "Không chia '-s' cho 'must' hay 'can': ❌ He musts wear a badge → ✅ He must wear a badge."
+    ]
+  },
+  "reading": {
+    "title": "Linh's First Day at a New Office",
+    "text": "Today was Linh's first day at a small design company in Ho Chi Minh City. At 8:20 a.m., she arrived at the main entrance and met her manager, Mr. Phong. He smiled and gave her a staff badge. \"Welcome to our team, Linh!\" he said. \"Before you start, let's look at the notice on the wall so you know our office rules.\"\n\nLinh read the rules carefully. First, every employee must wear their badge inside the building and mustn't block the emergency exit. Second, work starts at 8:30 a.m., so everyone has to arrive on time for the short Monday meeting. Also, staff mustn't eat hot food next to the computers, and they have to finish their projects before the deadline.\n\nHowever, the office is not too strict. Linh was happy to learn that employees don't have to wear a uniform — they can wear comfortable, smart clothes. They can also drink coffee or tea at their desks, and they can work from home on Fridays with their manager's permission. At noon, a friendly colleague showed Linh the kitchen and explained that she doesn't have to bring lunch every day because there are cheap cafés nearby. Linh felt relaxed and excited about her new job.",
+    "translation": "Hôm nay là ngày đầu tiên của Linh tại một công ty thiết kế nhỏ ở Thành phố Hồ Chí Minh. Lúc 8 giờ 20 sáng, cô đến lối vào chính và gặp người quản lý của mình là anh Phong. Anh mỉm cười và đưa cho cô một chiếc thẻ nhân viên. \"Chào mừng em đến với nhóm của chúng ta, Linh!\" anh nói. \"Trước khi bắt đầu, hãy xem bảng thông báo trên tường để em nắm rõ nội quy văn phòng nhé.\"\n\nLinh đọc kỹ các quy định. Thứ nhất, mọi nhân viên phải đeo thẻ khi ở trong tòa nhà và không được chắn lối thoát hiểm. Thứ hai, giờ làm việc bắt đầu lúc 8 giờ 30 sáng, vì vậy mọi người phải đến đúng giờ cho cuộc họp ngắn sáng thứ Hai. Ngoài ra, nhân viên không được ăn đồ ăn nóng cạnh máy tính, và họ phải hoàn thành dự án trước hạn chót.\n\nTuy nhiên, văn phòng không quá nghiêm khắc. Linh rất vui khi biết rằng nhân viên không cần phải mặc đồng phục — họ có thể mặc quần áo lịch sự và thoải mái. Họ cũng được phép uống cà phê hoặc trà tại bàn làm việc, và có thể làm việc tại nhà vào các ngày thứ Sáu nếu có sự cho phép của quản lý. Vào buổi trưa, một đồng nghiệp thân thiện chỉ cho Linh phòng bếp và giải thích rằng cô không cần phải mang cơm trưa mỗi ngày vì có nhiều quán ăn giá rẻ gần đó. Linh cảm thấy thoải mái và hào hứng với công việc mới của mình."
+  },
+  "listening": {
+    "title": "School Rules for a New Student",
+    "context": "Huy là học sinh mới chuyển trường và đang hỏi cô bạn cùng lớp Emma về các quy định ở trường.",
+    "lines": [
+      { "speaker": "Huy", "gender": "male", "text": "Hi Emma! Thanks for helping me on my first day. Is this school very strict?" },
+      { "speaker": "Emma", "gender": "female", "text": "Not really, Huy, but there are a few important rules. First, look at your timetable: classes start at 8:00 a.m., so we have to be in the classroom on time." },
+      { "speaker": "Huy", "gender": "male", "text": "Okay, got it. Do we have to wear a school uniform every day?" },
+      { "speaker": "Emma", "gender": "female", "text": "Yes, from Monday to Thursday. On Fridays, we don't have to wear a uniform — we can wear our own clothes." },
+      { "speaker": "Huy", "gender": "male", "text": "That's nice! What about mobile phones? Can I use my phone at school?" },
+      { "speaker": "Emma", "gender": "female", "text": "You mustn't use your phone during lessons or exams. You have to put it in your bag. However, you can check it during the lunch break." },
+      { "speaker": "Huy", "gender": "male", "text": "Good to know. And do I have to bring my own lunch?" },
+      { "speaker": "Emma", "gender": "female", "text": "No, you don't have to bring lunch. You can buy hot meals in the school canteen." },
+      { "speaker": "Huy", "gender": "male", "text": "Great. I see we have chemistry and biology this afternoon. Are there special rules in the science room?" },
+      { "speaker": "Emma", "gender": "female", "text": "Yes! You must wear safety glasses, and you mustn't eat or drink anything in there." },
+      { "speaker": "Huy", "gender": "male", "text": "What about the library? Can I borrow books for my history homework?" },
+      { "speaker": "Emma", "gender": "female", "text": "Of course! You can borrow up to four books at a time, and you just have to be quiet inside." },
+      { "speaker": "Huy", "gender": "male", "text": "Thanks a lot, Emma. That's really clear!" },
+      { "speaker": "Emma", "gender": "female", "text": "No problem! Let's go to our mathematics class now." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short guide (70-90 words) for a new student or a new colleague explaining the rules at your school or workplace. Include what they must do, mustn't do, don't have to do, and can do.",
+    "promptVi": "Hãy viết một bản hướng dẫn ngắn (70-90 từ) cho một học sinh mới hoặc đồng nghiệp mới để giải thích các quy định ở trường học hoặc nơi làm việc của bạn. Bao gồm những việc phải làm, bị cấm, không cần phải làm và được phép làm.",
+    "minWords": 70,
+    "checklist": [
+      "Dùng ít nhất 1 câu với 'must' và 1 câu với 'mustn't'",
+      "Dùng ít nhất 1 câu với 'have to' và 1 câu với 'don't have to'",
+      "Dùng ít nhất 1 câu với 'can' để nói về điều được phép",
+      "Sử dụng ít nhất 4 từ vựng của bài (uniform, on time, badge, quiet, meeting, homework, rule...)"
+    ],
+    "usefulPhrases": [
+      "Welcome to our school / office!",
+      "Everyone must ...",
+      "You mustn't ...",
+      "You have to arrive on time.",
+      "You don't have to ...",
+      "You can ... during the break."
+    ],
+    "sampleAnswer": "Welcome to our office! Here are a few simple rules to help you on your first week. First, everyone has to arrive on time at 8:30 a.m. and attend our Monday morning meeting. You must wear your staff badge at the entrance and be polite to visitors. You mustn't eat near the computers or block the emergency exit. The good news is that you don't have to wear a uniform, and you don't have to work on weekends. You can drink tea at your desk and take a one-hour lunch break at noon."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Look at your ___ to check what time our history class starts.",
+      "options": ["timetable", "uniform", "deadline", "exit"],
+      "answer": 0,
+      "explanation": "'timetable' là thời khóa biểu, dùng để xem giờ học các môn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "In ___ class, we learn about countries, mountains, rivers, and maps.",
+      "options": ["chemistry", "geography", "literature", "biology"],
+      "answer": 1,
+      "explanation": "'geography' là môn địa lý (học về các quốc gia, núi, sông và bản đồ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Every employee must wear a staff ___ when entering the office building.",
+      "options": ["subject", "homework", "badge", "exam"],
+      "answer": 2,
+      "explanation": "'badge' là thẻ nhân viên / phù hiệu đeo khi vào tòa nhà."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "We have to finish this project before Friday — that is our final ___.",
+      "options": ["entrance", "notice", "permission", "deadline"],
+      "answer": 3,
+      "explanation": "'deadline' nghĩa là hạn chót phải hoàn thành công việc."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My ___ at work is very kind; she always helps me with difficult tasks.",
+      "options": ["colleague", "rule", "sign", "meeting"],
+      "answer": 0,
+      "explanation": "'colleague' nghĩa là đồng nghiệp ở nơi làm việc."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Food and drinks are not ___ inside the computer room.",
+      "options": ["strict", "allowed", "polite", "quiet"],
+      "answer": 1,
+      "explanation": "'not allowed' nghĩa là không được phép."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Students at my school have to wear a white and blue ___ every day.",
+      "answer": "uniform",
+      "accept": ["uniform"],
+      "hint": "đồng phục (bắt đầu bằng 'u')",
+      "explanation": "'uniform' là đồng phục (wear a uniform)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Please be ___ in the library because other students are studying.",
+      "answer": "quiet",
+      "accept": ["quiet"],
+      "hint": "yên lặng, trật tự (5 chữ cái)",
+      "explanation": "'be quiet' nghĩa là giữ yên lặng, trật tự."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "You need ___ from your teacher before you leave the classroom early.",
+      "answer": "permission",
+      "accept": ["permission"],
+      "hint": "sự cho phép (bắt đầu bằng 'p')",
+      "explanation": "'permission' nghĩa là sự cho phép."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Look at the ___ on the door! It says 'No Smoking'.",
+      "answer": "sign",
+      "accept": ["sign", "notice"],
+      "hint": "biển báo (4 chữ cái)",
+      "explanation": "'sign' là biển báo (cũng có thể dùng 'notice' cho bảng thông báo)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Look at that sign: 'NO PARKING'. You ___ park your car here.",
+      "options": ["don't have to", "can", "mustn't", "have to"],
+      "answer": 2,
+      "explanation": "Biển báo cấm đỗ xe → dùng 'mustn't' (cấm, không được phép)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Tomorrow is a national holiday, so we ___ go to work.",
+      "options": ["mustn't", "must", "can't", "don't have to"],
+      "answer": 3,
+      "explanation": "Ngày mai là ngày nghỉ lễ nên không cần phải đi làm → dùng 'don't have to' (không dùng 'mustn't')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Linh ___ finish her report before 5 p.m. today.",
+      "options": ["has to", "have to", "musts", "must to"],
+      "answer": 0,
+      "explanation": "Chủ ngữ ngôi thứ 3 số ít 'Linh' đi với 'has to + V-inf'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ I open the window? It's quite hot in this classroom.",
+      "options": ["Must", "Can", "Have", "Does"],
+      "answer": 1,
+      "explanation": "Dùng 'Can I + V-inf?' để xin phép một cách tự nhiên."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "All visitors ___ show their ID card at the main entrance.",
+      "options": ["must to", "has to", "must", "mustn't"],
+      "answer": 2,
+      "explanation": "Sau 'must' dùng động từ nguyên thể không 'to': 'must show'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "He ___ wear a suit on Fridays because the office has a casual dress code.",
+      "options": ["don't have to", "doesn't has to", "mustn't", "doesn't have to"],
+      "answer": 3,
+      "explanation": "Chủ ngữ 'He' dùng 'doesn't have to' (sau 'doesn't' giữ nguyên 'have', không dùng 'has')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ students have to bring their own calculators to the maths exam?",
+      "options": ["Do", "Does", "Are", "Must"],
+      "answer": 0,
+      "explanation": "Câu hỏi với 'have to' và chủ ngữ số nhiều 'students' dùng trợ động từ 'Do'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "You ___ (not / talk) during the exam. It is strictly forbidden.",
+      "answer": "mustn't talk",
+      "accept": ["mustn't talk", "must not talk", "can't talk", "cannot talk"],
+      "hint": "Dùng mustn't để diễn tả sự cấm đoán",
+      "explanation": "Bị cấm nghiêm ngặt ('strictly forbidden') → dùng 'mustn't talk' hoặc 'must not talk'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "My sister ___ (have to) get up at 6 a.m. to catch the school bus.",
+      "answer": "has to",
+      "accept": ["has to"],
+      "hint": "Chia 'have to' với chủ ngữ số ít 'My sister'",
+      "explanation": "'My sister' là chủ ngữ số ít → dùng 'has to'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "You ___ (not / have to) buy a ticket — the museum is free today.",
+      "answer": "don't have to",
+      "accept": ["don't have to", "do not have to"],
+      "hint": "Không cần thiết phải làm gì",
+      "explanation": "Bảo tàng miễn phí nên bạn không cần mua vé: 'don't have to' / 'do not have to'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "A: '___ we leave our bags in this room?' — B: 'Yes, you can.'",
+      "answer": "Can",
+      "accept": ["Can"],
+      "hint": "Động từ khuyết thiếu dùng để xin phép",
+      "explanation": "Câu trả lời là 'Yes, you can' → câu hỏi xin phép dùng 'Can'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ Nam have to attend the meeting this afternoon?",
+      "answer": "Does",
+      "accept": ["Does"],
+      "hint": "Trợ động từ cho chủ ngữ số ít 'Nam'",
+      "explanation": "Câu hỏi nghi vấn với 'have to' cho chủ ngữ số ít 'Nam' dùng 'Does'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What time does work start at Linh's new company?",
+      "options": ["8:00 a.m.", "8:30 a.m.", "8:20 a.m.", "9:00 a.m."],
+      "answer": 1,
+      "explanation": "Đoạn 2 ghi rõ: 'Second, work starts at 8:30 a.m.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where did Linh read the office rules?",
+      "options": ["In an email from her colleague", "In a small handbook", "On a notice on the wall", "On the company website"],
+      "answer": 2,
+      "explanation": "Đoạn 1 viết: '\"Before you start, let's look at the notice on the wall so you know our office rules.\"'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What mustn't staff do next to the computers?",
+      "options": ["Drink coffee or tea", "Wear comfortable clothes", "Talk to colleagues", "Eat hot food"],
+      "answer": 3,
+      "explanation": "Đoạn 2 nêu rõ: 'Also, staff mustn't eat hot food next to the computers'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "When can employees work from home if their manager agrees?",
+      "options": ["On Fridays", "On Mondays", "Every day", "On Wednesdays"],
+      "answer": 0,
+      "explanation": "Đoạn 3 viết: 'and they can work from home on Fridays with their manager's permission.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Linh's manager, Mr. Phong, gave her a staff badge at the main entrance.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 1 kể: 'she arrived at the main entrance and met her manager, Mr. Phong. He smiled and gave her a staff badge.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Employees at Linh's company have to wear a uniform every day.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 3 nói rõ: 'employees don't have to wear a uniform — they can wear comfortable, smart clothes.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Employees are allowed to drink coffee or tea at their desks.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 3 viết: 'They can also drink coffee or tea at their desks'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Linh has to bring her own lunch every day because there are no cafés nearby.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 3 nêu: 'she doesn't have to bring lunch every day because there are cheap cafés nearby.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "On which day of the week do students NOT have to wear a school uniform?",
+      "options": ["Monday", "Friday", "Thursday", "Wednesday"],
+      "answer": 1,
+      "explanation": "Emma nói: 'Yes, from Monday to Thursday. On Fridays, we don't have to wear a uniform'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "When can students check their mobile phones at school?",
+      "options": ["During lessons", "During exams", "During the lunch break", "Never at school"],
+      "answer": 2,
+      "explanation": "Emma giải thích: 'However, you can check it during the lunch break.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How many books can a student borrow from the library at one time?",
+      "options": ["Two", "Three", "Five", "Four"],
+      "answer": 3,
+      "explanation": "Emma nói: 'You can borrow up to four books at a time'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Classes at the school start at 8:00 a.m.",
+      "answer": true,
+      "explanation": "Đúng. Emma nói: 'classes start at 8:00 a.m., so we have to be in the classroom on time.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Students are allowed to drink water in the science room.",
+      "answer": false,
+      "explanation": "Sai. Emma dặn: 'You must wear safety glasses, and you mustn't eat or drink anything in there.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "We have to be in the classroom on time.",
+      "explanation": "Chú ý cụm 'have to be' và cụm từ 'on time' (đúng giờ)."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "You mustn't use your phone during lessons.",
+      "explanation": "Nghe kỹ dạng phủ định 'mustn't' và danh từ số nhiều 'lessons'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "On Fridays, we don't have to wear a uniform.",
+      "explanation": "Chú ý 'don't have to' (không cần phải) và 'a uniform'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Học sinh phải đến trường đúng giờ.",
+      "words": ["on", "arrive", "Students", "time.", "at", "must", "school"],
+      "answer": "Students must arrive at school on time.",
+      "explanation": "Cấu trúc bắt buộc: S + must + V-inf + cụm từ chỉ nơi chốn và thời gian."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn không được ăn trong thư viện.",
+      "words": ["in", "eat", "mustn't", "library.", "You", "the"],
+      "answer": "You mustn't eat in the library.",
+      "explanation": "Dùng 'mustn't + V-inf' để diễn đạt điều bị cấm."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chúng tôi không phải làm việc vào Chủ nhật.",
+      "words": ["have", "work", "on", "don't", "Sundays.", "to", "We"],
+      "answer": "We don't have to work on Sundays.",
+      "explanation": "Cấu trúc không cần thiết: We + don't have to + V-inf."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi có thể mượn từ điển của bạn được không?",
+      "words": ["dictionary?", "I", "your", "borrow", "Can"],
+      "answer": "Can I borrow your dictionary?",
+      "explanation": "Câu hỏi xin phép: Can + I + V-inf + ...?"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bạn phải đeo thẻ nhân viên ở trong tòa nhà.",
+      "answer": "You must wear your staff badge inside the building.",
+      "accept": [
+        "You must wear your staff badge inside the building.",
+        "You have to wear your staff badge inside the building.",
+        "You must wear a staff badge inside the building.",
+        "You have to wear a staff badge in the building.",
+        "You must wear your staff badge in the building."
+      ],
+      "explanation": "Dùng 'must wear' hoặc 'have to wear' kết hợp với 'staff badge' (thẻ nhân viên)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy không cần phải mặc đồng phục vào thứ Sáu.",
+      "answer": "She doesn't have to wear a uniform on Fridays.",
+      "accept": [
+        "She doesn't have to wear a uniform on Fridays.",
+        "She does not have to wear a uniform on Fridays.",
+        "She doesn't have to wear a uniform on Friday.",
+        "She does not have to wear a uniform on Friday."
+      ],
+      "explanation": "Chủ ngữ 'She' dùng 'doesn't have to' (không cần phải), không dùng 'mustn't'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi có thể về sớm hôm nay được không?",
+      "answer": "Can I leave early today?",
+      "accept": [
+        "Can I leave early today?",
+        "Can I go home early today?"
+      ],
+      "explanation": "Dùng 'Can I + V-inf...?' để xin phép: 'Can I leave early today?'."
+    }
+  ]
+}

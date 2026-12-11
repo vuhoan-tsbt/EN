@@ -1,0 +1,703 @@
+{
+  "id": 7,
+  "level": "A1",
+  "title": "Food and drink",
+  "titleVi": "Đồ ăn & thức uống",
+  "objectives": [
+    "Gọi tên các món ăn, thức uống và bữa ăn phổ biến trong ngày",
+    "Phân biệt danh từ đếm được và không đếm được trong tiếng Anh",
+    "Sử dụng đúng some / any và đặt câu hỏi số lượng với How much / How many",
+    "Gọi món và mời đồ ăn, thức uống một cách lịch sự bằng would like"
+  ],
+  "vocabulary": [
+    {
+      "word": "breakfast",
+      "ipa": "/ˈbrekfəst/",
+      "pos": "noun",
+      "meaning": "bữa sáng",
+      "example": "I usually have breakfast at seven o'clock.",
+      "exampleVi": "Tôi thường ăn sáng lúc bảy giờ."
+    },
+    {
+      "word": "lunch",
+      "ipa": "/lʌntʃ/",
+      "pos": "noun",
+      "meaning": "bữa trưa",
+      "example": "We have lunch at school at twelve.",
+      "exampleVi": "Chúng tôi ăn trưa ở trường lúc mười hai giờ."
+    },
+    {
+      "word": "dinner",
+      "ipa": "/ˈdɪnə(r)/",
+      "pos": "noun",
+      "meaning": "bữa tối",
+      "example": "My family eats dinner together at seven.",
+      "exampleVi": "Gia đình tôi ăn tối cùng nhau lúc bảy giờ."
+    },
+    {
+      "word": "rice",
+      "ipa": "/raɪs/",
+      "pos": "noun",
+      "meaning": "cơm, gạo",
+      "example": "Vietnamese people eat rice every day.",
+      "exampleVi": "Người Việt Nam ăn cơm mỗi ngày."
+    },
+    {
+      "word": "noodles",
+      "ipa": "/ˈnuːdlz/",
+      "pos": "noun",
+      "meaning": "mì, phở, bún",
+      "example": "I'd like a bowl of chicken noodles, please.",
+      "exampleVi": "Tôi muốn một tô phở gà, làm ơn."
+    },
+    {
+      "word": "bread",
+      "ipa": "/bred/",
+      "pos": "noun",
+      "meaning": "bánh mì",
+      "example": "She eats some bread for breakfast.",
+      "exampleVi": "Cô ấy ăn một ít bánh mì cho bữa sáng."
+    },
+    {
+      "word": "egg",
+      "ipa": "/eɡ/",
+      "pos": "noun",
+      "meaning": "quả trứng",
+      "example": "He eats two eggs every morning.",
+      "exampleVi": "Anh ấy ăn hai quả trứng mỗi sáng."
+    },
+    {
+      "word": "chicken",
+      "ipa": "/ˈtʃɪkɪn/",
+      "pos": "noun",
+      "meaning": "thịt gà",
+      "example": "Do you like rice with chicken?",
+      "exampleVi": "Bạn có thích cơm với thịt gà không?"
+    },
+    {
+      "word": "fish",
+      "ipa": "/fɪʃ/",
+      "pos": "noun",
+      "meaning": "cá",
+      "example": "My mother cooks fish for dinner on Fridays.",
+      "exampleVi": "Mẹ tôi nấu cá cho bữa tối vào các ngày thứ Sáu."
+    },
+    {
+      "word": "meat",
+      "ipa": "/miːt/",
+      "pos": "noun",
+      "meaning": "thịt",
+      "example": "My sister does not eat any meat.",
+      "exampleVi": "Chị gái tôi không ăn chút thịt nào."
+    },
+    {
+      "word": "vegetable",
+      "ipa": "/ˈvedʒtəbl/",
+      "pos": "noun",
+      "meaning": "rau củ",
+      "example": "We buy fresh vegetables at the market.",
+      "exampleVi": "Chúng tôi mua rau củ tươi ở chợ."
+    },
+    {
+      "word": "fruit",
+      "ipa": "/fruːt/",
+      "pos": "noun",
+      "meaning": "trái cây",
+      "example": "I always eat some fruit after lunch.",
+      "exampleVi": "Tôi luôn ăn một ít trái cây sau bữa trưa."
+    },
+    {
+      "word": "apple",
+      "ipa": "/ˈæpl/",
+      "pos": "noun",
+      "meaning": "quả táo",
+      "example": "Would you like an apple?",
+      "exampleVi": "Bạn có muốn một quả táo không?"
+    },
+    {
+      "word": "banana",
+      "ipa": "/bəˈnɑːnə/",
+      "pos": "noun",
+      "meaning": "quả chuối",
+      "example": "She has a banana in her bag.",
+      "exampleVi": "Cô ấy có một quả chuối trong túi."
+    },
+    {
+      "word": "soup",
+      "ipa": "/suːp/",
+      "pos": "noun",
+      "meaning": "súp, canh",
+      "example": "This hot soup is very good.",
+      "exampleVi": "Món súp nóng này rất ngon."
+    },
+    {
+      "word": "water",
+      "ipa": "/ˈwɔːtə(r)/",
+      "pos": "noun",
+      "meaning": "nước lọc",
+      "example": "How much water do you drink every day?",
+      "exampleVi": "Bạn uống bao nhiêu nước mỗi ngày?"
+    },
+    {
+      "word": "tea",
+      "ipa": "/tiː/",
+      "pos": "noun",
+      "meaning": "trà",
+      "example": "My grandfather drinks green tea every morning.",
+      "exampleVi": "Ông tôi uống trà xanh mỗi sáng."
+    },
+    {
+      "word": "coffee",
+      "ipa": "/ˈkɒfi/",
+      "pos": "noun",
+      "meaning": "cà phê",
+      "example": "I'd like a cup of coffee with milk.",
+      "exampleVi": "Tôi muốn một tách cà phê sữa."
+    },
+    {
+      "word": "milk",
+      "ipa": "/mɪlk/",
+      "pos": "noun",
+      "meaning": "sữa",
+      "example": "Children need milk every day.",
+      "exampleVi": "Trẻ em cần sữa mỗi ngày."
+    },
+    {
+      "word": "juice",
+      "ipa": "/dʒuːs/",
+      "pos": "noun",
+      "meaning": "nước ép trái cây",
+      "example": "I'd like some orange juice, please.",
+      "exampleVi": "Làm ơn cho tôi một ít nước cam ép."
+    },
+    {
+      "word": "sugar",
+      "ipa": "/ˈʃʊɡə(r)/",
+      "pos": "noun",
+      "meaning": "đường",
+      "example": "Do you want any sugar in your tea?",
+      "exampleVi": "Bạn có muốn thêm đường vào trà không?"
+    },
+    {
+      "word": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pos": "noun",
+      "meaning": "thực đơn",
+      "example": "Here is the menu. What would you like?",
+      "exampleVi": "Thực đơn đây ạ. Bạn muốn gọi gì?"
+    },
+    {
+      "word": "order",
+      "ipa": "/ˈɔːdə(r)/",
+      "pos": "verb",
+      "meaning": "gọi món, đặt món",
+      "example": "We are ready to order now.",
+      "exampleVi": "Chúng tôi đã sẵn sàng gọi món rồi."
+    },
+    {
+      "word": "delicious",
+      "ipa": "/dɪˈlɪʃəs/",
+      "pos": "adjective",
+      "meaning": "ngon miệng",
+      "example": "The beef noodles are delicious!",
+      "exampleVi": "Món phở bò thật là ngon!"
+    },
+    {
+      "word": "bill",
+      "ipa": "/bɪl/",
+      "pos": "noun",
+      "meaning": "hóa đơn",
+      "example": "Excuse me, the bill, please.",
+      "exampleVi": "Xin lỗi, làm ơn cho chúng tôi hóa đơn."
+    }
+  ],
+  "grammar": {
+    "title": "Danh từ đếm được / không đếm được, some / any, How much / How many & would like",
+    "intro": "Khi nói về đồ ăn và thức uống, tiếng Anh phân biệt rất rõ danh từ đếm được và không đếm được. Điều này quyết định cách bạn dùng a/an, some/any và đặt câu hỏi với How much hay How many. Ngoài ra, cấu trúc would like giúp bạn gọi món và mời đồ ăn một cách lịch sự.",
+    "sections": [
+      {
+        "heading": "1. Danh từ đếm được (Countable) và không đếm được (Uncountable)",
+        "explanation": "Danh từ đếm được có thể đếm từng cái (1, 2, 3...) nên có dạng số ít (dùng a/an) và số nhiều (thêm -s/-es). Danh từ không đếm được thường là chất lỏng, bột, hạt nhỏ hoặc đồ ăn nói chung; chúng không dùng a/an và không thêm -s.",
+        "table": [
+          ["Loại danh từ", "Quy tắc", "Ví dụ"],
+          ["Đếm được (số ít)", "Dùng a / an", "an apple, a banana, an egg"],
+          ["Đếm được (số nhiều)", "Thêm -s / -es", "two apples, three eggs, vegetables"],
+          ["Không đếm được", "Không dùng a/an, không thêm -s", "rice, bread, water, milk, coffee, sugar, meat, soup"]
+        ],
+        "examples": [
+          { "en": "I eat an apple every day.", "vi": "Tôi ăn một quả táo mỗi ngày." },
+          { "en": "She buys three bananas.", "vi": "Cô ấy mua ba quả chuối." },
+          { "en": "We drink water with our meals.", "vi": "Chúng tôi uống nước trong bữa ăn." }
+        ]
+      },
+      {
+        "heading": "2. Cách dùng some và any",
+        "explanation": "Cả some và any đều có nghĩa là 'một ít, một vài' và đi được với cả danh từ đếm được số nhiều lẫn danh từ không đếm được. Dùng some trong câu khẳng định (và câu mời/đề nghị lịch sự); dùng any trong câu phủ định và câu hỏi thông thường.",
+        "table": [
+          ["Loại câu", "Từ dùng", "Ví dụ"],
+          ["Khẳng định (+)", "some", "I have some rice and some eggs."],
+          ["Phủ định (-)", "any", "We don't have any milk."],
+          ["Câu hỏi thông thường (?)", "any", "Do you have any apples?"],
+          ["Câu mời / đề nghị lịch sự", "some", "Would you like some tea?"]
+        ],
+        "examples": [
+          { "en": "He eats some bread for breakfast.", "vi": "Anh ấy ăn một ít bánh mì vào bữa sáng." },
+          { "en": "I don't want any sugar in my coffee.", "vi": "Tôi không muốn thêm đường vào cà phê." },
+          { "en": "Do you have any orange juice?", "vi": "Bạn có nước cam ép không?" },
+          { "en": "Would you like some water?", "vi": "Bạn có muốn một chút nước không?" }
+        ]
+      },
+      {
+        "heading": "3. Hỏi số lượng với How many và How much",
+        "explanation": "Dùng How many + danh từ đếm được số nhiều để hỏi 'bao nhiêu (cái/quả...)'. Dùng How much + danh từ không đếm được để hỏi 'bao nhiêu (lượng)' hoặc hỏi giá tiền.",
+        "table": [
+          ["Cấu trúc", "Đi với", "Ví dụ"],
+          ["How many + N số nhiều", "Danh từ đếm được", "How many eggs do you eat?"],
+          ["How much + N không đếm được", "Danh từ không đếm được", "How much water do you drink?"],
+          ["How much is / are ...?", "Hỏi giá tiền", "How much is the soup?"]
+        ],
+        "examples": [
+          { "en": "How many apples do you want?", "vi": "Bạn muốn bao nhiêu quả táo?" },
+          { "en": "How much coffee does your father drink?", "vi": "Bố bạn uống bao nhiêu cà phê?" },
+          { "en": "How much is a cup of tea?", "vi": "Một tách trà giá bao nhiêu?" }
+        ]
+      },
+      {
+        "heading": "4. Gọi món và mời lịch sự với would like ('d like)",
+        "explanation": "Would like (viết tắt là 'd like) có nghĩa là 'muốn', lịch sự hơn want rất nhiều và rất hay dùng ở quán cà phê hay nhà hàng. Cấu trúc: S + would like + danh từ / to V. Để mời ai đó, dùng Would you like...?",
+        "table": [
+          ["Chức năng", "Cấu trúc", "Ví dụ"],
+          ["Gọi món / Nói mong muốn", "I'd like + N / to V", "I'd like some chicken soup, please."],
+          ["Mời lịch sự", "Would you like + N / to V?", "Would you like some coffee?"],
+          ["Trả lời đồng ý / từ chối", "Yes, please. / No, thank you.", "Yes, please. / No, thanks."]
+        ],
+        "examples": [
+          { "en": "I'd like a bowl of noodles, please.", "vi": "Làm ơn cho tôi một tô mì." },
+          { "en": "Would you like some milk in your tea?", "vi": "Bạn có muốn thêm sữa vào trà không?" },
+          { "en": "What would you like to drink?", "vi": "Bạn muốn uống gì?" }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay thêm -s hoặc dùng a/an trước danh từ không đếm được như bread, rice, water: ❌ a bread / rices → ✅ some bread / rice.",
+      "Trong câu mời lịch sự với Would you like...?, ta dùng some chứ không dùng any: ❌ Would you like any tea? → ✅ Would you like some tea?",
+      "Phân biệt I like (tôi thích nói chung) và I'd like (tôi muốn ngay lúc này): ở nhà hàng hãy nói ✅ I'd like a coffee, please (không nói ❌ I like a coffee).",
+      "Muốn đếm danh từ không đếm được, hãy dùng đơn vị chứa như a cup of coffee (một tách cà phê), a glass of water (một ly nước), a bowl of soup (một tô súp)."
+    ]
+  },
+  "reading": {
+    "title": "Meals in Minh's Family",
+    "text": "Minh lives in Da Nang with his parents and his little sister, Hoa. His family loves fresh food and home-cooked meals. Every morning, Minh has breakfast at 6:30. He usually eats some bread with two eggs and drinks a glass of milk. Hoa does not like milk, so she drinks some orange juice and eats a banana.\n\nAt 12:00, Minh has lunch at his school canteen. He often eats rice with chicken or fish and some vegetables. He also likes hot soup. After lunch, he eats an apple and drinks some water. He never drinks coffee because he is twelve years old.\n\nIn the evening, the family has dinner together at 7:00. Sometimes they go to a small Vietnamese restaurant near their house. They read the menu and order beef noodles or chicken soup. Minh's father always asks for hot tea with no sugar. The food at the restaurant is delicious and cheap, so the bill is small.",
+    "translation": "Minh sống ở Đà Nẵng cùng bố mẹ và em gái nhỏ là Hoa. Gia đình cậu ấy yêu thích đồ ăn tươi ngon và những bữa cơm nấu tại nhà. Mỗi sáng, Minh ăn sáng lúc 6 giờ 30. Cậu ấy thường ăn một ít bánh mì với hai quả trứng và uống một ly sữa. Hoa không thích sữa nên cô bé uống một ít nước cam ép và ăn một quả chuối.\n\nVào lúc 12 giờ, Minh ăn trưa ở căng-tin trường. Cậu ấy thường ăn cơm với thịt gà hoặc cá và một ít rau củ. Cậu ấy cũng thích súp nóng. Sau bữa trưa, cậu ấy ăn một quả táo và uống một ít nước lọc. Cậu ấy không bao giờ uống cà phê vì cậu mới mười hai tuổi.\n\nVào buổi tối, cả gia đình ăn tối cùng nhau lúc 7 giờ. Thỉnh thoảng họ đến một nhà hàng Việt Nam nhỏ gần nhà. Họ xem thực đơn và gọi phở bò hoặc súp gà. Bố của Minh luôn gọi trà nóng không đường. Đồ ăn ở nhà hàng rất ngon và rẻ, nên hóa đơn không đắt."
+  },
+  "listening": {
+    "title": "At a Café",
+    "context": "Lan và người bạn người Anh tên David đang gọi món tại một quán cà phê nhỏ.",
+    "lines": [
+      { "speaker": "Waiter", "gender": "male", "text": "Good afternoon! Welcome to Sun Café. Here is the menu." },
+      { "speaker": "Lan", "gender": "female", "text": "Thank you. Hmm, the food looks delicious." },
+      { "speaker": "Waiter", "gender": "male", "text": "Are you ready to order?" },
+      { "speaker": "Lan", "gender": "female", "text": "Yes, please. I'd like a bowl of chicken soup and some bread." },
+      { "speaker": "Waiter", "gender": "male", "text": "And what would you like to drink?" },
+      { "speaker": "Lan", "gender": "female", "text": "Do you have any apple juice?" },
+      { "speaker": "Waiter", "gender": "male", "text": "Sorry, we don't have any apple juice today. We have orange juice and iced tea." },
+      { "speaker": "Lan", "gender": "female", "text": "Okay, I'd like some iced tea, please. No sugar." },
+      { "speaker": "Waiter", "gender": "male", "text": "Sure. And what about you, sir?" },
+      { "speaker": "David", "gender": "male", "text": "I'd like some noodles with meat and vegetables, please." },
+      { "speaker": "Waiter", "gender": "male", "text": "Would you like some coffee or tea?" },
+      { "speaker": "David", "gender": "male", "text": "I'd like a cup of hot coffee with milk and a little sugar." },
+      { "speaker": "Waiter", "gender": "male", "text": "Great. Anything else?" },
+      { "speaker": "Lan", "gender": "female", "text": "No, thank you. That's all for now." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph about what you eat and drink every day (breakfast, lunch, and dinner) and your favourite food.",
+    "promptVi": "Viết một đoạn văn ngắn về những gì bạn ăn và uống mỗi ngày (bữa sáng, bữa trưa và bữa tối) cùng món ăn yêu thích của bạn.",
+    "minWords": 45,
+    "checklist": [
+      "Nêu rõ bạn ăn và uống gì cho bữa sáng, bữa trưa và bữa tối",
+      "Sử dụng ít nhất 5 từ vựng về đồ ăn, thức uống trong bài",
+      "Dùng đúng some / any hoặc a / an với danh từ đếm được và không đếm được",
+      "Nêu món ăn hoặc thức uống yêu thích của bạn"
+    ],
+    "usefulPhrases": [
+      "For breakfast, I usually have ...",
+      "I eat some ... and drink ...",
+      "For lunch, I often eat ...",
+      "I don't eat any ...",
+      "In the evening, my family has dinner at ...",
+      "My favourite food is ... because it is delicious."
+    ],
+    "sampleAnswer": "Every day, I eat simple and healthy food. For breakfast, I usually have some bread with an egg and a glass of milk. For lunch, I eat rice with chicken or fish and some vegetables. I don't drink any coffee, so I always drink water or green tea. In the evening, my family has dinner at seven o'clock. My favourite food is beef noodles because it is hot and delicious."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You eat this meal in the morning. What is it?",
+      "options": ["breakfast", "lunch", "dinner", "menu"],
+      "answer": 0,
+      "explanation": "Breakfast là bữa ăn vào buổi sáng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Which word is a drink?",
+      "options": ["bread", "juice", "chicken", "egg"],
+      "answer": 1,
+      "explanation": "Juice (nước ép trái cây) là thức uống; ba từ còn lại là đồ ăn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "At a restaurant, you read the ___ to choose your food.",
+      "options": ["bill", "sugar", "menu", "soup"],
+      "answer": 2,
+      "explanation": "Menu là thực đơn dùng để chọn món ăn ở nhà hàng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "This beef noodle soup is very good! It is ___.",
+      "options": ["hungry", "small", "cold", "delicious"],
+      "answer": 3,
+      "explanation": "Delicious nghĩa là ngon miệng, đồng nghĩa với very good khi nói về đồ ăn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "At the end of a meal in a restaurant, you ask for the ___ to pay.",
+      "options": ["bill", "menu", "order", "lunch"],
+      "answer": 0,
+      "explanation": "Bill là hóa đơn để thanh toán sau khi ăn xong."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Apples and bananas are types of ___.",
+      "options": ["meat", "fruit", "soup", "tea"],
+      "answer": 1,
+      "explanation": "Táo (apples) và chuối (bananas) đều là trái cây (fruit)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Vietnamese people usually eat ___ with fish or meat for lunch.",
+      "answer": "rice",
+      "accept": ["rice"],
+      "hint": "Cơm (4 chữ cái, bắt đầu bằng r)",
+      "explanation": "Rice nghĩa là cơm, món ăn chính quen thuộc với cá hoặc thịt."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Are you ready to ___ your food now?",
+      "answer": "order",
+      "accept": ["order"],
+      "hint": "Động từ 'gọi món' (5 chữ cái)",
+      "explanation": "Order là động từ nghĩa là gọi món, đặt món."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My coffee is too bitter. I need some ___ in it.",
+      "answer": "sugar",
+      "accept": ["sugar"],
+      "hint": "Đường (5 chữ cái, bắt đầu bằng s)",
+      "explanation": "Sugar là đường, dùng để làm cà phê ngọt hơn."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We always eat fresh ___ like carrots and tomatoes.",
+      "answer": "vegetables",
+      "accept": ["vegetables", "vegetable"],
+      "hint": "Rau củ (số nhiều)",
+      "explanation": "Vegetables là rau củ, như cà rốt và cà chua."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Which noun is UNCOUNTABLE (không đếm được)?",
+      "options": ["apple", "egg", "bread", "banana"],
+      "answer": 2,
+      "explanation": "Bread (bánh mì) là danh từ không đếm được trong tiếng Anh."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I usually have ___ rice and fish for dinner.",
+      "options": ["a", "an", "any", "some"],
+      "answer": 3,
+      "explanation": "Câu khẳng định với danh từ không đếm được 'rice' dùng 'some'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We don't have ___ milk in the fridge.",
+      "options": ["any", "some", "a", "an"],
+      "answer": 0,
+      "explanation": "Trong câu phủ định (don't have), ta dùng 'any'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ eggs do you eat every week?",
+      "options": ["How much", "How many", "What", "How"],
+      "answer": 1,
+      "explanation": "Eggs là danh từ đếm được số nhiều nên dùng 'How many'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ water do you drink every day?",
+      "options": ["How many", "How old", "How much", "What many"],
+      "answer": 2,
+      "explanation": "Water là danh từ không đếm được nên dùng 'How much'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Would you like ___ tea?",
+      "options": ["any", "a", "an", "some"],
+      "answer": 3,
+      "explanation": "Trong câu mời lịch sự với Would you like...?, ta dùng 'some'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ a bowl of chicken soup, please.",
+      "options": ["I'd like", "I like", "I would", "I am like"],
+      "answer": 0,
+      "explanation": "Dùng 'I'd like' (I would like) để gọi món lịch sự ở nhà hàng."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Do you have ___ orange juice?",
+      "options": ["some", "any", "a", "many"],
+      "answer": 1,
+      "explanation": "Trong câu hỏi thông thường (Do you have...?), ta dùng 'any'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She eats ___ apple after lunch every day.",
+      "answer": "an",
+      "accept": ["an"],
+      "hint": "Mạo từ trước nguyên âm",
+      "explanation": "Apple là danh từ đếm được số ít bắt đầu bằng nguyên âm nên dùng 'an'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "How ___ sugar do you want in your coffee?",
+      "answer": "much",
+      "accept": ["much"],
+      "hint": "sugar không đếm được",
+      "explanation": "Sugar là danh từ không đếm được nên dùng 'How much'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "How ___ bananas do you need?",
+      "answer": "many",
+      "accept": ["many"],
+      "hint": "bananas đếm được số nhiều",
+      "explanation": "Bananas là danh từ đếm được số nhiều nên dùng 'How many'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ you like some water?",
+      "answer": "Would",
+      "accept": ["Would", "would"],
+      "hint": "Câu mời lịch sự",
+      "explanation": "Cấu trúc mời lịch sự là 'Would you like...?'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What does Minh usually eat for breakfast?",
+      "options": ["Rice and chicken", "Noodles and soup", "Bread and two eggs", "A banana and an apple"],
+      "answer": 2,
+      "explanation": "Bài đọc viết: 'He usually eats some bread with two eggs and drinks a glass of milk.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What does Hoa drink in the morning?",
+      "options": ["Milk", "Water", "Tea", "Orange juice"],
+      "answer": 3,
+      "explanation": "Hoa không thích sữa nên cô bé uống nước cam ép ('she drinks some orange juice')."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where does Minh have lunch?",
+      "options": ["At his school canteen", "At home", "At a small restaurant", "At a café"],
+      "answer": 0,
+      "explanation": "Bài đọc nêu rõ: 'At 12:00, Minh has lunch at his school canteen.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why does Minh never drink coffee?",
+      "options": ["Because it is expensive", "Because he is twelve years old", "Because he doesn't like sugar", "Because his school doesn't have coffee"],
+      "answer": 1,
+      "explanation": "Bài đọc viết: 'He never drinks coffee because he is twelve years old.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What does Minh's father always ask for at the restaurant?",
+      "options": ["Iced coffee with milk", "Orange juice", "Hot tea with no sugar", "Cold water"],
+      "answer": 2,
+      "explanation": "Bài đọc viết: 'Minh's father always asks for hot tea with no sugar.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh lives in Da Nang with his parents and his little sister.",
+      "answer": true,
+      "explanation": "Đúng. Câu đầu tiên của bài đọc viết: 'Minh lives in Da Nang with his parents and his little sister, Hoa.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh eats a banana after lunch.",
+      "answer": false,
+      "explanation": "Sai. Sau bữa trưa Minh ăn một quả táo ('After lunch, he eats an apple'), còn Hoa mới ăn chuối vào buổi sáng."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The Vietnamese restaurant near their house is cheap.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc viết: 'The food at the restaurant is delicious and cheap, so the bill is small.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What food does Lan order?",
+      "options": ["Noodles with meat", "Rice and fish", "An apple and a banana", "Chicken soup and some bread"],
+      "answer": 3,
+      "explanation": "Lan nói: 'I'd like a bowl of chicken soup and some bread.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why does Lan NOT order apple juice?",
+      "options": ["The café doesn't have any apple juice today.", "It is too expensive.", "She doesn't like apple juice.", "David wants orange juice."],
+      "answer": 0,
+      "explanation": "Người phục vụ nói: 'Sorry, we don't have any apple juice today.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What does David order to drink?",
+      "options": ["Iced tea with no sugar", "Hot coffee with milk and a little sugar", "Orange juice", "Green tea"],
+      "answer": 1,
+      "explanation": "David nói: 'I'd like a cup of hot coffee with milk and a little sugar.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Lan wants sugar in her iced tea.",
+      "answer": false,
+      "explanation": "Sai. Lan nói rõ: 'I'd like some iced tea, please. No sugar.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "David orders noodles with meat and vegetables.",
+      "answer": true,
+      "explanation": "Đúng. David nói: 'I'd like some noodles with meat and vegetables, please.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Are you ready to order?",
+      "explanation": "Câu hỏi quen thuộc của phục vụ khi khách sẵn sàng gọi món."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Would you like some coffee or tea?",
+      "explanation": "Câu mời lịch sự với Would you like và some."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "We don't have any apple juice today.",
+      "explanation": "Câu phủ định dùng any trước danh từ không đếm được apple juice."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi muốn một tách cà phê, làm ơn.",
+      "words": ["coffee,", "I'd", "of", "like", "cup", "a", "please."],
+      "answer": "I'd like a cup of coffee, please.",
+      "explanation": "Cấu trúc gọi món lịch sự: I'd like + a cup of coffee, please."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn ăn bao nhiêu quả trứng mỗi tuần?",
+      "words": ["do", "eggs", "every", "How", "eat", "many", "you", "week?"],
+      "answer": "How many eggs do you eat every week?",
+      "explanation": "Câu hỏi số lượng với danh từ đếm được số nhiều: How many + eggs + do you eat...?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chúng tôi không có chút sữa nào.",
+      "words": ["have", "milk.", "don't", "any", "We"],
+      "answer": "We don't have any milk.",
+      "explanation": "Câu phủ định thì hiện tại đơn dùng don't have + any + danh từ không đếm được."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn có muốn một ít nước cam ép không?",
+      "words": ["some", "you", "orange", "Would", "juice?", "like"],
+      "answer": "Would you like some orange juice?",
+      "explanation": "Câu mời lịch sự dùng Would you like + some + danh từ."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi muốn một ít súp gà.",
+      "answer": "I'd like some chicken soup.",
+      "accept": [
+        "I'd like some chicken soup.",
+        "I would like some chicken soup.",
+        "I'd like some chicken soup, please.",
+        "I would like some chicken soup, please."
+      ],
+      "explanation": "Dùng I'd like / I would like + some + chicken soup (không đếm được)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bạn uống bao nhiêu nước mỗi ngày?",
+      "answer": "How much water do you drink every day?",
+      "accept": [
+        "How much water do you drink every day?",
+        "How much water do you drink each day?"
+      ],
+      "explanation": "Water không đếm được nên dùng How much water + do you drink every day?"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bạn có trà xanh không?",
+      "answer": "Do you have any green tea?",
+      "accept": [
+        "Do you have any green tea?",
+        "Do you have green tea?"
+      ],
+      "explanation": "Câu hỏi thông thường dùng Do you have + any + danh từ không đếm được."
+    }
+  ]
+}

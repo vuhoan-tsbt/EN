@@ -1,0 +1,715 @@
+{
+  "id": 15,
+  "level": "A2",
+  "title": "Health and the body",
+  "titleVi": "Sức khỏe & cơ thể",
+  "objectives": [
+    "Gọi tên các bộ phận cơ thể và các triệu chứng, bệnh thường gặp bằng tiếng Anh",
+    "Hỏi thăm sức khỏe với 'What's the matter?' và miêu tả triệu chứng tại phòng khám",
+    "Đưa ra lời khuyên về sức khỏe bằng 'should / shouldn't' và câu mệnh lệnh",
+    "Đọc, nghe hiểu và viết lời khuyên về cách chăm sóc sức khỏe và lối sống lành mạnh"
+  ],
+  "vocabulary": [
+    {
+      "word": "headache",
+      "ipa": "/ˈhedeɪk/",
+      "pos": "noun",
+      "meaning": "cơn đau đầu",
+      "example": "I have a terrible headache after looking at my screen all day.",
+      "exampleVi": "Tôi bị đau đầu dữ dội sau khi nhìn màn hình cả ngày."
+    },
+    {
+      "word": "stomachache",
+      "ipa": "/ˈstʌməkeɪk/",
+      "pos": "noun",
+      "meaning": "cơn đau bụng",
+      "example": "He ate too much fast food and got a stomachache.",
+      "exampleVi": "Anh ấy ăn quá nhiều đồ ăn nhanh và bị đau bụng."
+    },
+    {
+      "word": "toothache",
+      "ipa": "/ˈtuːθeɪk/",
+      "pos": "noun",
+      "meaning": "cơn đau răng",
+      "example": "You should see a dentist if you have a bad toothache.",
+      "exampleVi": "Bạn nên đi khám nha sĩ nếu bạn bị đau răng nặng."
+    },
+    {
+      "word": "backache",
+      "ipa": "/ˈbækeɪk/",
+      "pos": "noun",
+      "meaning": "cơn đau lưng",
+      "example": "Sitting in an old chair gave me a backache.",
+      "exampleVi": "Ngồi trên một chiếc ghế cũ khiến tôi bị đau lưng."
+    },
+    {
+      "word": "fever",
+      "ipa": "/ˈfiːvə(r)/",
+      "pos": "noun",
+      "meaning": "cơn sốt",
+      "example": "My little sister has a high fever, so she is staying in bed.",
+      "exampleVi": "Em gái tôi bị sốt cao nên em ấy đang nằm nghỉ trên giường."
+    },
+    {
+      "word": "cough",
+      "ipa": "/kɒf/",
+      "pos": "noun",
+      "meaning": "cơn ho",
+      "example": "Drink some warm tea with honey for your cough.",
+      "exampleVi": "Hãy uống một chút trà ấm với mật ong để dịu cơn ho."
+    },
+    {
+      "word": "sore throat",
+      "ipa": "/ˌsɔː ˈθrəʊt/",
+      "pos": "noun",
+      "meaning": "đau họng",
+      "example": "I have a sore throat and it is hard to speak loudly.",
+      "exampleVi": "Tôi bị đau họng và rất khó nói to."
+    },
+    {
+      "word": "cold",
+      "ipa": "/kəʊld/",
+      "pos": "noun",
+      "meaning": "bệnh cảm lạnh",
+      "example": "She caught a cold because she walked home in the rain.",
+      "exampleVi": "Cô ấy bị cảm lạnh vì đi bộ về nhà dưới trời mưa."
+    },
+    {
+      "word": "flu",
+      "ipa": "/fluː/",
+      "pos": "noun",
+      "meaning": "bệnh cúm",
+      "example": "Many people get the flu in the winter.",
+      "exampleVi": "Nhiều người bị cúm vào mùa đông."
+    },
+    {
+      "word": "temperature",
+      "ipa": "/ˈtemprətʃə(r)/",
+      "pos": "noun",
+      "meaning": "nhiệt độ cơ thể, cơn sốt",
+      "example": "The nurse checked my temperature and said it was 38.5 degrees.",
+      "exampleVi": "Y tá đo nhiệt độ của tôi và nói là 38,5 độ."
+    },
+    {
+      "word": "pain",
+      "ipa": "/peɪn/",
+      "pos": "noun",
+      "meaning": "cơn đau, sự đau nhức",
+      "example": "I have a sharp pain in my left leg after running.",
+      "exampleVi": "Tôi bị đau nhói ở chân trái sau khi chạy bộ."
+    },
+    {
+      "word": "hurt",
+      "ipa": "/hɜːt/",
+      "pos": "verb",
+      "meaning": "đau, làm đau",
+      "example": "My eyes hurt when I read in a dark room.",
+      "exampleVi": "Mắt tôi bị đau khi tôi đọc sách trong phòng tối."
+    },
+    {
+      "word": "shoulder",
+      "ipa": "/ˈʃəʊldə(r)/",
+      "pos": "noun",
+      "meaning": "vai",
+      "example": "My right shoulder hurts because I carried a heavy bag.",
+      "exampleVi": "Vai phải của tôi bị đau vì tôi đã mang một chiếc túi nặng."
+    },
+    {
+      "word": "knee",
+      "ipa": "/niː/",
+      "pos": "noun",
+      "meaning": "đầu gối",
+      "example": "He fell off his bike and hurt his knee.",
+      "exampleVi": "Cậu ấy ngã xe đạp và bị đau đầu gối."
+    },
+    {
+      "word": "neck",
+      "ipa": "/nek/",
+      "pos": "noun",
+      "meaning": "cổ",
+      "example": "Wear a scarf around your neck when it is windy.",
+      "exampleVi": "Hãy quàng khăn quanh cổ khi trời có gió."
+    },
+    {
+      "word": "stomach",
+      "ipa": "/ˈstʌmək/",
+      "pos": "noun",
+      "meaning": "bụng, dạ dày",
+      "example": "Take this medicine on a full stomach after lunch.",
+      "exampleVi": "Hãy uống thuốc này khi no bụng sau bữa trưa."
+    },
+    {
+      "word": "heart",
+      "ipa": "/hɑːt/",
+      "pos": "noun",
+      "meaning": "trái tim",
+      "example": "Walking every day is very good for your heart.",
+      "exampleVi": "Đi bộ mỗi ngày rất tốt cho trái tim của bạn."
+    },
+    {
+      "word": "medicine",
+      "ipa": "/ˈmedsn/",
+      "pos": "noun",
+      "meaning": "thuốc uống",
+      "example": "Take this medicine twice a day after meals.",
+      "exampleVi": "Hãy uống loại thuốc này hai lần một ngày sau bữa ăn."
+    },
+    {
+      "word": "pill",
+      "ipa": "/pɪl/",
+      "pos": "noun",
+      "meaning": "viên thuốc",
+      "example": "The doctor told me to take one pill every morning.",
+      "exampleVi": "Bác sĩ bảo tôi uống một viên thuốc vào mỗi buổi sáng."
+    },
+    {
+      "word": "prescription",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "pos": "noun",
+      "meaning": "đơn thuốc",
+      "example": "The doctor wrote a prescription for my sore throat.",
+      "exampleVi": "Bác sĩ đã kê một đơn thuốc cho chứng đau họng của tôi."
+    },
+    {
+      "word": "pharmacy",
+      "ipa": "/ˈfɑːməsi/",
+      "pos": "noun",
+      "meaning": "hiệu thuốc",
+      "example": "There is a pharmacy next to the hospital.",
+      "exampleVi": "Có một hiệu thuốc ngay bên cạnh bệnh viện."
+    },
+    {
+      "word": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pos": "noun",
+      "meaning": "cuộc hẹn (khám bệnh)",
+      "example": "I made an appointment with my doctor for Tuesday morning.",
+      "exampleVi": "Tôi đã đặt lịch hẹn với bác sĩ vào sáng thứ Ba."
+    },
+    {
+      "word": "patient",
+      "ipa": "/ˈpeɪʃnt/",
+      "pos": "noun",
+      "meaning": "bệnh nhân",
+      "example": "The doctor always listens carefully to every patient.",
+      "exampleVi": "Bác sĩ luôn lắng nghe cẩn thận từng bệnh nhân."
+    },
+    {
+      "word": "rest",
+      "ipa": "/rest/",
+      "pos": "verb",
+      "meaning": "nghỉ ngơi",
+      "example": "You look exhausted, so you should rest for a few hours.",
+      "exampleVi": "Bạn trông kiệt sức rồi, vì vậy bạn nên nghỉ ngơi vài tiếng."
+    },
+    {
+      "word": "healthy",
+      "ipa": "/ˈhelθi/",
+      "pos": "adjective",
+      "meaning": "khỏe mạnh, lành mạnh",
+      "example": "Eating fresh vegetables helps you stay healthy.",
+      "exampleVi": "Ăn rau tươi giúp bạn luôn khỏe mạnh."
+    },
+    {
+      "word": "fit",
+      "ipa": "/fɪt/",
+      "pos": "adjective",
+      "meaning": "cân đối, khỏe khoắn",
+      "example": "She swims three times a week to keep fit.",
+      "exampleVi": "Cô ấy bơi ba lần một tuần để giữ dáng khỏe khoắn."
+    },
+    {
+      "word": "diet",
+      "ipa": "/ˈdaɪət/",
+      "pos": "noun",
+      "meaning": "chế độ ăn uống",
+      "example": "A balanced diet includes fruit, vegetables, and enough water.",
+      "exampleVi": "Một chế độ ăn cân bằng bao gồm trái cây, rau củ và đủ nước."
+    },
+    {
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pos": "noun",
+      "meaning": "việc tập thể dục",
+      "example": "Regular exercise gives you more energy during the day.",
+      "exampleVi": "Tập thể dục đều đặn mang lại cho bạn nhiều năng lượng hơn trong ngày."
+    }
+  ],
+  "grammar": {
+    "title": "Should / shouldn't, câu mệnh lệnh & What's the matter?",
+    "intro": "Khi ai đó bị ốm hoặc cần cải thiện sức khỏe, chúng ta thường hỏi thăm bằng 'What's the matter?', sau đó đưa ra lời khuyên với 'should / shouldn't' hoặc hướng dẫn trực tiếp bằng câu mệnh lệnh (imperatives). Đây là những cấu trúc rất phổ biến trong giao tiếp hằng ngày và khi đi khám bác sĩ.",
+    "sections": [
+      {
+        "heading": "1. Đưa ra lời khuyên với should / shouldn't",
+        "explanation": "Dùng 'should' (nên) để khuyên ai đó làm việc tốt, và 'shouldn't' (không nên) để khuyên không làm việc gì đó. Sau 'should / shouldn't' luôn là động từ nguyên thể không 'to', và dạng của 'should' giữ nguyên cho mọi chủ ngữ.",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + should + V-inf", "You should drink more water."],
+          ["Phủ định", "S + shouldn't + V-inf", "He shouldn't stay up late."],
+          ["Nghi vấn", "Should + S + V-inf?", "Should I see a doctor?"],
+          ["Trả lời ngắn", "Yes, S should. / No, S shouldn't.", "Yes, you should. / No, you shouldn't."]
+        ],
+        "examples": [
+          { "en": "You have a fever. You should stay in bed and rest.", "vi": "Bạn bị sốt rồi. Bạn nên nằm trên giường và nghỉ ngơi." },
+          { "en": "She shouldn't eat too much sugar because it is bad for her teeth.", "vi": "Cô ấy không nên ăn quá nhiều đường vì nó có hại cho răng." },
+          { "en": "What should I do for a sore throat?", "vi": "Tôi nên làm gì khi bị đau họng?" }
+        ]
+      },
+      {
+        "heading": "2. Câu mệnh lệnh (Imperatives)",
+        "explanation": "Câu mệnh lệnh dùng để đưa ra chỉ dẫn, lời khuyên trực tiếp (như bác sĩ dặn bệnh nhân) hoặc lời nhắc nhở. Câu mệnh lệnh không có chủ ngữ ở đầu câu: bắt đầu bằng động từ nguyên thể ở thể khẳng định, hoặc 'Don't + động từ nguyên thể' ở thể phủ định.",
+        "table": [
+          ["Loại câu", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "V-inf (+ tân ngữ)", "Take two pills after dinner."],
+          ["Phủ định", "Don't + V-inf (+ tân ngữ)", "Don't drink cold water."],
+          ["Lịch sự hơn", "Please + V-inf / Don't + V-inf, please.", "Please sit down and relax."]
+        ],
+        "examples": [
+          { "en": "Wash your hands before every meal.", "vi": "Hãy rửa tay trước mỗi bữa ăn." },
+          { "en": "Don't lift heavy boxes when you have a backache.", "vi": "Đừng nâng hộp nặng khi bạn đang bị đau lưng." },
+          { "en": "Get eight hours of sleep every night.", "vi": "Hãy ngủ đủ tám tiếng mỗi đêm." }
+        ]
+      },
+      {
+        "heading": "3. Hỏi và nói về vấn đề sức khỏe (What's the matter?)",
+        "explanation": "Để hỏi ai đó có chuyện gì hay bị đau ở đâu, dùng 'What's the matter?' hoặc 'What's wrong?'. Khi trả lời về bệnh hoặc triệu chứng, chúng ta thường dùng 'I have a + tên bệnh', 'My + bộ phận cơ thể + hurt(s)', hoặc 'I feel + tính từ'.",
+        "table": [
+          ["Mẫu câu", "Cách dùng", "Ví dụ"],
+          ["What's the matter (with ...)?", "Hỏi thăm khi thấy ai đó không ổn", "What's the matter with Nam?"],
+          ["S + have / has + a + triệu chứng", "Nói mình bị bệnh / cơn đau gì", "I have a headache / a cold / a fever."],
+          ["My + bộ phận + hurt / hurts", "Nói bộ phận cơ thể nào bị đau", "My knee hurts. / My shoulders hurt."],
+          ["S + feel + tính từ", "Diễn tả cảm giác cơ thể", "I feel tired and weak."]
+        ],
+        "examples": [
+          { "en": "What's the matter? You look very pale.", "vi": "Có chuyện gì vậy? Trông bạn rất nhợt nhạt." },
+          { "en": "I have a terrible stomachache and I feel sick.", "vi": "Tôi bị đau bụng dữ dội và tôi thấy buồn nôn." },
+          { "en": "My neck hurts after sleeping on a hard pillow.", "vi": "Cổ tôi bị đau sau khi ngủ trên một chiếc gối cứng." }
+        ]
+      }
+    ],
+    "tips": [
+      "Không bao giờ dùng 'to' sau 'should / shouldn't': ❌ You should to take medicine → ✅ You should take medicine.",
+      "Không thêm '-s' vào 'should' hay động từ chính với chủ ngữ 'he / she / it': ❌ She shoulds rests → ✅ She should rest.",
+      "Nhớ dùng mạo từ 'a' trước các danh từ chỉ triệu chứng thông thường như headache, cold, fever, cough, sore throat: ❌ I have headache → ✅ I have a headache. (Riêng 'flu' thường dùng 'the flu' hoặc 'flu').",
+      "Chú ý chia động từ 'hurt' theo số ít/nhiều của bộ phận cơ thể: My knee hurts (số ít) nhưng My knees hurt (số nhiều)."
+    ]
+  },
+  "reading": {
+    "title": "Simple Habits for a Healthier Life",
+    "text": "Last year, Minh worked in an office for ten hours every day. He sat at his desk all morning and afternoon, and he rarely did any exercise. In the evening, he was too tired to cook, so he ordered fast food and stayed up late watching videos. Soon, he started having problems. He often had a terrible headache and a bad backache, and his neck and shoulders hurt almost every week. He also caught two colds in one winter.\n\nIn January, Minh made an appointment with his doctor. The doctor checked Minh carefully and gave him some clear advice. \"You don't need strong medicine,\" she said. \"You should change your daily habits. First, stand up and stretch your back and shoulders every hour at work. Second, do thirty minutes of exercise four times a week to keep your heart strong and stay fit. Third, eat a healthy diet with more vegetables, fruit, and water. Don't eat heavy fast food late at night, and don't look at your phone in bed.\"\n\nMinh followed the doctor's advice. Now he walks to the park every morning before work and cooks simple meals at home. He sleeps eight hours a night and feels much happier and stronger than before.",
+    "translation": "Năm ngoái, Minh làm việc trong văn phòng mười tiếng mỗi ngày. Anh ấy ngồi ở bàn làm việc suốt buổi sáng và buổi chiều, và anh ấy hiếm khi tập thể dục. Vào buổi tối, anh ấy quá mệt để nấu ăn, vì vậy anh ấy đặt đồ ăn nhanh và thức khuya xem video. Chẳng bao lâu sau, anh ấy bắt đầu gặp vấn đề. Anh ấy thường bị đau đầu dữ dội và đau lưng nặng, còn cổ và vai anh ấy đau nhức hầu như mỗi tuần. Anh ấy cũng bị cảm lạnh hai lần trong một mùa đông.\n\nVào tháng Một, Minh đã đặt lịch hẹn với bác sĩ. Bác sĩ khám cho Minh cẩn thận và đưa ra vài lời khuyên rõ ràng. \"Anh không cần thuốc mạnh đâu,\" cô ấy nói. \"Anh nên thay đổi thói quen hằng ngày. Thứ nhất, hãy đứng dậy và giãn lưng cùng vai mỗi giờ ở chỗ làm. Thứ hai, hãy tập thể dục ba mươi phút bốn lần một tuần để giữ trái tim khỏe mạnh và cơ thể cân đối. Thứ ba, hãy ăn một chế độ ăn lành mạnh với nhiều rau củ, trái cây và nước hơn. Đừng ăn đồ ăn nhanh nặng bụng vào ban đêm, và đừng nhìn điện thoại trên giường.\"\n\nMinh đã làm theo lời khuyên của bác sĩ. Bây giờ anh ấy đi bộ ra công viên mỗi sáng trước giờ làm và nấu những bữa ăn đơn giản tại nhà. Anh ấy ngủ tám tiếng mỗi đêm và cảm thấy vui vẻ, khỏe mạnh hơn trước rất nhiều."
+  },
+  "listening": {
+    "title": "At the Doctor's Clinic",
+    "context": "Minh đến phòng khám gặp bác sĩ Carter vì anh ấy bị sốt và đau họng từ hai ngày trước.",
+    "lines": [
+      { "speaker": "Doctor Carter", "gender": "female", "text": "Good morning, Minh. Please come in and sit down. What's the matter?" },
+      { "speaker": "Minh", "gender": "male", "text": "Good morning, Doctor. I feel terrible today. I have a sore throat and a bad cough." },
+      { "speaker": "Doctor Carter", "gender": "female", "text": "I'm sorry to hear that. When did your symptoms start?" },
+      { "speaker": "Minh", "gender": "male", "text": "They started on Tuesday evening. Yesterday I also got a headache." },
+      { "speaker": "Doctor Carter", "gender": "female", "text": "Do you have a fever? Let me check your temperature." },
+      { "speaker": "Minh", "gender": "male", "text": "Yes, I felt very hot last night and I couldn't sleep well." },
+      { "speaker": "Doctor Carter", "gender": "female", "text": "Hmm, your temperature is 38.4 degrees. Please open your mouth and say 'ah'." },
+      { "speaker": "Minh", "gender": "male", "text": "Ah... Is it serious, Doctor?" },
+      { "speaker": "Doctor Carter", "gender": "female", "text": "Don't worry. You have the flu, not anything serious. Does your stomach hurt?" },
+      { "speaker": "Minh", "gender": "male", "text": "No, my stomach is fine, just my head and my throat." },
+      { "speaker": "Doctor Carter", "gender": "female", "text": "Good. I'm writing a prescription for you. Take it to the pharmacy downstairs." },
+      { "speaker": "Minh", "gender": "male", "text": "Thank you. How should I take the medicine?" },
+      { "speaker": "Doctor Carter", "gender": "female", "text": "Take one pill twice a day after meals. You should also rest at home for three days and drink lots of warm water." },
+      { "speaker": "Minh", "gender": "male", "text": "Should I go to work tomorrow? I have an important meeting." },
+      { "speaker": "Doctor Carter", "gender": "female", "text": "No, you shouldn't go to work! Stay in bed, get plenty of sleep, and don't drink cold drinks." },
+      { "speaker": "Minh", "gender": "male", "text": "Okay, I understand. Thank you very much, Doctor Carter." }
+    ]
+  },
+  "writing": {
+    "prompt": "Your friend Lan has a bad cold and a headache because she worked too hard and slept very little this week. Write a short email (70-90 words) giving her advice on how to get better and stay healthy.",
+    "promptVi": "Bạn của bạn là Lan bị cảm lạnh nặng và đau đầu vì làm việc quá sức và ngủ rất ít tuần này. Hãy viết một email ngắn (70-90 từ) đưa ra lời khuyên giúp cô ấy mau khỏe và sống lành mạnh hơn.",
+    "minWords": 70,
+    "checklist": [
+      "Hỏi thăm và bày tỏ sự cảm thông khi biết bạn bị ốm",
+      "Dùng ít nhất 2 câu với 'should' và 1 câu với 'shouldn't'",
+      "Dùng ít nhất 1 câu mệnh lệnh (ví dụ: Take..., Drink..., Don't...)",
+      "Sử dụng ít nhất 4 từ vựng về sức khỏe trong bài (cold, headache, rest, medicine, diet, exercise...)"
+    ],
+    "usefulPhrases": [
+      "I'm sorry to hear that you have a ...",
+      "You should rest at home and ...",
+      "You shouldn't work too hard.",
+      "Drink plenty of warm water.",
+      "Don't stay up late.",
+      "Get well soon!"
+    ],
+    "sampleAnswer": "Hi Lan,\n\nI'm sorry to hear that you have a bad cold and a terrible headache. You worked too hard this week, so now you should stay in bed and rest for two days. Drink lots of warm water and take some medicine if you have a fever. You shouldn't look at your computer screen or stay up late at night. Next week, eat a healthy diet with more fruit and do some light exercise to stay fit. Don't forget to make an appointment with a doctor if you don't feel better.\n\nGet well soon,\nMinh"
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My head hurts a lot after working on the computer all day. I have a bad ___.",
+      "options": ["headache", "toothache", "stomachache", "backache"],
+      "answer": 0,
+      "explanation": "'headache' nghĩa là cơn đau đầu, phù hợp với 'My head hurts'."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The doctor wrote a ___ so I can buy the right medicine at the pharmacy.",
+      "options": ["temperature", "prescription", "diet", "shoulder"],
+      "answer": 1,
+      "explanation": "'prescription' là đơn thuốc do bác sĩ kê để mua thuốc ở hiệu thuốc."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "It is difficult for me to talk or swallow water because I have a ___.",
+      "options": ["knee", "heart", "sore throat", "patient"],
+      "answer": 2,
+      "explanation": "'sore throat' nghĩa là đau họng, khiến việc nói hoặc nuốt nước trở nên khó khăn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You can buy pills and other medicine at the ___.",
+      "options": ["appointment", "exercise", "stomach", "pharmacy"],
+      "answer": 3,
+      "explanation": "'pharmacy' là hiệu thuốc, nơi bán các loại thuốc."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "He goes swimming and jogging every week to keep ___.",
+      "options": ["fit", "cold", "pain", "flu"],
+      "answer": 0,
+      "explanation": "Cụm 'keep fit' nghĩa là giữ dáng cân đối, khỏe khoắn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The nurse used a thermometer to check my ___.",
+      "options": ["backache", "temperature", "medicine", "neck"],
+      "answer": 1,
+      "explanation": "'check someone's temperature' nghĩa là đo nhiệt độ cơ thể / đo sốt."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I called the clinic to make an ___ with Doctor Smith for Friday morning.",
+      "answer": "appointment",
+      "accept": ["appointment"],
+      "hint": "cuộc hẹn khám bệnh (bắt đầu bằng 'a')",
+      "explanation": "'make an appointment' là đặt lịch hẹn (với bác sĩ)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "He ate too much street food last night, and now he has a ___.",
+      "answer": "stomachache",
+      "accept": ["stomachache", "stomach ache"],
+      "hint": "cơn đau bụng",
+      "explanation": "'stomachache' nghĩa là cơn đau bụng."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Take one ___ with a glass of water after breakfast.",
+      "answer": "pill",
+      "accept": ["pill"],
+      "hint": "viên thuốc (4 chữ cái)",
+      "explanation": "'pill' là viên thuốc, dùng với 'take one pill'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "She fell on the stairs and hurt her right ___.",
+      "answer": "knee",
+      "accept": ["knee"],
+      "hint": "đầu gối (bắt đầu bằng 'k')",
+      "explanation": "'knee' nghĩa là đầu gối (âm 'k' câm, phát âm /niː/)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "You have a high fever. You ___ stay in bed and rest.",
+      "options": ["should to", "shoulds", "should", "shouldn't"],
+      "answer": 2,
+      "explanation": "Dùng 'should + V-inf' (không có 'to', không thêm '-s') để đưa ra lời khuyên nên làm gì."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Tom has a toothache. He ___ eat so many sweets.",
+      "options": ["should", "don't should", "not should", "shouldn't"],
+      "answer": 3,
+      "explanation": "Thể phủ định của 'should' là 'shouldn't' (không nên)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ the matter with Mai? She looks very tired today.",
+      "options": ["What's", "Who's", "Where's", "How's"],
+      "answer": 0,
+      "explanation": "Mẫu câu hỏi thăm khi thấy ai đó không ổn là 'What's the matter (with ...)?'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ this medicine twice a day after meals.",
+      "options": ["Taking", "Take", "To take", "Takes"],
+      "answer": 1,
+      "explanation": "Câu mệnh lệnh khẳng định bắt đầu bằng động từ nguyên thể (V-inf): 'Take...'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ cold water when you have a sore throat.",
+      "options": ["No drink", "Not drink", "Don't drink", "Doesn't drink"],
+      "answer": 2,
+      "explanation": "Câu mệnh lệnh phủ định dùng cấu trúc 'Don't + V-inf'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "A: 'Should I call the doctor now?' — B: 'Yes, you ___.'",
+      "options": ["do", "are", "can't", "should"],
+      "answer": 3,
+      "explanation": "Câu trả lời ngắn cho 'Should I...?' là 'Yes, you should.'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My back ___ because I lifted a heavy suitcase yesterday.",
+      "options": ["hurts", "hurt", "hurting", "is hurt"],
+      "answer": 0,
+      "explanation": "'My back' là chủ ngữ số ít nên động từ 'hurt' ở thì hiện tại đơn phải thêm '-s': 'hurts'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "You look exhausted. You ___ (go) to bed early tonight.",
+      "answer": "should go",
+      "accept": ["should go"],
+      "hint": "Dùng should + động từ nguyên thể",
+      "explanation": "Khuyên ai nên đi ngủ sớm: 'should go'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "He has a cough, so he ___ (not / smoke).",
+      "answer": "shouldn't smoke",
+      "accept": ["shouldn't smoke", "should not smoke"],
+      "hint": "Dùng shouldn't + động từ nguyên thể",
+      "explanation": "Khuyên không nên hút thuốc: 'shouldn't smoke' hoặc 'should not smoke'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ (not / forget) to take your pills before dinner.",
+      "answer": "Don't forget",
+      "accept": ["Don't forget", "Do not forget"],
+      "hint": "Câu mệnh lệnh phủ định",
+      "explanation": "Câu mệnh lệnh phủ định dùng 'Don't + V-inf': 'Don't forget'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "What's the ___? You don't look very well.",
+      "answer": "matter",
+      "accept": ["matter"],
+      "hint": "Cụm từ cố định hỏi 'Có chuyện gì vậy?'",
+      "explanation": "Cụm câu chuẩn là 'What's the matter?'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ I drink warm tea with lemon for my cold?",
+      "answer": "Should",
+      "accept": ["Should"],
+      "hint": "Câu hỏi xin lời khuyên",
+      "explanation": "Đặt 'Should' lên đầu câu để hỏi xin lời khuyên: 'Should I drink...?'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How many hours a day did Minh work in his office last year?",
+      "options": ["Eight hours", "Ten hours", "Four hours", "Twelve hours"],
+      "answer": 1,
+      "explanation": "Đoạn 1 nêu rõ: 'Last year, Minh worked in an office for ten hours every day.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did Minh order fast food in the evening?",
+      "options": ["Because he loved fast food", "Because he didn't have a kitchen", "Because he was too tired to cook", "Because his doctor told him to"],
+      "answer": 2,
+      "explanation": "Đoạn 1 viết: 'In the evening, he was too tired to cook, so he ordered fast food'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What did the doctor tell Minh to do every hour at work?",
+      "options": ["Take some strong medicine", "Walk to the park", "Drink a cup of coffee", "Stand up and stretch his back and shoulders"],
+      "answer": 3,
+      "explanation": "Đoạn 2 viết: 'First, stand up and stretch your back and shoulders every hour at work.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How often did the doctor advise Minh to do exercise?",
+      "options": ["Four times a week", "Every hour", "Once a week", "Twice a month"],
+      "answer": 0,
+      "explanation": "Đoạn 2 ghi: 'Second, do thirty minutes of exercise four times a week'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Last year, Minh caught two colds in one winter.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 1 nêu rõ: 'He also caught two colds in one winter.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The doctor said Minh needed strong medicine to get better.",
+      "answer": false,
+      "explanation": "Sai. Bác sĩ nói: '\"You don't need strong medicine,\" she said. \"You should change your daily habits.\"'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The doctor told Minh not to look at his phone in bed.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 2 viết: 'and don't look at your phone in bed.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Now Minh goes to the gym every evening after work.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 3 nói: 'Now he walks to the park every morning before work', không phải đi tập gym buổi tối."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "When did Minh's symptoms start?",
+      "options": ["On Monday morning", "On Tuesday evening", "Yesterday morning", "Last weekend"],
+      "answer": 1,
+      "explanation": "Trong hội thoại, Minh nói: 'They started on Tuesday evening.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Minh's temperature?",
+      "options": ["37.4 degrees", "38.0 degrees", "38.4 degrees", "39.4 degrees"],
+      "answer": 2,
+      "explanation": "Bác sĩ Carter nói: 'Hmm, your temperature is 38.4 degrees.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How often should Minh take the pills?",
+      "options": ["One pill once a day", "Two pills twice a day", "One pill three times a day", "One pill twice a day"],
+      "answer": 3,
+      "explanation": "Bác sĩ dặn: 'Take one pill twice a day after meals.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Minh has a stomachache as well as a headache.",
+      "answer": false,
+      "explanation": "Sai. Minh trả lời: 'No, my stomach is fine, just my head and my throat.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Doctor Carter tells Minh that he should rest at home for three days.",
+      "answer": true,
+      "explanation": "Đúng. Bác sĩ nói: 'You should also rest at home for three days and drink lots of warm water.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "What's the matter?",
+      "explanation": "Câu hỏi thăm sức khỏe rất thông dụng: 'What's the matter?' (Có chuyện gì vậy?)."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I have a sore throat and a bad cough.",
+      "explanation": "Nghe kỹ các danh từ chỉ triệu chứng 'sore throat' và 'bad cough'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "You shouldn't go to work tomorrow.",
+      "explanation": "Chú ý dạng phủ định 'shouldn't' và động từ nguyên thể 'go'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn nên uống nhiều nước ấm hơn.",
+      "words": ["more", "should", "warm", "You", "water.", "drink"],
+      "answer": "You should drink more warm water.",
+      "explanation": "Cấu trúc lời khuyên: S + should + V-inf + tân ngữ."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh ấy không nên thức khuya vào ban đêm.",
+      "words": ["stay", "at", "shouldn't", "late", "He", "up", "night."],
+      "answer": "He shouldn't stay up late at night.",
+      "explanation": "Dùng 'shouldn't + stay up late' (không nên thức khuya)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Hãy uống một viên thuốc sau bữa tối.",
+      "words": ["pill", "after", "one", "Take", "dinner."],
+      "answer": "Take one pill after dinner.",
+      "explanation": "Câu mệnh lệnh khẳng định bắt đầu bằng 'Take'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi có nên đặt lịch hẹn với bác sĩ không?",
+      "words": ["appointment", "an", "with", "Should", "doctor?", "the", "make", "I"],
+      "answer": "Should I make an appointment with the doctor?",
+      "explanation": "Câu hỏi với 'Should': Should + S + V-inf + ...?"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Có chuyện gì với bạn vậy?",
+      "answer": "What's the matter with you?",
+      "accept": [
+        "What's the matter with you?",
+        "What is the matter with you?",
+        "What's wrong with you?",
+        "What is wrong with you?"
+      ],
+      "explanation": "Dùng mẫu câu 'What's the matter with you?' hoặc 'What's wrong with you?'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi bị đau đầu và sốt.",
+      "answer": "I have a headache and a fever.",
+      "accept": [
+        "I have a headache and a fever.",
+        "I've got a headache and a fever.",
+        "I have a headache and fever."
+      ],
+      "explanation": "Dùng 'I have a headache and a fever.' (nhớ mạo từ 'a' trước headache và fever)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Đừng ăn quá nhiều đồ ăn nhanh.",
+      "answer": "Don't eat too much fast food.",
+      "accept": [
+        "Don't eat too much fast food.",
+        "Do not eat too much fast food."
+      ],
+      "explanation": "Câu mệnh lệnh phủ định: 'Don't + V-inf', với 'fast food' là danh từ không đếm được nên dùng 'too much'."
+    }
+  ]
+}

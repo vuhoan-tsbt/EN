@@ -1,0 +1,721 @@
+{
+  "id": 20,
+  "level": "A2",
+  "title": "Our planet",
+  "titleVi": "Thiên nhiên & môi trường",
+  "objectives": [
+    "Gọi tên các yếu tố thiên nhiên, môi trường, tái chế và thiên tai phổ biến",
+    "Sử dụng thành thạo câu điều kiện loại 1 (First conditional) để nói về kết quả có thể xảy ra trong tương lai",
+    "Biết cách dùng liên từ unless (= if ... not) trong câu điều kiện",
+    "Đưa ra đề xuất và viết đoạn văn ngắn về cách bảo vệ môi trường"
+  ],
+  "vocabulary": [
+    {
+      "word": "planet",
+      "ipa": "/ˈplænɪt/",
+      "pos": "noun",
+      "meaning": "hành tinh",
+      "example": "Earth is the only planet where humans can live.",
+      "exampleVi": "Trái Đất là hành tinh duy nhất nơi con người có thể sinh sống."
+    },
+    {
+      "word": "environment",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "pos": "noun",
+      "meaning": "môi trường",
+      "example": "Everyone should help to keep the environment clean.",
+      "exampleVi": "Mọi người nên góp phần giữ cho môi trường sạch sẽ."
+    },
+    {
+      "word": "nature",
+      "ipa": "/ˈneɪtʃə/",
+      "pos": "noun",
+      "meaning": "thiên nhiên",
+      "example": "I love walking in the park and enjoying nature at weekends.",
+      "exampleVi": "Tôi thích đi dạo trong công viên và tận hưởng thiên nhiên vào cuối tuần."
+    },
+    {
+      "word": "forest",
+      "ipa": "/ˈfɒrɪst/",
+      "pos": "noun",
+      "meaning": "khu rừng",
+      "example": "If people cut down the forest, many birds will lose their homes.",
+      "exampleVi": "Nếu con người chặt phá khu rừng, nhiều loài chim sẽ mất nhà."
+    },
+    {
+      "word": "jungle",
+      "ipa": "/ˈdʒʌŋɡl/",
+      "pos": "noun",
+      "meaning": "rừng rậm nhiệt đới",
+      "example": "Monkeys and colourful parrots live deep in the jungle.",
+      "exampleVi": "Khỉ và những con vẹt nhiều màu sắc sống sâu trong rừng rậm nhiệt đới."
+    },
+    {
+      "word": "ocean",
+      "ipa": "/ˈəʊʃn/",
+      "pos": "noun",
+      "meaning": "đại dương",
+      "example": "Millions of plastic bottles end up in the ocean every year.",
+      "exampleVi": "Hàng triệu chai nhựa trôi ra đại dương mỗi năm."
+    },
+    {
+      "word": "mountain",
+      "ipa": "/ˈmaʊntɪn/",
+      "pos": "noun",
+      "meaning": "ngọn núi",
+      "example": "The air is much cleaner at the top of the mountain.",
+      "exampleVi": "Không khí trên đỉnh núi trong lành hơn nhiều."
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪvə/",
+      "pos": "noun",
+      "meaning": "dòng sông",
+      "example": "Farmers use water from the river to grow rice.",
+      "exampleVi": "Nông dân dùng nước từ dòng sông để trồng lúa."
+    },
+    {
+      "word": "wildlife",
+      "ipa": "/ˈwaɪldlaɪf/",
+      "pos": "noun",
+      "meaning": "động vật hoang dã",
+      "example": "National parks protect local wildlife and rare trees.",
+      "exampleVi": "Các vườn quốc gia bảo vệ động vật hoang dã địa phương và cây quý hiếm."
+    },
+    {
+      "word": "animal",
+      "ipa": "/ˈænɪml/",
+      "pos": "noun",
+      "meaning": "động vật",
+      "example": "Sea turtles are endangered animals because of sea pollution.",
+      "exampleVi": "Rùa biển là loài động vật có nguy cơ tuyệt chủng vì ô nhiễm biển."
+    },
+    {
+      "word": "plant",
+      "ipa": "/plɑːnt/",
+      "pos": "noun",
+      "meaning": "thực vật, cây cối",
+      "example": "If you don't water this plant, it will die quickly.",
+      "exampleVi": "Nếu bạn không tưới cây này, nó sẽ chết nhanh chóng."
+    },
+    {
+      "word": "pollution",
+      "ipa": "/pəˈluːʃn/",
+      "pos": "noun",
+      "meaning": "sự ô nhiễm",
+      "example": "Air pollution is a serious problem in many big cities.",
+      "exampleVi": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở nhiều thành phố lớn."
+    },
+    {
+      "word": "rubbish",
+      "ipa": "/ˈrʌbɪʃ/",
+      "pos": "noun",
+      "meaning": "rác thải",
+      "example": "Please put your rubbish in the bin after the picnic.",
+      "exampleVi": "Làm ơn bỏ rác vào thùng sau buổi dã ngoại."
+    },
+    {
+      "word": "plastic",
+      "ipa": "/ˈplæstɪk/",
+      "pos": "noun",
+      "meaning": "nhựa",
+      "example": "We should use cloth bags instead of plastic bags.",
+      "exampleVi": "Chúng ta nên dùng túi vải thay vì túi nhựa."
+    },
+    {
+      "word": "recycle",
+      "ipa": "/ˌriːˈsaɪkl/",
+      "pos": "verb",
+      "meaning": "tái chế",
+      "example": "My family recycles paper, glass, and metal cans every week.",
+      "exampleVi": "Gia đình tôi tái chế giấy, thủy tinh và lon kim loại mỗi tuần."
+    },
+    {
+      "word": "protect",
+      "ipa": "/prəˈtekt/",
+      "pos": "verb",
+      "meaning": "bảo vệ",
+      "example": "We must protect our oceans for future generations.",
+      "exampleVi": "Chúng ta phải bảo vệ các đại dương cho các thế hệ tương lai."
+    },
+    {
+      "word": "save",
+      "ipa": "/seɪv/",
+      "pos": "verb",
+      "meaning": "tiết kiệm, cứu",
+      "example": "Turn off the lights when you leave the room to save energy.",
+      "exampleVi": "Hãy tắt đèn khi rời khỏi phòng để tiết kiệm năng lượng."
+    },
+    {
+      "word": "waste",
+      "ipa": "/weɪst/",
+      "pos": "verb",
+      "meaning": "lãng phí",
+      "example": "Don't waste water when you brush your teeth.",
+      "exampleVi": "Đừng lãng phí nước khi bạn đánh răng."
+    },
+    {
+      "word": "destroy",
+      "ipa": "/dɪˈstrɔɪ/",
+      "pos": "verb",
+      "meaning": "phá hủy",
+      "example": "Big forest fires can destroy thousands of trees in a day.",
+      "exampleVi": "Những vụ cháy rừng lớn có thể phá hủy hàng nghìn cây xanh trong một ngày."
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "noun",
+      "meaning": "năng lượng",
+      "example": "Solar panels use sunlight to make clean energy.",
+      "exampleVi": "Các tấm pin mặt trời sử dụng ánh nắng để tạo ra năng lượng sạch."
+    },
+    {
+      "word": "climate",
+      "ipa": "/ˈklaɪmət/",
+      "pos": "noun",
+      "meaning": "khí hậu",
+      "example": "The climate in central Vietnam is very hot in summer.",
+      "exampleVi": "Khí hậu ở miền Trung Việt Nam rất nóng vào mùa hè."
+    },
+    {
+      "word": "global warming",
+      "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+      "pos": "noun",
+      "meaning": "sự nóng lên toàn cầu",
+      "example": "Global warming makes summers hotter and melts ice at the poles.",
+      "exampleVi": "Sự nóng lên toàn cầu làm mùa hè nóng hơn và làm tan băng ở các cực."
+    },
+    {
+      "word": "flood",
+      "ipa": "/flʌd/",
+      "pos": "noun",
+      "meaning": "lũ lụt",
+      "example": "Heavy rain caused a big flood in the town last October.",
+      "exampleVi": "Mưa lớn đã gây ra một trận lũ lụt lớn ở thị trấn vào tháng Mười năm ngoái."
+    },
+    {
+      "word": "storm",
+      "ipa": "/stɔːm/",
+      "pos": "noun",
+      "meaning": "cơn bão",
+      "example": "If a strong storm arrives tonight, schools will close tomorrow.",
+      "exampleVi": "Nếu một cơn bão mạnh đến tối nay, trường học sẽ đóng cửa vào ngày mai."
+    },
+    {
+      "word": "earthquake",
+      "ipa": "/ˈɜːθkweɪk/",
+      "pos": "noun",
+      "meaning": "trận động đất",
+      "example": "An earthquake shook the tall buildings for twenty seconds.",
+      "exampleVi": "Một trận động đất đã làm rung chuyển các tòa nhà cao tầng trong hai mươi giây."
+    },
+    {
+      "word": "drought",
+      "ipa": "/draʊt/",
+      "pos": "noun",
+      "meaning": "hạn hán",
+      "example": "During a long drought, rivers dry up and crops cannot grow.",
+      "exampleVi": "Trong một đợt hạn hán kéo dài, sông ngòi cạn nước và cây trồng không thể phát triển."
+    },
+    {
+      "word": "clean",
+      "ipa": "/kliːn/",
+      "pos": "adjective",
+      "meaning": "sạch sẽ, trong lành",
+      "example": "Everyone needs clean drinking water to stay healthy.",
+      "exampleVi": "Mọi người đều cần nước uống sạch để giữ gìn sức khỏe."
+    },
+    {
+      "word": "dangerous",
+      "ipa": "/ˈdeɪndʒərəs/",
+      "pos": "adjective",
+      "meaning": "nguy hiểm",
+      "example": "It is dangerous to drive through deep flood water.",
+      "exampleVi": "Lái xe qua vùng nước lũ sâu rất nguy hiểm."
+    }
+  ],
+  "grammar": {
+    "title": "Câu điều kiện loại 1 (First conditional) & Unless",
+    "intro": "Khi muốn nói về một điều kiện có thật hoặc có thể xảy ra ở hiện tại/tương lai và kết quả của nó (ví dụ: nếu chúng ta tái chế nhiều hơn, Trái Đất sẽ sạch hơn), ta dùng câu điều kiện loại 1. Bạn cũng sẽ học cách dùng 'unless' để thay thế cho 'if ... not' một cách ngắn gọn.",
+    "sections": [
+      {
+        "heading": "1. Cấu trúc câu điều kiện loại 1",
+        "explanation": "Câu điều kiện loại 1 gồm 2 mệnh đề: mệnh đề điều kiện bắt đầu bằng 'If' chia ở thì Hiện tại đơn (Present simple), và mệnh đề kết quả chia với 'will / won't + động từ nguyên mẫu'.",
+        "table": [
+          ["Mệnh đề điều kiện (If-clause)", "Mệnh đề kết quả (Main clause)"],
+          ["If + S + V (hiện tại đơn)", "S + will / won't + V (nguyên mẫu)"],
+          ["If we recycle plastic,", "we will reduce pollution."],
+          ["If she doesn't turn off the tap,", "she will waste a lot of water."],
+          ["If it rains heavily tonight,", "there will be a flood."]
+        ],
+        "examples": [
+          { "en": "If we plant more trees, the air will become cleaner.", "vi": "Nếu chúng ta trồng thêm cây, không khí sẽ trở nên trong lành hơn." },
+          { "en": "If people throw rubbish into the river, the fish will die.", "vi": "Nếu người ta vứt rác xuống sông, cá sẽ chết." },
+          { "en": "If it doesn't rain soon, farmers won't have enough water.", "vi": "Nếu trời không sớm mưa, nông dân sẽ không có đủ nước." },
+          { "en": "What will happen if global warming continues?", "vi": "Điều gì sẽ xảy ra nếu sự nóng lên toàn cầu tiếp tục?" }
+        ]
+      },
+      {
+        "heading": "2. Đảo vị trí hai mệnh đề và dấu phẩy",
+        "explanation": "Bạn có thể đặt mệnh đề 'If' ở đầu câu hoặc ở cuối câu. Nếu mệnh đề 'If' đứng đầu, PHẢI có dấu phẩy (,) ngăn cách hai mệnh đề. Nếu mệnh đề kết quả đứng trước, KHÔNG dùng dấu phẩy.",
+        "table": [
+          ["Vị trí", "Dấu phẩy", "Ví dụ"],
+          ["If đứng đầu câu", "CÓ dấu phẩy (,)", "If we save energy, we will protect our planet."],
+          ["If đứng giữa câu", "KHÔNG dấu phẩy", "We will protect our planet if we save energy."]
+        ],
+        "examples": [
+          { "en": "If you use a cloth bag, you will use less plastic.", "vi": "Nếu bạn dùng túi vải, bạn sẽ dùng ít nhựa hơn." },
+          { "en": "You will use less plastic if you use a cloth bag.", "vi": "Bạn sẽ dùng ít nhựa hơn nếu bạn dùng túi vải." },
+          { "en": "We will stay indoors if the storm gets stronger.", "vi": "Chúng tôi sẽ ở trong nhà nếu cơn bão mạnh hơn." }
+        ]
+      },
+      {
+        "heading": "3. Cách dùng Unless (= If ... not)",
+        "explanation": "'Unless' có nghĩa là 'trừ khi' hoặc 'nếu ... không'. Vì bản thân 'unless' đã mang nghĩa phủ định nên động từ ngay sau 'unless' luôn ở thể KHẲNG ĐỊNH.",
+        "table": [
+          ["Dùng If ... not", "Dùng Unless (đồng nghĩa)"],
+          ["If we don't act now, pollution will get worse.", "Unless we act now, pollution will get worse."],
+          ["If it doesn't rain, the plants will die.", "Unless it rains, the plants will die."],
+          ["We won't save wildlife if we don't protect forests.", "We won't save wildlife unless we protect forests."]
+        ],
+        "examples": [
+          { "en": "Unless we stop using so much plastic, the ocean will be full of rubbish.", "vi": "Trừ khi chúng ta ngừng dùng quá nhiều nhựa, đại dương sẽ đầy rác thải." },
+          { "en": "Many animals won't survive unless we protect the jungle.", "vi": "Nhiều loài động vật sẽ không sống sót trừ khi chúng ta bảo vệ rừng rậm." },
+          { "en": "Unless you take an umbrella, you will get wet in the storm.", "vi": "Nếu bạn không mang ô, bạn sẽ bị ướt trong cơn bão." }
+        ]
+      }
+    ],
+    "tips": [
+      "KHÔNG dùng 'will' trong mệnh đề If hoặc Unless: ❌ If it will rain tomorrow, we will stay home → ✅ If it rains tomorrow, we will stay home.",
+      "Nhớ chia động từ hiện tại đơn với chủ ngữ ngôi thứ 3 số ít (he/she/it) trong mệnh đề If/Unless: ❌ If she don't recycle / Unless it rain → ✅ If she doesn't recycle / Unless it rains.",
+      "Không dùng phủ định kép với 'unless': ❌ Unless we don't hurry → ✅ Unless we hurry (= If we don't hurry).",
+      "Trong mệnh đề kết quả, ngoài 'will', bạn cũng có thể dùng 'might' (có thể sẽ) hoặc 'can' khi kết quả chưa chắc chắn 100%: If we walk to school, we can save energy."
+    ]
+  },
+  "reading": {
+    "title": "Small Habits, Big Changes for Our Planet",
+    "text": "Our planet is facing many serious environmental problems today. Global warming is making the climate hotter, and natural disasters like floods, storms, and droughts happen more often than before. In addition, millions of tonnes of plastic rubbish go into our rivers and oceans every year. Unless we change our daily habits soon, pollution will become much worse and many wild animals will lose their homes.\n\nThe good news is that small actions can make a big difference. First, we should reduce plastic waste. If you carry a reusable bottle and a cloth shopping bag, you will throw away far less plastic each week. Second, everyone should recycle paper, glass, and metal at home and at school. If more families recycle, cities will have less rubbish and cleaner streets.\n\nSaving energy and water is also very important. If you turn off lights and computers when you do not need them, you will save electricity and lower your bill. Taking shorter showers and turning off the tap while brushing your teeth will also save thousands of litres of clean water every year. Finally, we should plant more trees in our towns. If we protect nature today, future generations will enjoy a healthy and green Earth.",
+    "translation": "Hành tinh của chúng ta ngày nay đang đối mặt với nhiều vấn đề môi trường nghiêm trọng. Sự nóng lên toàn cầu đang làm khí hậu nóng hơn, và các thiên tai như lũ lụt, bão và hạn hán xảy ra thường xuyên hơn trước đây. Ngoài ra, hàng triệu tấn rác thải nhựa đổ ra sông ngòi và đại dương mỗi năm. Trừ khi chúng ta sớm thay đổi thói quen hằng ngày, ô nhiễm sẽ trở nên tồi tệ hơn nhiều và nhiều loài động vật hoang dã sẽ mất nơi ở.\n\nTin tốt là những hành động nhỏ có thể tạo ra sự khác biệt lớn. Thứ nhất, chúng ta nên giảm rác thải nhựa. Nếu bạn mang theo bình nước tái sử dụng và túi vải đi mua sắm, bạn sẽ vứt bỏ ít nhựa hơn rất nhiều mỗi tuần. Thứ hai, mọi người nên tái chế giấy, thủy tinh và kim loại ở nhà và ở trường. Nếu nhiều gia đình tái chế hơn, các thành phố sẽ có ít rác hơn và đường phố sạch đẹp hơn.\n\nTiết kiệm năng lượng và nước cũng rất quan trọng. Nếu bạn tắt đèn và máy tính khi không cần dùng, bạn sẽ tiết kiệm điện và giảm hóa đơn. Tắm vòi sen nhanh hơn và tắt vòi nước khi đánh răng cũng sẽ tiết kiệm hàng nghìn lít nước sạch mỗi năm. Cuối cùng, chúng ta nên trồng thêm cây xanh trong thị trấn của mình. Nếu chúng ta bảo vệ thiên nhiên hôm nay, các thế hệ tương lai sẽ được tận hưởng một Trái Đất khỏe mạnh và xanh tươi."
+  },
+  "listening": {
+    "title": "Joining the Green Club",
+    "context": "Nam và Hoa đang nói chuyện về sự kiện dọn rác cuối tuần của Câu lạc bộ Xanh ở trường.",
+    "lines": [
+      { "speaker": "Hoa", "gender": "female", "text": "Hi Nam! Are you coming to the Green Club clean-up day this Sunday?" },
+      { "speaker": "Nam", "gender": "male", "text": "Oh, where is it taking place?" },
+      { "speaker": "Hoa", "gender": "female", "text": "We're going to clean up rubbish along the Red River bank. There's a lot of plastic there." },
+      { "speaker": "Nam", "gender": "male", "text": "That sounds like a great project. Unless it rains heavily, I'll definitely join you." },
+      { "speaker": "Hoa", "gender": "female", "text": "Don't worry! I checked the weather forecast. If there's a storm, we'll move the event to next Sunday." },
+      { "speaker": "Nam", "gender": "male", "text": "Good! What should I bring with me?" },
+      { "speaker": "Hoa", "gender": "female", "text": "Please bring a reusable water bottle and a hat. If you bring your own bottle, we won't waste plastic cups." },
+      { "speaker": "Nam", "gender": "male", "text": "Sure! What about gloves and rubbish bags?" },
+      { "speaker": "Hoa", "gender": "female", "text": "The club will give everyone thick gloves and big bags. We'll also separate plastic and glass so we can recycle them." },
+      { "speaker": "Nam", "gender": "male", "text": "Nice! How many students are coming so far?" },
+      { "speaker": "Hoa", "gender": "female", "text": "About thirty people. If thirty students work for three hours, we'll collect a huge amount of rubbish!" },
+      { "speaker": "Nam", "gender": "male", "text": "I'll ask my brother Minh too. If he doesn't have football practice, he'll come with us." },
+      { "speaker": "Hoa", "gender": "female", "text": "Awesome! Let's meet at the school gate at 7:30 a.m. Unless we start early, it will be too hot." },
+      { "speaker": "Nam", "gender": "male", "text": "Got it! See you at 7:30 on Sunday." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph (70–90 words) about what you and your family can do to protect the environment. Explain at least three actions and their results using the first conditional (If ..., ... will ...) and unless.",
+    "promptVi": "Viết một đoạn văn ngắn (70–90 từ) về những việc bạn và gia đình có thể làm để bảo vệ môi trường. Giải thích ít nhất ba hành động và kết quả của chúng bằng câu điều kiện loại 1 (If ..., ... will ...) và unless.",
+    "minWords": 70,
+    "checklist": [
+      "Nêu ít nhất 3 việc làm cụ thể để bảo vệ môi trường (tái chế, tiết kiệm điện/nước, giảm nhựa, trồng cây...)",
+      "Dùng ít nhất 2 câu điều kiện loại 1 đúng cấu trúc (If + hiện tại đơn, will + V)",
+      "Dùng ít nhất 1 câu với unless",
+      "Sử dụng các từ vựng chủ đề môi trường trong bài (environment, recycle, plastic, energy, pollution...)"
+    ],
+    "usefulPhrases": [
+      "There are many simple ways to protect the environment.",
+      "If we recycle paper and plastic, we will ...",
+      "If my family saves energy, ...",
+      "Unless we change our habits, ...",
+      "We should also use cloth bags instead of plastic bags.",
+      "If everyone helps, our planet will be cleaner and greener."
+    ],
+    "sampleAnswer": "There are many simple ways my family can help protect the environment. First, we try to use less plastic every day. If we bring cloth bags to the supermarket, we will create much less rubbish. Second, we always recycle paper, glass bottles, and metal cans at home. Third, we turn off lights and fans when we leave a room. If we save electricity and water, we will protect nature and reduce pollution. Unless everyone works together now, global warming will get worse. If we act today, our planet will stay clean and green."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Earth is the third ___ from the Sun.",
+      "options": ["planet", "forest", "climate", "mountain"],
+      "answer": 0,
+      "explanation": "'Planet' nghĩa là hành tinh; Trái Đất là hành tinh thứ ba tính từ Mặt Trời."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Too many cars and factories cause serious air ___ in big cities.",
+      "options": ["nature", "wildlife", "pollution", "energy"],
+      "answer": 2,
+      "explanation": "'Air pollution' nghĩa là ô nhiễm không khí."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "We should ___ glass bottles, newspapers, and metal cans instead of throwing them away.",
+      "options": ["destroy", "waste", "recycle", "flood"],
+      "answer": 2,
+      "explanation": "'Recycle' nghĩa là tái chế."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A ___ happens when there is no rain for a very long time and the land becomes dry.",
+      "options": ["flood", "storm", "earthquake", "drought"],
+      "answer": 3,
+      "explanation": "'Drought' là hạn hán – khi trời không mưa trong thời gian dài."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "After heavy rain for three days, water covered the streets in a terrible ___.",
+      "options": ["drought", "flood", "jungle", "plant"],
+      "answer": 1,
+      "explanation": "'Flood' nghĩa là lũ lụt, xảy ra khi mưa lớn làm ngập đường phố."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Please don't leave your ___ on the beach. Put it in the bin!",
+      "options": ["rubbish", "ocean", "climate", "wildlife"],
+      "answer": 0,
+      "explanation": "'Rubbish' nghĩa là rác thải."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "National parks help to ___ rare animals and forests.",
+      "answer": "protect",
+      "accept": ["protect", "save"],
+      "hint": "Động từ: bảo vệ (7 chữ cái)",
+      "explanation": "'Protect' nghĩa là bảo vệ (cũng có thể dùng 'save' = cứu)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Turn off the tap while brushing your teeth so you don't ___ water.",
+      "answer": "waste",
+      "accept": ["waste"],
+      "hint": "Động từ: lãng phí (5 chữ cái)",
+      "explanation": "'Waste' nghĩa là lãng phí (nước, điện, thức ăn...)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The strong ___ shook the ground and damaged several old houses.",
+      "answer": "earthquake",
+      "accept": ["earthquake"],
+      "hint": "Thiên tai: trận động đất",
+      "explanation": "'Earthquake' là trận động đất làm rung chuyển mặt đất."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We should use cloth bags instead of ___ bags when we go shopping.",
+      "answer": "plastic",
+      "accept": ["plastic"],
+      "hint": "Chất liệu: nhựa (7 chữ cái)",
+      "explanation": "'Plastic bags' nghĩa là túi nhựa / túi ni-lông."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If we ___ more trees, the city will be cooler in summer.",
+      "options": ["will plant", "plant", "planted", "planting"],
+      "answer": 1,
+      "explanation": "Trong câu điều kiện loại 1, mệnh đề If chia ở thì hiện tại đơn: 'If we plant...'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If it rains heavily tonight, the river ___.",
+      "options": ["flood", "flooding", "will flood", "flooded"],
+      "answer": 2,
+      "explanation": "Mệnh đề kết quả của câu điều kiện loại 1 dùng 'will + V nguyên mẫu': 'will flood'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Many sea animals will die ___ we stop throwing plastic into the ocean.",
+      "options": ["unless", "if", "because", "and"],
+      "answer": 0,
+      "explanation": "'Unless' = 'trừ khi / nếu không': Nhiều động vật biển sẽ chết trừ khi chúng ta ngừng vứt nhựa ra đại dương."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "If she ___ turn off the lights, she will waste a lot of energy.",
+      "options": ["don't", "won't", "isn't", "doesn't"],
+      "answer": 3,
+      "explanation": "Chủ ngữ ngôi thứ 3 số ít 'she' ở thì hiện tại đơn phủ định dùng 'doesn't'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ you hurry, you will miss the bus to the national park.",
+      "options": ["Unless", "If", "When", "Although"],
+      "answer": 0,
+      "explanation": "'Unless you hurry' = 'Nếu bạn không nhanh lên' → bạn sẽ lỡ xe buýt."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "What ___ if global warming continues to get worse?",
+      "options": ["happens", "happened", "will happen", "is happening"],
+      "answer": 2,
+      "explanation": "Câu hỏi ở mệnh đề kết quả của câu điều kiện loại 1 dùng 'will + V': 'What will happen...?'"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Which sentence has the CORRECT punctuation?",
+      "options": [
+        "We will save water, if we take shorter showers.",
+        "If we take shorter showers we will save water.",
+        "If we take shorter showers, we will save water.",
+        "We will, save water if we take shorter showers."
+      ],
+      "answer": 2,
+      "explanation": "Khi mệnh đề If đứng đầu câu, ta đặt dấu phẩy sau mệnh đề If: 'If we take shorter showers, we will save water.'"
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "If people ___ (recycle) more paper, we will save millions of trees.",
+      "answer": "recycle",
+      "accept": ["recycle"],
+      "hint": "Thì hiện tại đơn trong mệnh đề If",
+      "explanation": "Mệnh đề If dùng hiện tại đơn với chủ ngữ số nhiều 'people' → 'recycle'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "If the storm ___ (arrive) tonight, we will stay at home.",
+      "answer": "arrives",
+      "accept": ["arrives"],
+      "hint": "Chủ ngữ số ít 'the storm'",
+      "explanation": "Chủ ngữ số ít 'the storm' ở thì hiện tại đơn phải thêm -s: 'arrives'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Unless we protect the forest, many wild animals ___ (lose) their homes.",
+      "answer": "will lose",
+      "accept": ["will lose", "'ll lose"],
+      "hint": "Mệnh đề kết quả: will + V",
+      "explanation": "Mệnh đề kết quả trong câu điều kiện loại 1 dùng 'will lose'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The plants will die ___ (if / unless) you water them every day.",
+      "answer": "unless",
+      "accept": ["unless"],
+      "hint": "Chọn từ có nghĩa 'nếu ... không / trừ khi'",
+      "explanation": "'Unless' = 'nếu ... không': Cây sẽ chết nếu bạn không tưới chúng mỗi ngày."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "If you don't bring a jacket, you ___ (be) cold in the mountains.",
+      "answer": "will be",
+      "accept": ["will be", "'ll be"],
+      "hint": "will + động từ nguyên mẫu của be",
+      "explanation": "Mệnh đề kết quả dùng 'will be' (hoặc dạng viết tắt ''ll be')."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "According to the passage, what is making the climate hotter?",
+      "options": ["Recycling at school", "Global warming", "Planting more trees", "Shorter showers"],
+      "answer": 1,
+      "explanation": "Đoạn 1 nêu rõ: 'Global warming is making the climate hotter'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What will happen unless we change our daily habits soon?",
+      "options": ["Natural disasters will stop.", "Cities will have cleaner streets.", "Pollution will become worse and wild animals will lose their homes.", "People will use more cloth bags."],
+      "answer": 2,
+      "explanation": "Đoạn 1: 'Unless we change our daily habits soon, pollution will become much worse and many wild animals will lose their homes.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What does the passage suggest carrying to reduce plastic waste?",
+      "options": ["A reusable bottle and a cloth shopping bag", "A metal can and a newspaper", "A computer and a light", "A plastic cup and a paper bag"],
+      "answer": 0,
+      "explanation": "Đoạn 2: 'If you carry a reusable bottle and a cloth shopping bag, you will throw away far less plastic each week.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How can you save electricity and lower your bill?",
+      "options": ["By taking shorter showers", "By planting trees in towns", "By recycling glass at school", "By turning off lights and computers when you don't need them"],
+      "answer": 3,
+      "explanation": "Đoạn 3: 'If you turn off lights and computers when you do not need them, you will save electricity and lower your bill.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Which natural disasters are mentioned in the passage?",
+      "options": ["Earthquakes and volcanoes", "Floods, storms, and droughts", "Storms and earthquakes", "Floods and forest fires"],
+      "answer": 1,
+      "explanation": "Đoạn 1 liệt kê: 'natural disasters like floods, storms, and droughts happen more often than before.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The passage says small actions cannot help the environment.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 2 viết: 'The good news is that small actions can make a big difference.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Turning off the tap while brushing your teeth can save thousands of litres of clean water every year.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 3: 'Taking shorter showers and turning off the tap while brushing your teeth will also save thousands of litres of clean water every year.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer suggests recycling paper, glass, and metal only at school.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 2 viết: 'everyone should recycle paper, glass, and metal at home and at school.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Where is the Green Club clean-up day taking place?",
+      "options": ["At the city park", "Along the Red River bank", "On a local beach", "In a national forest"],
+      "answer": 1,
+      "explanation": "Hoa nói: 'We're going to clean up rubbish along the Red River bank.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What will the club do if there is a storm this Sunday?",
+      "options": ["Cancel the event forever", "Clean the classrooms instead", "Move the event to next Sunday", "Start earlier at 6:30 a.m."],
+      "answer": 2,
+      "explanation": "Hoa nói: 'If there's a storm, we'll move the event to next Sunday.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why should Nam bring a reusable water bottle?",
+      "options": ["Because the club doesn't have any water", "So they won't waste plastic cups", "Because it will rain heavily", "To carry rubbish home"],
+      "answer": 1,
+      "explanation": "Hoa giải thích: 'If you bring your own bottle, we won't waste plastic cups.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Nam needs to buy his own gloves and rubbish bags before Sunday.",
+      "answer": false,
+      "explanation": "Sai. Hoa nói: 'The club will give everyone thick gloves and big bags.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "About thirty students are planning to join the clean-up day so far.",
+      "answer": true,
+      "explanation": "Đúng. Hoa nói: 'About thirty people.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Unless it rains heavily, I'll definitely join you.",
+      "explanation": "Câu trong hội thoại: 'Unless it rains heavily, I'll definitely join you.' (Trừ khi trời mưa to, tôi chắc chắn sẽ tham gia cùng bạn.)"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "If there's a storm, we'll move the event to next Sunday.",
+      "explanation": "Câu trong hội thoại: 'If there's a storm, we'll move the event to next Sunday.' (Nếu có bão, chúng ta sẽ dời sự kiện sang Chủ nhật tuần sau.)"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Unless we start early, it will be too hot.",
+      "explanation": "Câu trong hội thoại: 'Unless we start early, it will be too hot.' (Trừ khi chúng ta bắt đầu sớm, trời sẽ quá nóng.)"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nếu chúng ta trồng thêm cây, không khí sẽ sạch hơn.",
+      "words": ["will", "plant", "air", "cleaner.", "we", "the", "more", "If", "be", "trees,"],
+      "answer": "If we plant more trees, the air will be cleaner.",
+      "explanation": "Câu điều kiện loại 1: If + S + V (hiện tại đơn), S + will + be + adj."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Trừ khi bạn tiết kiệm năng lượng, hóa đơn của bạn sẽ rất cao.",
+      "words": ["high.", "bill", "energy,", "save", "will", "be", "Unless", "your", "you", "very"],
+      "answer": "Unless you save energy, your bill will be very high.",
+      "explanation": "Cấu trúc với Unless: Unless + S + V (khẳng định), S + will + V."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nhiều loài động vật sẽ mất nhà nếu chúng ta phá hủy rừng.",
+      "words": ["we", "will", "animals", "if", "the", "lose", "Many", "destroy", "homes", "their", "forest."],
+      "answer": "Many animals will lose their homes if we destroy the forest.",
+      "explanation": "Khi mệnh đề 'if' đứng ở vế sau thì không cần dấu phẩy."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nếu trời không sớm mưa, sẽ có một đợt hạn hán.",
+      "words": ["be", "a", "doesn't", "soon,", "rain", "there", "it", "will", "drought.", "If"],
+      "answer": "If it doesn't rain soon, there will be a drought.",
+      "explanation": "Mệnh đề If phủ định ở hiện tại đơn ('doesn't rain'), mệnh đề chính dùng 'there will be'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Nếu chúng ta tái chế nhựa, chúng ta sẽ giảm ô nhiễm.",
+      "answer": "If we recycle plastic, we will reduce pollution.",
+      "accept": [
+        "If we recycle plastic, we will reduce pollution.",
+        "If we recycle plastic, we'll reduce pollution.",
+        "We will reduce pollution if we recycle plastic.",
+        "We'll reduce pollution if we recycle plastic."
+      ],
+      "explanation": "Câu điều kiện loại 1: If + present simple ('recycle'), will + verb ('will reduce')."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Trừ khi chúng ta bảo vệ môi trường, hành tinh của chúng ta sẽ gặp nguy hiểm.",
+      "answer": "Unless we protect the environment, our planet will be in danger.",
+      "accept": [
+        "Unless we protect the environment, our planet will be in danger.",
+        "Our planet will be in danger unless we protect the environment.",
+        "If we don't protect the environment, our planet will be in danger.",
+        "If we do not protect the environment, our planet will be in danger."
+      ],
+      "explanation": "'Trừ khi' dùng 'Unless' kèm động từ khẳng định ('protect'); 'gặp nguy hiểm' là 'be in danger'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Nếu bạn không tắt đèn, bạn sẽ lãng phí năng lượng.",
+      "answer": "If you don't turn off the lights, you will waste energy.",
+      "accept": [
+        "If you don't turn off the lights, you will waste energy.",
+        "If you do not turn off the lights, you will waste energy.",
+        "If you don't turn off the lights, you'll waste energy.",
+        "Unless you turn off the lights, you will waste energy."
+      ],
+      "explanation": "Mệnh đề If dùng hiện tại đơn phủ định ('don't turn off'), mệnh đề chính dùng 'will waste'."
+    }
+  ]
+}

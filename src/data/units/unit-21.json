@@ -1,0 +1,765 @@
+{
+  "id": 21,
+  "level": "B1",
+  "title": "Friends and relationships",
+  "titleVi": "Bạn bè & các mối quan hệ",
+  "objectives": [
+    "Mô tả tính cách của bạn bè và người thân bằng các tính từ phù hợp",
+    "Sử dụng các cụm động từ và cụm từ quen thuộc về tình bạn và các mối quan hệ",
+    "Dùng thành thạo thì hiện tại hoàn thành với for, since, just, already và yet",
+    "Bước đầu sử dụng thì hiện tại hoàn thành tiếp diễn để nói về hành động kéo dài đến hiện tại"
+  ],
+  "vocabulary": [
+    {
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "pos": "adjective",
+      "meaning": "đáng tin cậy",
+      "example": "Linh is a very reliable friend; she always keeps her promises.",
+      "exampleVi": "Linh là một người bạn rất đáng tin cậy; cô ấy luôn giữ lời hứa."
+    },
+    {
+      "word": "loyal",
+      "ipa": "/ˈlɔɪəl/",
+      "pos": "adjective",
+      "meaning": "trung thành, gắn bó",
+      "example": "True friends stay loyal to you even during difficult times.",
+      "exampleVi": "Những người bạn thật sự luôn trung thành với bạn ngay cả trong lúc khó khăn."
+    },
+    {
+      "word": "generous",
+      "ipa": "/ˈdʒenərəs/",
+      "pos": "adjective",
+      "meaning": "hào phóng, rộng lượng",
+      "example": "My uncle is very generous and often buys gifts for everyone.",
+      "exampleVi": "Chú tôi rất hào phóng và thường mua quà cho mọi người."
+    },
+    {
+      "word": "selfish",
+      "ipa": "/ˈselfɪʃ/",
+      "pos": "adjective",
+      "meaning": "ích kỷ",
+      "example": "It is selfish to think only about your own needs.",
+      "exampleVi": "Thật ích kỷ khi chỉ nghĩ đến nhu cầu của riêng mình."
+    },
+    {
+      "word": "patient",
+      "ipa": "/ˈpeɪʃnt/",
+      "pos": "adjective",
+      "meaning": "kiên nhẫn",
+      "example": "You need to be patient when you teach a child to ride a bike.",
+      "exampleVi": "Bạn cần kiên nhẫn khi dạy một đứa trẻ đi xe đạp."
+    },
+    {
+      "word": "honest",
+      "ipa": "/ˈɒnɪst/",
+      "pos": "adjective",
+      "meaning": "trung thực, thật thà",
+      "example": "I prefer honest friends who tell me the truth kindly.",
+      "exampleVi": "Tôi thích những người bạn trung thực, nói cho tôi sự thật một cách tử tế."
+    },
+    {
+      "word": "sociable",
+      "ipa": "/ˈsəʊʃəbl/",
+      "pos": "adjective",
+      "meaning": "hòa đồng, thích giao tiếp",
+      "example": "Hoa is very sociable and makes new friends at every party.",
+      "exampleVi": "Hoa rất hòa đồng và kết bạn mới ở mọi bữa tiệc."
+    },
+    {
+      "word": "shy",
+      "ipa": "/ʃaɪ/",
+      "pos": "adjective",
+      "meaning": "nhút nhát, hay ngại",
+      "example": "He was quite shy at first, but now he talks comfortably with us.",
+      "exampleVi": "Ban đầu anh ấy khá nhút nhát, nhưng bây giờ anh ấy nói chuyện thoải mái với chúng tôi."
+    },
+    {
+      "word": "cheerful",
+      "ipa": "/ˈtʃɪəfl/",
+      "pos": "adjective",
+      "meaning": "vui vẻ, lạc quan",
+      "example": "Her cheerful smile always makes my day better.",
+      "exampleVi": "Nụ cười vui vẻ của cô ấy luôn làm ngày của tôi tốt đẹp hơn."
+    },
+    {
+      "word": "moody",
+      "ipa": "/ˈmuːdi/",
+      "pos": "adjective",
+      "meaning": "hay thay đổi tâm trạng, ủ rũ",
+      "example": "He can be a bit moody when he has not slept well.",
+      "exampleVi": "Anh ấy có thể hơi thất thường khi ngủ không ngon giấc."
+    },
+    {
+      "word": "sensible",
+      "ipa": "/ˈsensəbl/",
+      "pos": "adjective",
+      "meaning": "biết điều, khôn ngoan, thực tế",
+      "example": "Asking for advice from a sensible friend is always a good idea.",
+      "exampleVi": "Xin lời khuyên từ một người bạn khôn ngoan luôn là một ý hay."
+    },
+    {
+      "word": "sensitive",
+      "ipa": "/ˈsensətɪv/",
+      "pos": "adjective",
+      "meaning": "nhạy cảm, dễ tổn thương",
+      "example": "Be careful with your jokes because Minh is quite sensitive.",
+      "exampleVi": "Hãy cẩn thận với những câu đùa của bạn vì Minh khá nhạy cảm."
+    },
+    {
+      "word": "trust",
+      "ipa": "/trʌst/",
+      "pos": "verb",
+      "meaning": "tin tưởng",
+      "example": "I trust my sister completely and tell her all my secrets.",
+      "exampleVi": "Tôi tin tưởng chị gái hoàn toàn và kể cho chị nghe mọi bí mật của mình."
+    },
+    {
+      "word": "support",
+      "ipa": "/səˈpɔːt/",
+      "pos": "verb",
+      "meaning": "ủng hộ, hỗ trợ",
+      "example": "My parents have always supported my career decisions.",
+      "exampleVi": "Bố mẹ tôi luôn ủng hộ những quyết định nghề nghiệp của tôi."
+    },
+    {
+      "word": "argue",
+      "ipa": "/ˈɑːɡjuː/",
+      "pos": "verb",
+      "meaning": "cãi nhau, tranh cãi",
+      "example": "We rarely argue, even though we have different opinions.",
+      "exampleVi": "Chúng tôi hiếm khi cãi nhau, mặc dù chúng tôi có quan điểm khác nhau."
+    },
+    {
+      "word": "apologise",
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "pos": "verb",
+      "meaning": "xin lỗi",
+      "example": "He called to apologise for forgetting my birthday.",
+      "exampleVi": "Anh ấy gọi điện để xin lỗi vì đã quên sinh nhật của tôi."
+    },
+    {
+      "word": "forgive",
+      "ipa": "/fəˈɡɪv/",
+      "pos": "verb",
+      "meaning": "tha thứ",
+      "example": "It took some time, but she finally forgave him for his mistake.",
+      "exampleVi": "Cần một chút thời gian, nhưng cuối cùng cô ấy cũng tha thứ cho lỗi lầm của anh ấy."
+    },
+    {
+      "word": "friendship",
+      "ipa": "/ˈfrendʃɪp/",
+      "pos": "noun",
+      "meaning": "tình bạn",
+      "example": "A strong friendship needs time, honesty, and respect.",
+      "exampleVi": "Một tình bạn bền chặt cần thời gian, sự trung thực và tôn trọng."
+    },
+    {
+      "word": "relationship",
+      "ipa": "/rɪˈleɪʃnʃɪp/",
+      "pos": "noun",
+      "meaning": "mối quan hệ",
+      "example": "She has a very close relationship with her grandparents.",
+      "exampleVi": "Cô ấy có một mối quan hệ rất thân thiết với ông bà của mình."
+    },
+    {
+      "word": "acquaintance",
+      "ipa": "/əˈkweɪntəns/",
+      "pos": "noun",
+      "meaning": "người quen (chưa thân)",
+      "example": "Tom is not a close friend; he is just an acquaintance from my gym.",
+      "exampleVi": "Tom không phải bạn thân; anh ấy chỉ là một người quen ở phòng tập của tôi."
+    },
+    {
+      "word": "colleague",
+      "ipa": "/ˈkɒliːɡ/",
+      "pos": "noun",
+      "meaning": "đồng nghiệp",
+      "example": "I often have lunch with my colleagues near the office.",
+      "exampleVi": "Tôi thường ăn trưa cùng các đồng nghiệp gần văn phòng."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌpl/",
+      "pos": "noun",
+      "meaning": "cặp đôi",
+      "example": "They are a lovely couple and have been together for five years.",
+      "exampleVi": "Họ là một cặp đôi dễ thương và đã ở bên nhau được năm năm rồi."
+    },
+    {
+      "word": "get on with",
+      "ipa": "/ɡet ɒn wɪð/",
+      "pos": "phrasal verb",
+      "meaning": "hòa thuận với",
+      "example": "Do you get on with your new neighbours?",
+      "exampleVi": "Bạn có hòa thuận với những người hàng xóm mới không?"
+    },
+    {
+      "word": "fall out",
+      "ipa": "/fɔːl aʊt/",
+      "pos": "phrasal verb",
+      "meaning": "cãi nhau rồi giận/nghỉ chơi",
+      "example": "They fell out over money and did not speak for a month.",
+      "exampleVi": "Họ đã cãi nhau vì tiền bạc và không nói chuyện suốt một tháng."
+    },
+    {
+      "word": "make up",
+      "ipa": "/meɪk ʌp/",
+      "pos": "phrasal verb",
+      "meaning": "làm hòa",
+      "example": "After a long talk, the two sisters hugged and made up.",
+      "exampleVi": "Sau một cuộc nói chuyện dài, hai chị em ôm nhau và làm hòa."
+    },
+    {
+      "word": "keep in touch",
+      "ipa": "/kiːp ɪn tʌtʃ/",
+      "pos": "phrase",
+      "meaning": "giữ liên lạc",
+      "example": "We still keep in touch by sending messages every week.",
+      "exampleVi": "Chúng tôi vẫn giữ liên lạc bằng cách nhắn tin mỗi tuần."
+    },
+    {
+      "word": "lose touch",
+      "ipa": "/luːz tʌtʃ/",
+      "pos": "phrase",
+      "meaning": "mất liên lạc",
+      "example": "Sadly, I have lost touch with most of my primary school friends.",
+      "exampleVi": "Đáng buồn là tôi đã mất liên lạc với hầu hết bạn tiểu học."
+    },
+    {
+      "word": "have a lot in common",
+      "ipa": "/hæv ə lɒt ɪn ˈkɒmən/",
+      "pos": "phrase",
+      "meaning": "có nhiều điểm chung",
+      "example": "We became friends quickly because we have a lot in common.",
+      "exampleVi": "Chúng tôi nhanh chóng trở thành bạn vì có nhiều điểm chung."
+    }
+  ],
+  "grammar": {
+    "title": "Hiện tại hoàn thành (for / since, just / already / yet) & Hiện tại hoàn thành tiếp diễn",
+    "intro": "Ở trình độ B1, thì hiện tại hoàn thành không chỉ dùng để nói về trải nghiệm sống mà còn rất phổ biến để nói về các mối quan hệ kéo dài từ quá khứ đến hiện tại, hoặc những việc vừa mới xảy ra. Ngoài ra, thì hiện tại hoàn thành tiếp diễn giúp ta nhấn mạnh quá trình liên tục của một hành động cho tới lúc nói.",
+    "sections": [
+      {
+        "heading": "1. Hiện tại hoàn thành với for và since",
+        "explanation": "Ta dùng thì hiện tại hoàn thành (have/has + V3/ed) với for hoặc since để nói về trạng thái hay hành động bắt đầu trong quá khứ và vẫn tiếp diễn ở hiện tại. Dùng for + khoảng thời gian, và since + mốc thời gian cụ thể. Để hỏi về độ dài thời gian, ta dùng 'How long have/has...?'",
+        "table": [
+          ["Từ khóa", "Cách dùng", "Ví dụ"],
+          ["for", "+ khoảng thời gian (5 years, two months, a long time)", "We have known each other for ten years."],
+          ["since", "+ mốc thời gian (2016, last May, we met at university)", "She has lived in Hanoi since 2018."],
+          ["How long...?", "Hỏi hành động/trạng thái đã kéo dài bao lâu", "How long have you been best friends?"]
+        ],
+        "examples": [
+          { "en": "I have known Khoa for ten years.", "vi": "Tôi đã quen Khoa được mười năm rồi." },
+          { "en": "They have been married since 2019.", "vi": "Họ đã kết hôn từ năm 2019." },
+          { "en": "How long have you worked with your colleagues here?", "vi": "Bạn đã làm việc với các đồng nghiệp ở đây bao lâu rồi?" }
+        ]
+      },
+      {
+        "heading": "2. Just, already và yet trong hiện tại hoàn thành",
+        "explanation": "Ba trạng từ này giúp diễn tả thời điểm hoàn thành của hành động so với hiện tại. 'Just' (vừa mới) và 'already' (đã... rồi) thường đứng giữa have/has và V3 trong câu khẳng định. 'Yet' (chưa) đứng ở cuối câu phủ định và câu hỏi.",
+        "table": [
+          ["Trạng từ", "Ý nghĩa & Loại câu", "Vị trí", "Ví dụ"],
+          ["just", "vừa mới (khẳng định)", "have/has + just + V3", "She has just called me."],
+          ["already", "đã... rồi, sớm hơn dự kiến (khẳng định)", "have/has + already + V3", "I have already apologised to him."],
+          ["yet", "chưa (phủ định & câu hỏi)", "cuối câu", "Have they made up yet? / Not yet."]
+        ],
+        "examples": [
+          { "en": "We have just finished our coffee.", "vi": "Chúng tôi vừa mới uống xong cà phê." },
+          { "en": "Nam has already sent her a message.", "vi": "Nam đã nhắn tin cho cô ấy rồi." },
+          { "en": "Have you forgiven him yet?", "vi": "Bạn đã tha thứ cho anh ấy chưa?" },
+          { "en": "I haven't replied to her email yet.", "vi": "Tôi vẫn chưa trả lời email của cô ấy." }
+        ]
+      },
+      {
+        "heading": "3. Giới thiệu thì hiện tại hoàn thành tiếp diễn",
+        "explanation": "Cấu trúc: S + have/has + been + V-ing. Ta dùng thì này để nhấn mạnh quá trình kéo dài liên tục của một hành động bắt đầu trong quá khứ và vẫn đang tiếp tục (hoặc vừa mới dừng lại và để lại dấu hiệu ở hiện tại).",
+        "table": [
+          ["Dạng câu", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + have/has + been + V-ing", "We have been talking for two hours."],
+          ["Phủ định", "S + haven't/hasn't + been + V-ing", "She hasn't been feeling well lately."],
+          ["Nghi vấn", "Have/Has + S + been + V-ing?", "How long have you been waiting here?"]
+        ],
+        "examples": [
+          { "en": "I have been trying to call him all morning.", "vi": "Tôi đã cố gọi cho anh ấy suốt cả sáng nay." },
+          { "en": "They have been planning their reunion since March.", "vi": "Họ đã lên kế hoạch cho buổi họp lớp từ tháng Ba đến giờ." },
+          { "en": "Your eyes are red. Have you been crying?", "vi": "Mắt bạn đỏ kìa. Bạn vừa khóc phải không?" }
+        ]
+      },
+      {
+        "heading": "4. Hiện tại hoàn thành đơn vs. Hiện tại hoàn thành tiếp diễn",
+        "explanation": "Với các động từ chỉ trạng thái (stative verbs) như know, like, love, trust, be, have (sở hữu), ta KHÔNG dùng dạng tiếp diễn mà chỉ dùng hiện tại hoàn thành đơn. Với động từ hành động, hiện tại hoàn thành đơn nhấn mạnh kết quả hoặc số lần, còn hiện tại hoàn thành tiếp diễn nhấn mạnh khoảng thời gian và quá trình.",
+        "examples": [
+          { "en": "I have known Mai since secondary school. (NOT: have been knowing)", "vi": "Tôi đã quen Mai từ thời cấp hai." },
+          { "en": "She has written three messages to him today. (nhấn mạnh kết quả: 3 tin nhắn)", "vi": "Hôm nay cô ấy đã viết ba tin nhắn cho anh ấy." },
+          { "en": "She has been writing messages all evening. (nhấn mạnh quá trình kéo dài)", "vi": "Cô ấy đã nhắn tin suốt cả buổi tối." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay dùng thì hiện tại đơn khi dịch 'Tôi quen bạn ấy 5 năm rồi': ❌ I know him for 5 years → ✅ I have known him for 5 years.",
+      "Đừng nhầm for và since: for + khoảng thời gian (for three weeks), since + mốc thời gian (since Monday / since 2020).",
+      "Không dùng các động từ trạng thái như know, trust, love ở thì tiếp diễn: ❌ We have been knowing each other for years → ✅ We have known each other for years.",
+      "Chú ý vị trí của yet và already: ❌ I have yet not called him → ✅ I haven't called him yet."
+    ]
+  },
+  "reading": {
+    "title": "Ten Years of True Friendship",
+    "text": "I have known my best friend, Khoa, since 2016, when we first met at a university orientation day in Ho Chi Minh City. At that time, I was quite shy and did not know anyone in the city. Khoa, however, was cheerful and sociable, and he started a conversation with me immediately. We soon discovered that we had a lot in common: we both loved football, street food, and classic rock music.\n\nOver the past ten years, our friendship has grown much stronger. Although we now work in different companies and have busy schedules, we have always kept in touch. Many of my other university classmates have become distant acquaintances, and sadly I have lost touch with a few of them. With Khoa, it is completely different. He is the most reliable and loyal person I have ever met. Whenever I have a problem, he listens carefully and gives sensible advice.\n\nOf course, even close friends do not agree on everything. Two years ago, we actually fell out over a small misunderstanding about a weekend trip. I was a bit moody that week, and he was quite sensitive about my comments. We argued and did not speak for five days. In the end, I realised I was selfish, so I called him to apologise. Khoa is very generous and patient; he forgave me immediately, and we made up over a bowl of pho.\n\nRecently, Khoa has been preparing for his wedding next month. He and his fiancée, Thao, are a wonderful couple, and they have been dating for four years. They have already sent out the invitations, and Khoa has just asked me to give a short speech at the wedding. I have been writing my speech for three evenings, but I haven't finished it yet. I want it to be honest and warm, just like our friendship.",
+    "translation": "Tôi đã quen người bạn thân nhất của mình, Khoa, từ năm 2016, khi chúng tôi gặp nhau lần đầu vào ngày định hướng đại học ở Thành phố Hồ Chí Minh. Lúc đó, tôi khá nhút nhát và không quen ai ở thành phố này. Tuy nhiên, Khoa lại vui vẻ và hòa đồng, và cậu ấy đã bắt chuyện với tôi ngay lập tức. Chúng tôi sớm nhận ra rằng mình có rất nhiều điểm chung: cả hai đều thích bóng đá, đồ ăn đường phố và nhạc rock cổ điển.\n\nTrong suốt mười năm qua, tình bạn của chúng tôi đã trở nên bền chặt hơn nhiều. Dù bây giờ chúng tôi làm việc ở hai công ty khác nhau và có lịch trình bận rộn, chúng tôi vẫn luôn giữ liên lạc. Nhiều bạn cùng lớp đại học khác của tôi đã trở thành người quen xa cách, và đáng buồn là tôi đã mất liên lạc với một vài người trong số họ. Với Khoa thì hoàn toàn khác. Cậu ấy là người đáng tin cậy và trung thành nhất mà tôi từng gặp. Bất cứ khi nào tôi gặp vấn đề, cậu ấy đều lắng nghe cẩn thận và đưa ra những lời khuyên khôn ngoan.\n\nTất nhiên, ngay cả bạn thân cũng không đồng ý với nhau về mọi thứ. Hai năm trước, chúng tôi thực sự đã giận nhau vì một hiểu lầm nhỏ về chuyến đi cuối tuần. Tuần đó tôi hơi thất thường, còn cậu ấy thì khá nhạy cảm với những lời nhận xét của tôi. Chúng tôi đã cãi nhau và không nói chuyện trong năm ngày. Cuối cùng, tôi nhận ra mình đã ích kỷ, nên tôi đã gọi điện để xin lỗi. Khoa rất rộng lượng và kiên nhẫn; cậu ấy tha thứ cho tôi ngay lập tức, và chúng tôi đã làm hòa bên một tô phở.\n\nGần đây, Khoa đang chuẩn bị cho đám cưới vào tháng tới. Cậu ấy và vợ sắp cưới, Thảo, là một cặp đôi tuyệt vời, và họ đã hẹn hò được bốn năm. Họ đã gửi thiệp mời rồi, và Khoa vừa mới nhờ tôi phát biểu một đoạn ngắn trong đám cưới. Tôi đã viết bài phát biểu của mình suốt ba buổi tối rồi, nhưng tôi vẫn chưa hoàn thành nó. Tôi muốn bài phát biểu thật trung thực và ấm áp, giống như tình bạn của chúng tôi vậy."
+  },
+  "listening": {
+    "title": "Catching Up at a Café",
+    "context": "Lan và Nam gặp nhau ở quán cà phê sau giờ làm để hỏi thăm chuyện bạn bè và người yêu.",
+    "lines": [
+      { "speaker": "Lan", "gender": "female", "text": "Hi Nam! Sorry I'm late. Have you been waiting long?" },
+      { "speaker": "Nam", "gender": "male", "text": "No problem at all, Lan. I've only been sitting here for about ten minutes. I've already ordered two iced coffees." },
+      { "speaker": "Lan", "gender": "female", "text": "Oh, thanks! You're always so generous. How have you been lately?" },
+      { "speaker": "Nam", "gender": "male", "text": "Pretty good, actually. I've been getting on really well with my new colleagues at the office, especially Duc." },
+      { "speaker": "Lan", "gender": "female", "text": "That's great! How long have you known Duc?" },
+      { "speaker": "Nam", "gender": "male", "text": "Since January, when I joined the marketing team. He's super reliable and cheerful, and we have a lot in common." },
+      { "speaker": "Lan", "gender": "female", "text": "It's always nice to make a good friend at work. And how are things with Linh? Have you two made up yet?" },
+      { "speaker": "Nam", "gender": "male", "text": "Yes, we have! We fell out on Saturday because I forgot to call her after my football match. She's a little sensitive, you know." },
+      { "speaker": "Lan", "gender": "female", "text": "Well, to be honest, I understand why she was upset. Did you apologise?" },
+      { "speaker": "Nam", "gender": "male", "text": "Of course! I apologised on Sunday morning and cooked dinner for her. She forgave me straight away, and she's just sent me a really sweet message." },
+      { "speaker": "Lan", "gender": "female", "text": "I'm glad to hear that. You're a lovely couple. By the way, have you kept in touch with anyone from our high school class?" },
+      { "speaker": "Nam", "gender": "male", "text": "Only a few people. I've lost touch with most of them, unfortunately. Why do you ask?" },
+      { "speaker": "Lan", "gender": "female", "text": "I've been organising a small class reunion for next month. I've already contacted fifteen people, but I haven't found Minh's new phone number yet." },
+      { "speaker": "Nam", "gender": "male", "text": "I still have Minh's number! Let me send it to you right now." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a paragraph (110–140 words) about a close friend or an important relationship in your life. Explain how long you have known this person, describe their personality, mention what you have in common, and say why you value the relationship.",
+    "promptVi": "Viết một đoạn văn (110–140 từ) về một người bạn thân hoặc một mối quan hệ quan trọng trong cuộc đời bạn. Nêu rõ bạn đã quen người này bao lâu, mô tả tính cách của họ, kể những điểm chung của hai người và giải thích lý do bạn trân trọng mối quan hệ này.",
+    "minWords": 110,
+    "checklist": [
+      "Sử dụng thì hiện tại hoàn thành với for hoặc since để nói bạn đã quen người đó bao lâu",
+      "Dùng ít nhất 3 tính từ chỉ tính cách (ví dụ: reliable, loyal, patient, cheerful, honest)",
+      "Dùng ít nhất 2 cụm từ về mối quan hệ (ví dụ: get on with, keep in touch, have a lot in common)",
+      "Đảm bảo độ dài tối thiểu 110 từ và bố cục rõ ràng"
+    ],
+    "usefulPhrases": [
+      "I have known ... since / for ...",
+      "We get on really well with each other because ...",
+      "We have a lot in common, especially ...",
+      "He/She is one of the most reliable and ... people I know.",
+      "Even when we are busy, we always keep in touch.",
+      "I truly value our friendship because ..."
+    ],
+    "sampleAnswer": "One of the most important people in my life is my close friend, Huong. I have known her since 2018, when we started studying at the same university. At first, I thought she was a little shy, but after a few weeks we realised that we had a lot in common, especially our love for travelling and cooking. Huong is extremely reliable, patient, and honest. Whenever I feel stressed about work, she always supports me and gives sensible advice. We have rarely argued over the past few years, and even when we disagree, we talk calmly and make up quickly. Although we have been living in different cities for two years, we still keep in touch every week. I truly value our friendship because I can trust her completely."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A ___ friend always does what they promise and never lets you down.",
+      "options": ["moody", "reliable", "selfish", "shy"],
+      "answer": 1,
+      "explanation": "'reliable' nghĩa là đáng tin cậy — luôn giữ lời hứa và không làm bạn thất vọng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Mai loves meeting new people and talking at parties. She is very ___.",
+      "options": ["sociable", "sensitive", "selfish", "loyal"],
+      "answer": 0,
+      "explanation": "'sociable' nghĩa là hòa đồng, thích giao tiếp."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My brother and I ___ last week over a silly comment, but we are talking again now.",
+      "options": ["kept in touch", "got on with", "fell out", "supported"],
+      "answer": 2,
+      "explanation": "'fall out' (quá khứ: fell out) nghĩa là cãi nhau rồi giận, nghỉ chơi."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "He is not a close friend; he is just an ___ from my English club.",
+      "options": ["couple", "friendship", "colleague", "acquaintance"],
+      "answer": 3,
+      "explanation": "'acquaintance' là người quen biết sơ giao, chưa thân."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Please be careful with what you say to Minh. He is quite ___ and gets hurt easily.",
+      "options": ["sensible", "sensitive", "generous", "cheerful"],
+      "answer": 1,
+      "explanation": "'sensitive' nghĩa là nhạy cảm, dễ bị tổn thương (khác với 'sensible' là khôn ngoan, biết điều)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Even after moving abroad, we still ___ by calling each other every Sunday.",
+      "options": ["lose touch", "fall out", "keep in touch", "argue"],
+      "answer": 2,
+      "explanation": "'keep in touch' nghĩa là giữ liên lạc."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "After their big argument, they talked honestly and decided to ___ up.",
+      "answer": "make",
+      "accept": ["make"],
+      "hint": "Cụm động từ nghĩa là 'làm hòa'",
+      "explanation": "'make up' là cụm động từ mang nghĩa làm hòa sau khi cãi nhau."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I ___ my best friend completely, so I can share any secret with her.",
+      "answer": "trust",
+      "accept": ["trust"],
+      "hint": "Động từ nghĩa là 'tin tưởng'",
+      "explanation": "'trust' nghĩa là tin tưởng ai đó."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Do you get ___ with all of your colleagues at work?",
+      "answer": "on",
+      "accept": ["on"],
+      "hint": "Cụm động từ nghĩa là 'hòa thuận với'",
+      "explanation": "'get on with someone' nghĩa là có mối quan hệ tốt, hòa thuận với ai đó."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "He called me to ___ for breaking my favourite mug.",
+      "answer": "apologise",
+      "accept": ["apologise", "apologize"],
+      "hint": "Động từ nghĩa là 'xin lỗi'",
+      "explanation": "'apologise' (Anh-Anh) hoặc 'apologize' (Anh-Mỹ) đều có nghĩa là xin lỗi."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We have been best friends ___ more than twelve years.",
+      "options": ["for", "since", "already", "yet"],
+      "answer": 0,
+      "explanation": "Dùng 'for' trước khoảng thời gian ('more than twelve years')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Linh has lived in Da Nang ___ 2020.",
+      "options": ["for", "just", "yet", "since"],
+      "answer": 3,
+      "explanation": "Dùng 'since' trước mốc thời gian cụ thể ('2020')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Have you spoken to your sister ___?",
+      "options": ["already", "just", "since", "yet"],
+      "answer": 3,
+      "explanation": "'yet' được dùng ở cuối câu hỏi và câu phủ định trong thì hiện tại hoàn thành."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Don't worry about the wedding invitations. We have ___ sent them.",
+      "options": ["already", "yet", "for", "since"],
+      "answer": 0,
+      "explanation": "'already' đứng giữa 'have/has' và V3 trong câu khẳng định, nghĩa là 'đã... rồi'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I ___ Khoa since we met at university.",
+      "options": ["know", "am knowing", "have known", "have been knowing"],
+      "answer": 2,
+      "explanation": "'know' là động từ trạng thái (stative verb) nên dùng hiện tại hoàn thành đơn 'have known', không dùng dạng tiếp diễn."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "You look tired! What ___ all afternoon?",
+      "options": ["do you do", "did you do", "are you doing", "have you been doing"],
+      "answer": 3,
+      "explanation": "Dùng hiện tại hoàn thành tiếp diễn 'have you been doing' để hỏi về hành động kéo dài gây ra dấu hiệu hiện tại ('You look tired')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She has ___ arrived at the café, so let's go inside now.",
+      "options": ["just", "for", "yet", "since"],
+      "answer": 0,
+      "explanation": "'just' nghĩa là 'vừa mới', đứng giữa 'has' và 'arrived'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "They ___ (be) married since last summer.",
+      "answer": "have been",
+      "accept": ["have been", "'ve been"],
+      "hint": "Hiện tại hoàn thành với chủ ngữ 'They'",
+      "explanation": "Với 'since last summer', ta dùng thì hiện tại hoàn thành: 'have been'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I haven't finished writing my speech ___.",
+      "answer": "yet",
+      "accept": ["yet"],
+      "hint": "Trạng từ cuối câu phủ định nghĩa là 'chưa'",
+      "explanation": "'yet' đứng ở cuối câu phủ định trong thì hiện tại hoàn thành."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "How long ___ you been waiting for your friend?",
+      "answer": "have",
+      "accept": ["have"],
+      "hint": "Trợ động từ của hiện tại hoàn thành tiếp diễn với 'you'",
+      "explanation": "Câu hỏi hiện tại hoàn thành tiếp diễn: 'How long + have + you + been + V-ing?'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She ___ (try) to call him for over an hour, but his phone is off.",
+      "answer": "has been trying",
+      "accept": ["has been trying", "'s been trying"],
+      "hint": "Hiện tại hoàn thành tiếp diễn với chủ ngữ 'She'",
+      "explanation": "Nhấn mạnh hành động lặp đi lặp lại/kéo dài hơn một giờ đến hiện tại: 'has been trying'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "We have lived next door to them ___ five years.",
+      "answer": "for",
+      "accept": ["for"],
+      "hint": "Dùng for hay since trước 'five years'?",
+      "explanation": "'five years' là khoảng thời gian, nên dùng 'for'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where did the writer first meet Khoa?",
+      "options": [
+        "At a university orientation day",
+        "At a football match",
+        "At a company in Ho Chi Minh City",
+        "At a rock concert"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 1 nêu rõ: 'when we first met at a university orientation day in Ho Chi Minh City'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What was the writer like when they first met?",
+      "options": [
+        "Very sociable and loud",
+        "Quite shy and new to the city",
+        "Moody and unfriendly",
+        "Very confident and cheerful"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 1 viết: 'At that time, I was quite shy and did not know anyone in the city.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did the writer and Khoa fall out two years ago?",
+      "options": [
+        "Because of a problem at work",
+        "Because they argued about football",
+        "Because of a misunderstanding about a weekend trip",
+        "Because Khoa forgot the writer's birthday"
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 3 ghi rõ: 'Two years ago, we actually fell out over a small misunderstanding about a weekend trip.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How did they make up after the argument?",
+      "options": [
+        "Khoa sent a long letter to apologise.",
+        "They met for coffee the next day.",
+        "Thao helped them talk to each other.",
+        "The writer called to apologise and they ate pho together."
+      ],
+      "answer": 3,
+      "explanation": "Đoạn 3 nêu: 'I called him to apologise. Khoa... forgave me immediately, and we made up over a bowl of pho.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What has the writer been doing for three evenings?",
+      "options": [
+        "Sending out wedding invitations",
+        "Writing a short speech for Khoa's wedding",
+        "Planning a weekend trip with Khoa",
+        "Contacting old university classmates"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 4 viết: 'I have been writing my speech for three evenings, but I haven't finished it yet.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer and Khoa currently work at the same company.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 2 nói: 'we now work in different companies'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Khoa and Thao have been dating for four years.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 4 nêu rõ: 'they have been dating for four years'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer has already finished his wedding speech.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 4 nói: 'but I haven't finished it yet'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How long has Nam been sitting at the café?",
+      "options": [
+        "For half an hour",
+        "For about ten minutes",
+        "Since January",
+        "For two hours"
+      ],
+      "answer": 1,
+      "explanation": "Nam nói: 'I've only been sitting here for about ten minutes.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why did Nam and Linh fall out on Saturday?",
+      "options": [
+        "Nam was late for dinner.",
+        "Nam did not invite her to the office party.",
+        "Nam lost his phone.",
+        "Nam forgot to call her after his football match."
+      ],
+      "answer": 3,
+      "explanation": "Nam giải thích: 'We fell out on Saturday because I forgot to call her after my football match.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Lan organising for next month?",
+      "options": [
+        "A small high school class reunion",
+        "A birthday party for Nam",
+        "A marketing team dinner",
+        "A weekend football match"
+      ],
+      "answer": 0,
+      "explanation": "Lan nói: 'I've been organising a small class reunion for next month.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Nam has known his colleague Duc since January.",
+      "answer": true,
+      "explanation": "Đúng. Khi Lan hỏi quen Đức bao lâu, Nam đáp: 'Since January, when I joined the marketing team.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Lan has already found Minh's new phone number.",
+      "answer": false,
+      "explanation": "Sai. Lan nói: 'but I haven't found Minh's new phone number yet.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I've already ordered two iced coffees.",
+      "explanation": "Câu dùng hiện tại hoàn thành với 'already': I've already ordered two iced coffees."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "He's super reliable and cheerful, and we have a lot in common.",
+      "explanation": "Chú ý tính từ 'reliable', 'cheerful' và cụm từ 'have a lot in common'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I've lost touch with most of them, unfortunately.",
+      "explanation": "Chú ý cụm từ 'lost touch with' (mất liên lạc với) và trạng từ 'unfortunately'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi đã quen bạn thân của mình từ năm 2016.",
+      "words": ["2016.", "known", "since", "best", "have", "friend", "I", "my"],
+      "answer": "I have known my best friend since 2016.",
+      "explanation": "Thì hiện tại hoàn thành với 'since': S + have known + O + since + mốc thời gian."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Hai người họ đã làm hòa chưa?",
+      "words": ["yet?", "made", "Have", "up", "they"],
+      "answer": "Have they made up yet?",
+      "explanation": "Câu hỏi hiện tại hoàn thành với 'yet' đặt ở cuối câu."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy đã chờ bạn suốt nửa tiếng đồng hồ rồi.",
+      "words": ["for", "hour.", "has", "half", "an", "She", "waiting", "been"],
+      "answer": "She has been waiting for half an hour.",
+      "explanation": "Hiện tại hoàn thành tiếp diễn: She has been waiting + for + khoảng thời gian."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chúng tôi hòa thuận vì chúng tôi có nhiều điểm chung.",
+      "words": ["a", "on", "because", "lot", "We", "in", "get", "common.", "have", "we"],
+      "answer": "We get on because we have a lot in common.",
+      "explanation": "Kết hợp hai cụm từ trọng tâm: 'get on' và 'have a lot in common'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi đã biết cô ấy được năm năm rồi.",
+      "answer": "I have known her for five years.",
+      "accept": [
+        "I have known her for five years.",
+        "I've known her for five years.",
+        "I have known her for 5 years.",
+        "I've known her for 5 years."
+      ],
+      "explanation": "Dùng hiện tại hoàn thành 'have known' + 'for five years' (khoảng thời gian)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Anh ấy vừa mới xin lỗi vì sai lầm của mình.",
+      "answer": "He has just apologised for his mistake.",
+      "accept": [
+        "He has just apologised for his mistake.",
+        "He's just apologised for his mistake.",
+        "He has just apologized for his mistake.",
+        "He's just apologized for his mistake."
+      ],
+      "explanation": "'just' đứng giữa 'has' và 'apologised/apologized'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Họ vẫn chưa giữ liên lạc kể từ khi tốt nghiệp.",
+      "answer": "They haven't kept in touch since they graduated.",
+      "accept": [
+        "They haven't kept in touch since they graduated.",
+        "They have not kept in touch since they graduated.",
+        "They haven't kept in touch since graduation.",
+        "They have not kept in touch since graduation."
+      ],
+      "explanation": "Dùng hiện tại hoàn thành phủ định 'haven't kept in touch' + 'since'."
+    }
+  ]
+}

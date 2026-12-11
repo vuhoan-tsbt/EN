@@ -1,0 +1,703 @@
+{
+  "id": 2,
+  "level": "A1",
+  "title": "My family",
+  "titleVi": "Gia đình tôi",
+  "objectives": [
+    "Gọi tên các thành viên trong gia đình bằng tiếng Anh",
+    "Mô tả đơn giản về tuổi tác và ngoại hình (cao, thấp, trẻ, lớn tuổi) với các số từ 20 đến 100",
+    "Sử dụng đúng tính từ sở hữu (my, your, his, her, its, our, their) và sở hữu cách ('s)",
+    "Đặt câu phủ định và câu hỏi Yes/No với động từ to be"
+  ],
+  "vocabulary": [
+    {
+      "word": "family",
+      "ipa": "/ˈfæməli/",
+      "pos": "noun",
+      "meaning": "gia đình",
+      "example": "My family is very happy.",
+      "exampleVi": "Gia đình tôi rất hạnh phúc."
+    },
+    {
+      "word": "parents",
+      "ipa": "/ˈpeərənts/",
+      "pos": "noun",
+      "meaning": "bố mẹ, cha mẹ",
+      "example": "My parents are forty-five years old.",
+      "exampleVi": "Bố mẹ tôi bốn mươi lăm tuổi."
+    },
+    {
+      "word": "mother",
+      "ipa": "/ˈmʌðə(r)/",
+      "pos": "noun",
+      "meaning": "mẹ",
+      "example": "Her mother is very kind.",
+      "exampleVi": "Mẹ của cô ấy rất tốt bụng."
+    },
+    {
+      "word": "father",
+      "ipa": "/ˈfɑːðə(r)/",
+      "pos": "noun",
+      "meaning": "bố, cha",
+      "example": "Nam's father is tall.",
+      "exampleVi": "Bố của Nam rất cao."
+    },
+    {
+      "word": "sister",
+      "ipa": "/ˈsɪstə(r)/",
+      "pos": "noun",
+      "meaning": "chị gái, em gái",
+      "example": "Is your sister twenty years old?",
+      "exampleVi": "Chị gái bạn hai mươi tuổi phải không?"
+    },
+    {
+      "word": "brother",
+      "ipa": "/ˈbrʌðə(r)/",
+      "pos": "noun",
+      "meaning": "anh trai, em trai",
+      "example": "My brother isn't short; he is tall.",
+      "exampleVi": "Anh trai tôi không thấp; anh ấy cao."
+    },
+    {
+      "word": "daughter",
+      "ipa": "/ˈdɔːtə(r)/",
+      "pos": "noun",
+      "meaning": "con gái",
+      "example": "Their daughter is eight years old.",
+      "exampleVi": "Con gái của họ tám tuổi."
+    },
+    {
+      "word": "son",
+      "ipa": "/sʌn/",
+      "pos": "noun",
+      "meaning": "con trai",
+      "example": "Mr. Hung's son is a good student.",
+      "exampleVi": "Con trai của chú Hùng là một học sinh giỏi."
+    },
+    {
+      "word": "grandmother",
+      "ipa": "/ˈɡrænmʌðə(r)/",
+      "pos": "noun",
+      "meaning": "bà (nội, ngoại)",
+      "example": "My grandmother is seventy years old.",
+      "exampleVi": "Bà của tôi bảy mươi tuổi."
+    },
+    {
+      "word": "grandfather",
+      "ipa": "/ˈɡrænfɑːðə(r)/",
+      "pos": "noun",
+      "meaning": "ông (nội, ngoại)",
+      "example": "His grandfather is old and friendly.",
+      "exampleVi": "Ông của cậu ấy lớn tuổi và thân thiện."
+    },
+    {
+      "word": "aunt",
+      "ipa": "/ɑːnt/",
+      "pos": "noun",
+      "meaning": "cô, dì, bác gái",
+      "example": "Aunt Nga is my father's sister.",
+      "exampleVi": "Cô Nga là em gái của bố tôi."
+    },
+    {
+      "word": "uncle",
+      "ipa": "/ˈʌŋkl/",
+      "pos": "noun",
+      "meaning": "chú, cậu, bác trai",
+      "example": "Our uncle is forty years old.",
+      "exampleVi": "Chú của chúng tôi bốn mươi tuổi."
+    },
+    {
+      "word": "cousin",
+      "ipa": "/ˈkʌzn/",
+      "pos": "noun",
+      "meaning": "anh, chị, em họ",
+      "example": "Chi is my cousin. She is very nice.",
+      "exampleVi": "Chi là em họ của tôi. Em ấy rất dễ thương."
+    },
+    {
+      "word": "husband",
+      "ipa": "/ˈhʌzbənd/",
+      "pos": "noun",
+      "meaning": "chồng",
+      "example": "Her husband is thirty-five years old.",
+      "exampleVi": "Chồng của cô ấy ba mươi lăm tuổi."
+    },
+    {
+      "word": "wife",
+      "ipa": "/waɪf/",
+      "pos": "noun",
+      "meaning": "vợ",
+      "example": "Uncle Hung's wife is very friendly.",
+      "exampleVi": "Vợ của chú Hùng rất thân thiện."
+    },
+    {
+      "word": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "pos": "noun",
+      "meaning": "em bé",
+      "example": "Their baby is one year old.",
+      "exampleVi": "Em bé của họ được một tuổi."
+    },
+    {
+      "word": "tall",
+      "ipa": "/tɔːl/",
+      "pos": "adjective",
+      "meaning": "cao",
+      "example": "My father and my brother are tall.",
+      "exampleVi": "Bố tôi và anh trai tôi đều cao."
+    },
+    {
+      "word": "short",
+      "ipa": "/ʃɔːt/",
+      "pos": "adjective",
+      "meaning": "thấp, lùn",
+      "example": "I am not tall; I am short.",
+      "exampleVi": "Tôi không cao; tôi thấp."
+    },
+    {
+      "word": "young",
+      "ipa": "/jʌŋ/",
+      "pos": "adjective",
+      "meaning": "trẻ",
+      "example": "Your parents are very young.",
+      "exampleVi": "Bố mẹ bạn rất trẻ."
+    },
+    {
+      "word": "old",
+      "ipa": "/əʊld/",
+      "pos": "adjective",
+      "meaning": "già, lớn tuổi",
+      "example": "My grandfather is old, but he is strong.",
+      "exampleVi": "Ông tôi đã lớn tuổi, nhưng ông rất khỏe."
+    },
+    {
+      "word": "thirty",
+      "ipa": "/ˈθɜːti/",
+      "pos": "number",
+      "meaning": "số ba mươi (30)",
+      "example": "My aunt is thirty years old.",
+      "exampleVi": "Dì tôi ba mươi tuổi."
+    },
+    {
+      "word": "forty",
+      "ipa": "/ˈfɔːti/",
+      "pos": "number",
+      "meaning": "số bốn mươi (40)",
+      "example": "Uncle Minh is forty years old.",
+      "exampleVi": "Chú Minh bốn mươi tuổi."
+    },
+    {
+      "word": "fifty",
+      "ipa": "/ˈfɪfti/",
+      "pos": "number",
+      "meaning": "số năm mươi (50)",
+      "example": "Her father is fifty.",
+      "exampleVi": "Bố của cô ấy năm mươi tuổi."
+    },
+    {
+      "word": "seventy",
+      "ipa": "/ˈsevnti/",
+      "pos": "number",
+      "meaning": "số bảy mươi (70)",
+      "example": "Our grandmother is seventy-two.",
+      "exampleVi": "Bà của chúng tôi bảy mươi hai tuổi."
+    },
+    {
+      "word": "hundred",
+      "ipa": "/ˈhʌndrəd/",
+      "pos": "number",
+      "meaning": "một trăm (100)",
+      "example": "One hundred is a big number.",
+      "exampleVi": "Một trăm là một con số lớn."
+    }
+  ],
+  "grammar": {
+    "title": "Tính từ sở hữu, Sở hữu cách ('s) & Động từ TO BE (Phủ định & Câu hỏi)",
+    "intro": "Khi nói về gia đình, ta cần biết cách diễn đạt sự sở hữu (của tôi, của anh ấy, của Lan...) và cách phủ định hoặc đặt câu hỏi Yes/No với động từ \"to be\". Đây là nền tảng giúp bạn hỏi đáp tự nhiên về người thân và bạn bè.",
+    "sections": [
+      {
+        "heading": "1. Tính từ sở hữu (Possessive adjectives)",
+        "explanation": "Tính từ sở hữu luôn đứng TRƯỚC một danh từ để chỉ danh từ đó thuộc về ai. Mỗi đại từ nhân xưng có một tính từ sở hữu tương ứng.",
+        "table": [
+          ["Đại từ chủ ngữ", "Tính từ sở hữu", "Nghĩa tiếng Việt", "Ví dụ"],
+          ["I", "my", "của tôi", "my mother"],
+          ["you", "your", "của bạn / các bạn", "your brother"],
+          ["he", "his", "của anh ấy / ông ấy", "his father"],
+          ["she", "her", "của cô ấy / bà ấy", "her sister"],
+          ["it", "its", "của nó", "its name"],
+          ["we", "our", "của chúng tôi", "our family"],
+          ["they", "their", "của họ", "their daughter"]
+        ],
+        "examples": [
+          { "en": "This is my brother. His name is Tuan.", "vi": "Đây là anh trai tôi. Tên anh ấy là Tuấn." },
+          { "en": "Lan is my friend. Her parents are very kind.", "vi": "Lan là bạn tôi. Bố mẹ cô ấy rất tốt bụng." },
+          { "en": "They are my aunt and uncle. Their baby is cute.", "vi": "Họ là cô chú của tôi. Em bé của họ rất dễ thương." }
+        ]
+      },
+      {
+        "heading": "2. Sở hữu cách ('s)",
+        "explanation": "Để nói \"của ai đó\" với tên riêng hoặc danh từ số ít, ta thêm 's vào sau người sở hữu: [Người sở hữu]'s + [Danh từ]. Với danh từ số nhiều đã có sẵn đuôi -s (như parents), ta chỉ cần thêm dấu nháy đơn (').",
+        "table": [
+          ["Dạng", "Ví dụ", "Nghĩa tiếng Việt"],
+          ["Tên riêng + 's", "Lan's sister", "em gái của Lan"],
+          ["Danh từ số ít + 's", "my father's brother", "em trai của bố tôi"],
+          ["Danh từ số nhiều tận cùng -s + '", "my parents' room", "phòng của bố mẹ tôi"]
+        ],
+        "examples": [
+          { "en": "Nam's father is forty-eight years old.", "vi": "Bố của Nam bốn mươi tám tuổi." },
+          { "en": "Aunt Nga is my mother's sister.", "vi": "Dì Nga là em gái của mẹ tôi." },
+          { "en": "Ben's cousin is tall.", "vi": "Anh họ của Ben rất cao." }
+        ]
+      },
+      {
+        "heading": "3. Động từ \"to be\" ở thể phủ định",
+        "explanation": "Để tạo câu phủ định, ta chỉ cần thêm \"not\" ngay sau am / is / are. Trong giao tiếp, thường dùng dạng viết tắt isn't (= is not) và aren't (= are not). Lưu ý: \"am not\" không viết tắt thành amn't mà viết là \"I'm not\".",
+        "table": [
+          ["Chủ ngữ", "Dạng đầy đủ", "Dạng viết tắt", "Ví dụ"],
+          ["I", "I am not", "I'm not", "I'm not tall."],
+          ["he / she / it", "is not", "isn't", "She isn't thirty."],
+          ["you / we / they", "are not", "aren't", "They aren't old."]
+        ],
+        "examples": [
+          { "en": "I'm not thirty. I'm twenty-five.", "vi": "Tôi không phải 30 tuổi. Tôi 25 tuổi." },
+          { "en": "My brother isn't short. He's tall.", "vi": "Anh trai tôi không thấp. Anh ấy cao." },
+          { "en": "Her parents aren't old.", "vi": "Bố mẹ cô ấy không lớn tuổi." }
+        ]
+      },
+      {
+        "heading": "4. Câu hỏi Yes/No với \"to be\" và câu trả lời ngắn",
+        "explanation": "Để đặt câu hỏi Có/Không, ta đảo Am / Is / Are lên trước chủ ngữ. Khi trả lời ngắn, ta dùng \"Yes, + đại từ + am/is/are.\" hoặc \"No, + đại từ + 'm not / isn't / aren't.\".",
+        "table": [
+          ["Câu hỏi", "Trả lời khẳng định", "Trả lời phủ định"],
+          ["Am I late?", "Yes, you are.", "No, you aren't."],
+          ["Are you a student?", "Yes, I am.", "No, I'm not."],
+          ["Is he / she tall?", "Yes, he / she is.", "No, he / she isn't."],
+          ["Are they your parents?", "Yes, they are.", "No, they aren't."]
+        ],
+        "examples": [
+          { "en": "Is your grandfather seventy? — Yes, he is.", "vi": "Ông bạn bảy mươi tuổi phải không? — Đúng rồi." },
+          { "en": "Are they your cousins? — No, they aren't. They're my friends.", "vi": "Họ là anh em họ của bạn à? — Không phải. Họ là bạn tôi." },
+          { "en": "Is Anna's mother short? — No, she isn't.", "vi": "Mẹ của Anna thấp phải không? — Không, bác ấy không thấp." }
+        ]
+      }
+    ],
+    "tips": [
+      "Trong câu trả lời ngắn khẳng định, KHÔNG viết tắt động từ to be: ❌ Yes, he's. / Yes, I'm. → ✅ Yes, he is. / Yes, I am.",
+      "Không dùng \"no\" để phủ định: ❌ My sister no is tall. → ✅ My sister isn't tall.",
+      "Trật tự sở hữu cách 's ngược với tiếng Việt: \"mẹ của Lan\" phải là \"Lan's mother\" (KHÔNG nói \"mother's Lan\").",
+      "Chú ý chọn \"his\" (của nam) và \"her\" (của nữ) dựa vào NGƯỜI SỞ HỮU: \"Mai and her brother\" (Mai là nữ nên dùng \"her\", dù \"brother\" là nam)."
+    ]
+  },
+  "reading": {
+    "title": "Lan's Big Family",
+    "text": "Hello! My name is Lan, and this is a photo of my family. My family is big and very happy.\n\nThese are my parents. My father's name is Minh. He is forty-eight years old. He is tall and strong. My mother's name is Huong. She is forty-five. She isn't tall; she is short and very kind. My brother is Tuan. He is twenty-two years old. Like my father, Tuan is tall. My little sister is Nhi. She is twelve years old.\n\nMy grandparents are in this photo too. My grandfather is seventy-four, and my grandmother is seventy. They aren't young, but they are very healthy and warm. Next to them are my uncle Hung and his wife, Aunt Nga. Uncle Hung is my father's brother. He is forty, and Aunt Nga is thirty-eight. Their daughter is Chi, and their baby son is Khoi. Chi and Khoi are my cousins. Khoi is only one year old!",
+    "translation": "Xin chào! Tên tôi là Lan, và đây là một bức ảnh gia đình tôi. Gia đình tôi đông người và rất hạnh phúc.\n\nĐây là bố mẹ tôi. Tên bố tôi là Minh. Bố bốn mươi tám tuổi. Bố cao và khỏe mạnh. Tên mẹ tôi là Hương. Mẹ bốn mươi lăm tuổi. Mẹ không cao; mẹ thấp và rất tốt bụng. Anh trai tôi là Tuấn. Anh ấy hai mươi hai tuổi. Giống bố tôi, Tuấn rất cao. Em gái nhỏ của tôi là Nhi. Em ấy mười hai tuổi.\n\nÔng bà tôi cũng có mặt trong bức ảnh này. Ông tôi bảy mươi tư tuổi, còn bà tôi bảy mươi tuổi. Ông bà không còn trẻ nhưng rất khỏe mạnh và ấm áp. Bên cạnh ông bà là chú Hùng và vợ chú là cô Nga. Chú Hùng là em trai của bố tôi. Chú bốn mươi tuổi và cô Nga ba mươi tám tuổi. Con gái của cô chú là Chi, còn cậu con trai nhỏ là Khôi. Chi và Khôi là em họ của tôi. Bé Khôi mới chỉ một tuổi thôi!"
+  },
+  "listening": {
+    "title": "Looking at a Family Photo",
+    "context": "Anna đang xem ảnh gia đình của Tuấn và hỏi thăm về các thành viên trong nhà cậu ấy.",
+    "lines": [
+      { "speaker": "Anna", "gender": "female", "text": "Hi, Tuan! Is this a photo of your family?" },
+      { "speaker": "Tuan", "gender": "male", "text": "Yes, it is! My family is small. There are four people in my house." },
+      { "speaker": "Anna", "gender": "female", "text": "Who is this tall man? Is he your father?" },
+      { "speaker": "Tuan", "gender": "male", "text": "Yes, he is. His name is Duc. He is fifty years old." },
+      { "speaker": "Anna", "gender": "female", "text": "And is this your mother next to him?" },
+      { "speaker": "Tuan", "gender": "male", "text": "Yes, she is. Her name is Mai. She isn't fifty; she's forty-six." },
+      { "speaker": "Anna", "gender": "female", "text": "Your parents are very friendly! Is this your sister?" },
+      { "speaker": "Tuan", "gender": "male", "text": "No, she isn't my sister. She's my cousin, Linh. She's twenty-five." },
+      { "speaker": "Anna", "gender": "female", "text": "Oh, nice! And is this your little brother?" },
+      { "speaker": "Tuan", "gender": "male", "text": "Yes, that's my brother, Nam. He is fourteen years old. He isn't short anymore!" },
+      { "speaker": "Anna", "gender": "female", "text": "Are your grandparents in the photo too?" },
+      { "speaker": "Tuan", "gender": "male", "text": "No, they aren't in this photo. My grandfather is seventy-eight, and my grandmother is seventy-five." },
+      { "speaker": "Anna", "gender": "female", "text": "What a lovely family, Tuan!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph about your family. Introduce 3 or 4 family members, their ages, and describe them (tall, short, young, old, kind, friendly).",
+    "promptVi": "Viết một đoạn văn ngắn về gia đình bạn. Giới thiệu 3 đến 4 thành viên, tuổi của họ và mô tả ngắn (cao, thấp, trẻ, lớn tuổi, tốt bụng, thân thiện).",
+    "minWords": 45,
+    "checklist": [
+      "Giới thiệu chung về gia đình bạn (lớn hay nhỏ, vui vẻ)",
+      "Kể tên và tuổi của 3–4 thành viên trong gia đình (dùng số đếm 20–100 nếu phù hợp)",
+      "Sử dụng ít nhất 2 tính từ sở hữu (my, his, her, their...) hoặc sở hữu cách ('s)",
+      "Dùng ít nhất 1 câu phủ định với to be (isn't / aren't / 'm not)"
+    ],
+    "usefulPhrases": [
+      "My family is small / big.",
+      "My father's / mother's name is ...",
+      "He / She is ... years old.",
+      "He / She is tall / short / young / kind.",
+      "He / She isn't ...",
+      "They are very happy / friendly."
+    ],
+    "sampleAnswer": "My family is small and happy. My father's name is Hoa. He is fifty-two years old. He is tall and very kind. My mother's name is Trang. She is forty-eight. She isn't tall, but she is very friendly. My sister is Vy. She is twenty-four years old. She is young and nice. My grandfather is seventy-five. I am very happy with my family!"
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My father's brother is my ___.",
+      "options": ["cousin", "uncle", "grandfather", "son"],
+      "answer": 1,
+      "explanation": "Anh/em trai của bố được gọi là \"uncle\" (chú/bác trai)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My mother and my father are my ___.",
+      "options": ["parents", "cousins", "grandparents", "sisters"],
+      "answer": 0,
+      "explanation": "\"Parents\" có nghĩa là bố mẹ (gồm cả mẹ và bố)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My aunt's daughter is my ___.",
+      "options": ["sister", "wife", "cousin", "mother"],
+      "answer": 2,
+      "explanation": "Con gái của cô/dì là chị hoặc em họ, tiếng Anh là \"cousin\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "What is the opposite of \"tall\"?",
+      "options": ["young", "old", "big", "short"],
+      "answer": 3,
+      "explanation": "Trái nghĩa với \"tall\" (cao) là \"short\" (thấp, lùn)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My father's mother is my ___.",
+      "options": ["aunt", "grandmother", "daughter", "wife"],
+      "answer": 1,
+      "explanation": "Mẹ của bố là bà nội, tiếng Anh gọi là \"grandmother\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Which number is 70 in English?",
+      "options": ["seventeen", "sixty", "seventy", "fifty"],
+      "answer": 2,
+      "explanation": "Số 70 là \"seventy\" (còn seventeen là 17, sixty là 60, fifty là 50)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Mr. Nam is married to Mrs. Hoa. Mrs. Hoa is Mr. Nam's ___.",
+      "options": ["wife", "husband", "daughter", "aunt"],
+      "answer": 0,
+      "explanation": "Bà Hoa là vợ của ông Nam, nên dùng \"wife\"."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My grandfather is eighty years old. He is not young; he is ___.",
+      "answer": "old",
+      "accept": ["old"],
+      "hint": "Tính từ trái nghĩa với 'young'",
+      "explanation": "Trái nghĩa với \"young\" (trẻ) là \"old\" (già, lớn tuổi)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My uncle's ___ is only six months old. He is very cute!",
+      "answer": "baby",
+      "accept": ["baby", "son"],
+      "hint": "Danh từ chỉ 'em bé'",
+      "explanation": "\"Baby\" nghĩa là em bé (chỉ trẻ nhỏ mới mấy tháng tuổi)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Twenty plus twenty is ___.",
+      "answer": "forty",
+      "accept": ["forty", "40"],
+      "hint": "Số 40 trong tiếng Anh (chú ý chính tả không có chữ u)",
+      "explanation": "20 + 20 = 40, tiếng Anh viết là \"forty\" (không phải fourty)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "This is my sister. ___ name is Nhi.",
+      "options": ["His", "She", "Her", "Their"],
+      "answer": 2,
+      "explanation": "\"My sister\" là nữ (she), nên tính từ sở hữu tương ứng là \"Her\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Nam and Tuan are brothers. ___ parents are very kind.",
+      "options": ["Their", "Our", "His", "They"],
+      "answer": 0,
+      "explanation": "\"Nam and Tuan\" tương đương đại từ \"they\", nên tính từ sở hữu là \"Their\" (của họ)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ your brother tall?",
+      "options": ["Am", "Are", "Be", "Is"],
+      "answer": 3,
+      "explanation": "\"Your brother\" là chủ ngữ số ít (tương đương \"he\"), nên câu hỏi dùng \"Is\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "A: \"Is she your aunt?\" — B: \"Yes, ___.\"",
+      "options": ["she's", "she is", "she are", "it is"],
+      "answer": 1,
+      "explanation": "Câu trả lời ngắn khẳng định với to be KHÔNG viết tắt: \"Yes, she is.\""
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My grandfather is 75. He ___ young.",
+      "options": ["aren't", "am not", "isn't", "not is"],
+      "answer": 2,
+      "explanation": "Phủ định của \"He is\" là \"He is not\" hoặc \"He isn't\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "That is ___ father.",
+      "options": ["Lan's", "Lans", "father's Lan", "Lan"],
+      "answer": 0,
+      "explanation": "Sở hữu cách với tên riêng: thêm 's vào sau tên người sở hữu → \"Lan's father\" (bố của Lan)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "A: \"Are they your cousins?\" — B: \"No, ___.\"",
+      "options": ["they isn't", "they not", "we aren't", "they aren't"],
+      "answer": 3,
+      "explanation": "Câu hỏi dùng \"they\", nên câu trả lời ngắn phủ định là \"No, they aren't.\""
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "We love ___ family very much.",
+      "answer": "our",
+      "accept": ["our"],
+      "hint": "Tính từ sở hữu của 'we'",
+      "explanation": "Tính từ sở hữu tương ứng với chủ ngữ \"We\" là \"our\" (của chúng tôi)."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I ___ (not be) forty years old. I am thirty.",
+      "answer": "am not",
+      "accept": ["am not", "'m not"],
+      "hint": "Phủ định của 'I am'",
+      "explanation": "Phủ định của \"I am\" là \"I am not\" (hoặc \"I'm not\")."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ (be) your parents from Hanoi?",
+      "answer": "Are",
+      "accept": ["Are", "are"],
+      "hint": "'your parents' là chủ ngữ số nhiều",
+      "explanation": "\"Your parents\" là danh từ số nhiều, nên câu hỏi Yes/No bắt đầu bằng \"Are\"."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "This is my brother. ___ name is Minh.",
+      "answer": "His",
+      "accept": ["His", "his"],
+      "hint": "Tính từ sở hữu của 'he'",
+      "explanation": "\"My brother\" là nam (he), nên dùng tính từ sở hữu \"His\"."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "My aunt and uncle ___ (not be) old. They are thirty-five.",
+      "answer": "aren't",
+      "accept": ["aren't", "are not"],
+      "hint": "Phủ định của 'are'",
+      "explanation": "\"My aunt and uncle\" là chủ ngữ số nhiều, phủ định dùng \"aren't\" hoặc \"are not\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How old is Lan's father?",
+      "options": ["40", "45", "48", "74"],
+      "answer": 2,
+      "explanation": "Bài đọc viết: \"My father's name is Minh. He is forty-eight years old.\" (48 tuổi)."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Who is Huong?",
+      "options": ["Lan's mother", "Lan's aunt", "Lan's sister", "Lan's grandmother"],
+      "answer": 0,
+      "explanation": "Bài đọc viết: \"My mother's name is Huong.\""
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How old is Lan's grandmother?",
+      "options": ["38", "70", "74", "45"],
+      "answer": 1,
+      "explanation": "Bài đọc viết: \"My grandfather is seventy-four, and my grandmother is seventy.\" (70 tuổi)."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Who are Chi and Khoi?",
+      "options": ["Lan's sister and brother", "Lan's parents", "Lan's friends", "Lan's cousins"],
+      "answer": 3,
+      "explanation": "Bài đọc viết: \"Chi and Khoi are my cousins.\""
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Lan's mother is very tall.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: \"She isn't tall; she is short and very kind.\""
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Tuan is twenty-two years old.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc viết: \"My brother is Tuan. He is twenty-two years old.\""
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Uncle Hung is Lan's mother's brother.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc viết: \"Uncle Hung is my father's brother.\" (em trai của bố Lan)."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Khoi is one year old.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc kết thúc bằng câu: \"Khoi is only one year old!\""
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How old is Tuan's father?",
+      "options": ["46", "50", "78", "25"],
+      "answer": 1,
+      "explanation": "Tuấn nói về bố mình: \"His name is Duc. He is fifty years old.\" (50 tuổi)."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Who is Linh in the photo?",
+      "options": ["Tuan's sister", "Tuan's aunt", "Tuan's cousin", "Tuan's mother"],
+      "answer": 2,
+      "explanation": "Tuấn giải thích: \"No, she isn't my sister. She's my cousin, Linh.\""
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How old is Tuan's brother, Nam?",
+      "options": ["14", "25", "46", "75"],
+      "answer": 0,
+      "explanation": "Tuấn nói: \"Yes, that's my brother, Nam. He is fourteen years old.\""
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Tuan's mother is fifty years old.",
+      "answer": false,
+      "explanation": "Sai. Tuấn nói: \"She isn't fifty; she's forty-six.\" (46 tuổi)."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Tuan's grandparents are not in the photo.",
+      "answer": true,
+      "explanation": "Đúng. Tuấn trả lời Anna: \"No, they aren't in this photo.\""
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "My father is tall and kind.",
+      "explanation": "Câu mô tả đơn giản với tính từ sở hữu \"My\" và tính từ \"tall\", \"kind\"."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "She isn't my sister.",
+      "explanation": "Câu phủ định với động từ to be dạng viết tắt \"isn't\"."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Are they your parents?",
+      "explanation": "Câu hỏi Yes/No với chủ ngữ số nhiều \"they\" và tính từ sở hữu \"your\"."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bố của Lan cao.",
+      "words": ["tall.", "Lan's", "is", "father"],
+      "answer": "Lan's father is tall.",
+      "explanation": "Sở hữu cách \"Lan's father\" đứng làm chủ ngữ, theo sau là \"is tall.\""
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh trai tôi không thấp.",
+      "words": ["short.", "isn't", "brother", "My"],
+      "answer": "My brother isn't short.",
+      "explanation": "Câu phủ định: Chủ ngữ (My brother) + isn't + tính từ (short)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy có phải dì của bạn không?",
+      "words": ["your", "Is", "aunt?", "she"],
+      "answer": "Is she your aunt?",
+      "explanation": "Câu hỏi Yes/No đảo \"Is\" lên trước chủ ngữ \"she\"."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Con gái của họ tám tuổi.",
+      "words": ["years", "is", "Their", "eight", "daughter", "old."],
+      "answer": "Their daughter is eight years old.",
+      "explanation": "Tính từ sở hữu \"Their\" đứng trước danh từ \"daughter\", sau đó đến \"is eight years old.\""
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Mẹ của tôi bốn mươi tuổi.",
+      "answer": "My mother is forty years old.",
+      "accept": [
+        "My mother is forty years old.",
+        "My mother's forty years old.",
+        "My mother is 40 years old.",
+        "My mother is forty.",
+        "My mother is 40."
+      ],
+      "explanation": "Dùng \"My mother is\" + \"forty\" (40) + \"years old\" (có thể lược bỏ \"years old\")."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Họ không phải là anh em họ của tôi.",
+      "answer": "They are not my cousins.",
+      "accept": [
+        "They are not my cousins.",
+        "They aren't my cousins.",
+        "They're not my cousins."
+      ],
+      "explanation": "Phủ định số nhiều dùng \"They are not\" / \"They aren't\" / \"They're not\" + \"my cousins\"."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Ông của bạn có cao không?",
+      "answer": "Is your grandfather tall?",
+      "accept": ["Is your grandfather tall?"],
+      "explanation": "Câu hỏi Yes/No với chủ ngữ số ít \"your grandfather\": đảo \"Is\" lên đầu câu."
+    }
+  ]
+}

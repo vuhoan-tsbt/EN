@@ -1,0 +1,704 @@
+{
+  "id": 10,
+  "level": "A1",
+  "title": "What are you doing now?",
+  "titleVi": "Đang làm gì? – Thời tiết & quần áo",
+  "objectives": [
+    "Miêu tả thời tiết và gọi tên các loại trang phục hằng ngày",
+    "Sử dụng thì hiện tại tiếp diễn (am/is/are + V-ing) ở thể khẳng định, phủ định và nghi vấn",
+    "Phân biệt thì hiện tại đơn (thói quen) và thì hiện tại tiếp diễn (đang xảy ra lúc nói)",
+    "Hỏi thăm và nói về việc đang làm qua điện thoại"
+  ],
+  "vocabulary": [
+    {
+      "word": "weather",
+      "ipa": "/ˈweðə(r)/",
+      "pos": "noun",
+      "meaning": "thời tiết",
+      "example": "What is the weather like today?",
+      "exampleVi": "Thời tiết hôm nay thế nào?"
+    },
+    {
+      "word": "sunny",
+      "ipa": "/ˈsʌni/",
+      "pos": "adjective",
+      "meaning": "có nắng",
+      "example": "It is warm and sunny in the morning.",
+      "exampleVi": "Buổi sáng trời ấm áp và có nắng."
+    },
+    {
+      "word": "rainy",
+      "ipa": "/ˈreɪni/",
+      "pos": "adjective",
+      "meaning": "có mưa",
+      "example": "Take an umbrella because it is a rainy day.",
+      "exampleVi": "Hãy mang theo ô vì hôm nay là một ngày mưa."
+    },
+    {
+      "word": "cloudy",
+      "ipa": "/ˈklaʊdi/",
+      "pos": "adjective",
+      "meaning": "có mây, nhiều mây",
+      "example": "The sky is gray and cloudy this afternoon.",
+      "exampleVi": "Chiều nay bầu trời xám xịt và nhiều mây."
+    },
+    {
+      "word": "windy",
+      "ipa": "/ˈwɪndi/",
+      "pos": "adjective",
+      "meaning": "có gió",
+      "example": "It is very windy near the beach today.",
+      "exampleVi": "Hôm nay gần bãi biển trời rất nhiều gió."
+    },
+    {
+      "word": "snowy",
+      "ipa": "/ˈsnəʊi/",
+      "pos": "adjective",
+      "meaning": "có tuyết",
+      "example": "Winters in Canada are cold and snowy.",
+      "exampleVi": "Mùa đông ở Canada lạnh và có tuyết."
+    },
+    {
+      "word": "rain",
+      "ipa": "/reɪn/",
+      "pos": "verb",
+      "meaning": "mưa",
+      "example": "Look outside! It is raining hard.",
+      "exampleVi": "Nhìn ra ngoài kìa! Trời đang mưa to."
+    },
+    {
+      "word": "snow",
+      "ipa": "/snəʊ/",
+      "pos": "verb",
+      "meaning": "có tuyết rơi",
+      "example": "It is snowing in the mountains at the moment.",
+      "exampleVi": "Ngay lúc này trên núi tuyết đang rơi."
+    },
+    {
+      "word": "cold",
+      "ipa": "/kəʊld/",
+      "pos": "adjective",
+      "meaning": "lạnh",
+      "example": "Put on your coat because it is very cold.",
+      "exampleVi": "Mặc áo khoác dài vào đi vì trời rất lạnh."
+    },
+    {
+      "word": "warm",
+      "ipa": "/wɔːm/",
+      "pos": "adjective",
+      "meaning": "ấm áp",
+      "example": "Spring is usually warm and nice here.",
+      "exampleVi": "Mùa xuân ở đây thường ấm áp và dễ chịu."
+    },
+    {
+      "word": "shirt",
+      "ipa": "/ʃɜːt/",
+      "pos": "noun",
+      "meaning": "áo sơ mi",
+      "example": "My father is wearing a white shirt today.",
+      "exampleVi": "Hôm nay bố tôi đang mặc một chiếc áo sơ mi trắng."
+    },
+    {
+      "word": "T-shirt",
+      "ipa": "/ˈtiː ʃɜːt/",
+      "pos": "noun",
+      "meaning": "áo phông, áo thun",
+      "example": "I usually wear a T-shirt on sunny days.",
+      "exampleVi": "Tôi thường mặc áo phông vào những ngày nắng."
+    },
+    {
+      "word": "jeans",
+      "ipa": "/dʒiːnz/",
+      "pos": "noun",
+      "meaning": "quần bò, quần jean",
+      "example": "She is wearing blue jeans and a green jacket.",
+      "exampleVi": "Cô ấy đang mặc quần bò xanh và áo khoác xanh lá."
+    },
+    {
+      "word": "dress",
+      "ipa": "/dres/",
+      "pos": "noun",
+      "meaning": "váy liền thân",
+      "example": "Mai is wearing a yellow dress to the party.",
+      "exampleVi": "Mai đang mặc một chiếc váy màu vàng đến bữa tiệc."
+    },
+    {
+      "word": "jacket",
+      "ipa": "/ˈdʒækɪt/",
+      "pos": "noun",
+      "meaning": "áo khoác ngắn",
+      "example": "He is wearing a black jacket because it is windy.",
+      "exampleVi": "Anh ấy đang mặc áo khoác đen vì trời có gió."
+    },
+    {
+      "word": "coat",
+      "ipa": "/kəʊt/",
+      "pos": "noun",
+      "meaning": "áo khoác dài",
+      "example": "In winter, people wear long coats outside.",
+      "exampleVi": "Vào mùa đông, mọi người mặc áo khoác dài khi ra ngoài."
+    },
+    {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "pos": "noun",
+      "meaning": "cái mũ",
+      "example": "She is wearing a warm hat on her head.",
+      "exampleVi": "Cô ấy đang đội một chiếc mũ ấm trên đầu."
+    },
+    {
+      "word": "shoes",
+      "ipa": "/ʃuːz/",
+      "pos": "noun",
+      "meaning": "đôi giày",
+      "example": "Tom is wearing his new white shoes.",
+      "exampleVi": "Tom đang đi đôi giày trắng mới của cậu ấy."
+    },
+    {
+      "word": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pos": "noun",
+      "meaning": "cái ô, cây dù",
+      "example": "Everyone is carrying an umbrella in the rain.",
+      "exampleVi": "Mọi người đều đang cầm ô đi dưới mưa."
+    },
+    {
+      "word": "wear",
+      "ipa": "/weə(r)/",
+      "pos": "verb",
+      "meaning": "mặc, đội, đi (quần áo, giày, mũ)",
+      "example": "What are you wearing right now?",
+      "exampleVi": "Ngay lúc này bạn đang mặc gì vậy?"
+    },
+    {
+      "word": "put on",
+      "ipa": "/pʊt ɒn/",
+      "pos": "phrasal verb",
+      "meaning": "mặc vào, đội vào",
+      "example": "Wait a minute! I am putting on my shoes.",
+      "exampleVi": "Đợi một phút nhé! Tôi đang xỏ giày vào."
+    },
+    {
+      "word": "call",
+      "ipa": "/kɔːl/",
+      "pos": "verb",
+      "meaning": "gọi điện thoại",
+      "example": "My mother is calling me on the phone.",
+      "exampleVi": "Mẹ tôi đang gọi điện cho tôi."
+    },
+    {
+      "word": "wait",
+      "ipa": "/weɪt/",
+      "pos": "verb",
+      "meaning": "đợi, chờ",
+      "example": "We are waiting for the bus in the rain.",
+      "exampleVi": "Chúng tôi đang đợi xe buýt dưới trời mưa."
+    },
+    {
+      "word": "carry",
+      "ipa": "/ˈkæri/",
+      "pos": "verb",
+      "meaning": "mang, cầm, xách",
+      "example": "He is carrying a heavy bag and an umbrella.",
+      "exampleVi": "Anh ấy đang xách một chiếc túi nặng và cầm một cái ô."
+    },
+    {
+      "word": "at the moment",
+      "ipa": "/æt ðə ˈməʊmənt/",
+      "pos": "phrase",
+      "meaning": "ngay lúc này, hiện tại",
+      "example": "I can't talk now; I am working at the moment.",
+      "exampleVi": "Bây giờ tôi không nói chuyện được; ngay lúc này tôi đang làm việc."
+    }
+  ],
+  "grammar": {
+    "title": "Thì hiện tại tiếp diễn (Present Continuous) & So sánh với Hiện tại đơn",
+    "intro": "Thì hiện tại tiếp diễn dùng để diễn tả những hành động đang diễn ra ngay tại thời điểm nói (now, right now, at the moment). Trong bài này, bạn sẽ học đầy đủ các thể của thì hiện tại tiếp diễn và cách phân biệt với thì hiện tại đơn.",
+    "sections": [
+      {
+        "heading": "1. Thì hiện tại tiếp diễn – Khẳng định & Phủ định",
+        "explanation": "Cấu trúc gồm động từ 'to be' (am / is / are) + động từ thêm -ing. Để tạo thể phủ định, chỉ cần thêm 'not' ngay sau am / is / are.",
+        "table": [
+          ["Chủ ngữ", "Khẳng định (+)", "Phủ định (-)", "Ví dụ"],
+          ["I", "am ('m) + V-ing", "am not ('m not) + V-ing", "I'm wearing a jacket. I'm not wearing a coat."],
+          ["He / She / It", "is ('s) + V-ing", "is not (isn't) + V-ing", "It is raining. She isn't carrying an umbrella."],
+          ["You / We / They", "are ('re) + V-ing", "are not (aren't) + V-ing", "They are waiting for the bus."]
+        ],
+        "examples": [
+          { "en": "I am calling my friend right now.", "vi": "Ngay bây giờ tôi đang gọi điện cho bạn tôi." },
+          { "en": "It is snowing outside.", "vi": "Bên ngoài tuyết đang rơi." },
+          { "en": "They aren't playing football because it's raining.", "vi": "Họ không đang chơi bóng đá vì trời đang mưa." }
+        ]
+      },
+      {
+        "heading": "2. Câu hỏi và câu trả lời ngắn ở thì hiện tại tiếp diễn",
+        "explanation": "Đảo Am / Is / Are lên trước chủ ngữ để tạo câu hỏi Có/Không. Với câu hỏi có từ để hỏi (What, Where, Who...), đặt từ để hỏi lên đầu câu.",
+        "table": [
+          ["Câu hỏi", "Trả lời Có", "Trả lời Không"],
+          ["Are you working now?", "Yes, I am.", "No, I'm not."],
+          ["Is she wearing a dress?", "Yes, she is.", "No, she isn't."],
+          ["Are they waiting outside?", "Yes, they are.", "No, they aren't."]
+        ],
+        "examples": [
+          { "en": "What are you doing at the moment?", "vi": "Ngay lúc này bạn đang làm gì thế?" },
+          { "en": "Is it raining in Hanoi now? – Yes, it is.", "vi": "Bây giờ ở Hà Nội trời có đang mưa không? – Có." },
+          { "en": "Where is Nam going?", "vi": "Nam đang đi đâu vậy?" }
+        ]
+      },
+      {
+        "heading": "3. Quy tắc thêm -ing vào động từ",
+        "explanation": "Cần lưu ý chính tả khi thêm -ing vào một số động từ kết thúc bằng -e hoặc 1 nguyên âm + 1 phụ âm.",
+        "table": [
+          ["Quy tắc", "Động từ gốc", "Dạng V-ing"],
+          ["Thông thường: thêm -ing", "wear, rain, wait, carry", "wearing, raining, waiting, carrying"],
+          ["Kết thúc bằng -e: bỏ e rồi thêm -ing", "write, make, come", "writing, making, coming"],
+          ["1 âm tiết (phụ âm-nguyên âm-phụ âm): gấp đôi phụ âm cuối", "sit, put, run, swim", "sitting, putting, running, swimming"]
+        ],
+        "examples": [
+          { "en": "I am sitting in a café.", "vi": "Tôi đang ngồi trong một quán cà phê." },
+          { "en": "He is putting on his coat.", "vi": "Anh ấy đang mặc áo khoác dài vào." }
+        ]
+      },
+      {
+        "heading": "4. Hiện tại đơn (Present Simple) vs Hiện tại tiếp diễn (Present Continuous)",
+        "explanation": "Dùng hiện tại đơn cho thói quen, sự thật lặp đi lặp lại (every day, usually, always). Dùng hiện tại tiếp diễn cho việc đang diễn ra ngay lúc nói hoặc tạm thời hôm nay (now, right now, at the moment, today).",
+        "table": [
+          ["Thì", "Cách dùng", "Dấu hiệu nhận biết", "Ví dụ"],
+          ["Hiện tại đơn", "Thói quen, sự thật", "every day, usually, often, always", "I usually wear a T-shirt to school."],
+          ["Hiện tại tiếp diễn", "Đang diễn ra lúc nói / hôm nay", "now, right now, at the moment, Look!", "Today it's cold, so I'm wearing a coat."]
+        ],
+        "examples": [
+          { "en": "She usually walks to work, but today she is taking the bus.", "vi": "Cô ấy thường đi bộ đi làm, nhưng hôm nay cô ấy đang đi xe buýt." },
+          { "en": "Listen! Someone is calling your name.", "vi": "Nghe kìa! Ai đó đang gọi tên bạn." },
+          { "en": "He plays tennis every Sunday, but at the moment he is reading a book.", "vi": "Anh ấy chơi quần vợt mỗi Chủ nhật, nhưng lúc này anh ấy đang đọc sách." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt rất hay quên động từ 'to be' trong thì hiện tại tiếp diễn: ❌ She wearing a red dress. → ✅ She is wearing a red dress.",
+      "Đừng dùng hiện tại đơn cho việc đang xảy ra ngay bây giờ: ❌ Look! It rains! → ✅ Look! It is raining!",
+      "Cách nói thời tiết luôn có chủ ngữ giả 'It': dùng 'It is + tính từ' (It is sunny/cloudy/cold) hoặc 'It is + V-ing' (It is raining/snowing). Không nói ❌ Today is raining.",
+      "Các từ 'jeans' và 'shoes' luôn ở dạng số nhiều nên không dùng 'a': ❌ a jeans / a shoes → ✅ jeans / a pair of jeans, shoes."
+    ]
+  },
+  "reading": {
+    "title": "A Rainy Afternoon in Hanoi",
+    "text": "It is four o'clock on a Saturday afternoon, and the weather in Hanoi is very rainy and windy. I am sitting by the window in a small café near the lake, drinking hot tea and watching people outside.\n\nUsually, many people walk in the park on Saturdays, and they wear T-shirts and jeans because it is warm. Today is different! It is raining hard and it is quite cold. Everyone is walking fast and carrying an umbrella. A young man in a blue jacket is running to the bus stop. Two girls are wearing long coats and warm hats, and they are laughing together under one big red umbrella.\n\nAt the moment, my friend Mai is calling me on the phone. She is waiting for me at the bookstore across the street. She says, \"Hurry up! I'm wearing a yellow dress and a black jacket.\" I am putting on my coat now. It's time to go!",
+    "translation": "Bây giờ là bốn giờ chiều thứ Bảy, và thời tiết ở Hà Nội rất mưa và nhiều gió. Tôi đang ngồi bên cửa sổ trong một quán cà phê nhỏ gần hồ, uống trà nóng và ngắm mọi người bên ngoài.\n\nThông thường, nhiều người đi dạo trong công viên vào các ngày thứ Bảy, và họ mặc áo phông cùng quần bò vì trời ấm áp. Hôm nay thật khác! Trời đang mưa to và khá lạnh. Mọi người đều đang đi thật nhanh và cầm ô. Một chàng trai trẻ mặc áo khoác xanh dương đang chạy tới trạm xe buýt. Hai cô gái đang mặc áo khoác dài và đội mũ ấm, và họ đang cười nói cùng nhau dưới một chiếc ô lớn màu đỏ.\n\nNgay lúc này, bạn tôi là Mai đang gọi điện cho tôi. Cô ấy đang đợi tôi ở hiệu sách bên kia đường. Cô ấy nói: \"Nhanh lên! Mình đang mặc váy vàng và áo khoác đen.\" Bây giờ tôi đang mặc áo khoác dài vào. Đến giờ đi rồi!"
+  },
+  "listening": {
+    "title": "A Phone Call from Da Lat",
+    "context": "Hoa gọi điện thoại cho David đang đi du lịch ở Đà Lạt để hỏi thăm thời tiết và cậu ấy đang làm gì.",
+    "lines": [
+      { "speaker": "David", "gender": "male", "text": "Hello? David speaking." },
+      { "speaker": "Hoa", "gender": "female", "text": "Hi David! It's Hoa. How is your trip in Da Lat? What are you doing right now?" },
+      { "speaker": "David", "gender": "male", "text": "Hi Hoa! I'm sitting in a small café near the market and drinking hot coffee." },
+      { "speaker": "Hoa", "gender": "female", "text": "Nice! What is the weather like there today? Is it sunny?" },
+      { "speaker": "David", "gender": "male", "text": "No, it isn't sunny at all. It's cloudy, windy, and quite cold. Oh, look! It's raining now!" },
+      { "speaker": "Hoa", "gender": "female", "text": "Really? In Ho Chi Minh City, it is very hot and sunny at the moment. What are you wearing?" },
+      { "speaker": "David", "gender": "male", "text": "I'm wearing jeans, a warm jacket, and a hat. I usually wear T-shirts at home, so this is a nice change!" },
+      { "speaker": "Hoa", "gender": "female", "text": "Do you have an umbrella with you?" },
+      { "speaker": "David", "gender": "male", "text": "Yes, I am carrying a small blue umbrella in my bag. What are you doing today, Hoa?" },
+      { "speaker": "Hoa", "gender": "female", "text": "I'm waiting for my sister at the shopping center. She is buying new shoes." },
+      { "speaker": "David", "gender": "male", "text": "Great! Well, my friend is calling me from outside. I'm putting on my jacket now." },
+      { "speaker": "Hoa", "gender": "female", "text": "Okay, enjoy your trip in Da Lat! Talk to you soon, David!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Imagine you are writing a short message to a friend. Describe the weather today, what you are wearing, what you are doing right now, and what you usually do on weekends.",
+    "promptVi": "Hãy tưởng tượng bạn đang viết một tin nhắn ngắn cho một người bạn. Miêu tả thời tiết hôm nay, bạn đang mặc gì, ngay lúc này bạn đang làm gì và bạn thường làm gì vào cuối tuần.",
+    "minWords": 40,
+    "checklist": [
+      "Miêu tả thời tiết hôm nay (dùng ít nhất 2 từ vựng về thời tiết)",
+      "Nói bạn đang mặc trang phục gì (dùng 'I am wearing...')",
+      "Nói ít nhất 2 hành động đang diễn ra ngay lúc này (hiện tại tiếp diễn)",
+      "So sánh với ít nhất 1 thói quen thường ngày (hiện tại đơn với 'usually / every weekend')"
+    ],
+    "usefulPhrases": [
+      "Today the weather is ...",
+      "It is raining / sunny / cold.",
+      "At the moment, I am ...",
+      "I am wearing ...",
+      "I usually ... on weekends.",
+      "What are you doing right now?"
+    ],
+    "sampleAnswer": "Hi Linh! Today the weather in my town is very cold and rainy. At the moment, I am sitting at home and listening to music. I am wearing jeans, a warm shirt, and a jacket. I usually ride my bike in the park on weekends, but today I am staying inside. What are you doing right now?"
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Take your ___! It is raining outside.",
+      "options": ["umbrella", "T-shirt", "dress", "shirt"],
+      "answer": 0,
+      "explanation": "'umbrella' (cái ô) dùng khi trời mưa."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "It is very cold and ___ in the mountains in winter. Everything is white!",
+      "options": ["sunny", "snowy", "warm", "hot"],
+      "answer": 1,
+      "explanation": "'snowy' có nghĩa là có tuyết (mọi thứ đều trắng xóa)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "What is the ___ like in Da Nang today? – It's warm and sunny.",
+      "options": ["jacket", "coat", "weather", "umbrella"],
+      "answer": 2,
+      "explanation": "Mẫu câu hỏi thời tiết là 'What is the weather like...?' ('weather' = thời tiết)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "It is very ___ today, so hold your hat!",
+      "options": ["cloudy", "warm", "sunny", "windy"],
+      "answer": 3,
+      "explanation": "'windy' (có gió) – trời nhiều gió nên cần giữ mũ kẻo bay."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "She is wearing a beautiful red ___ and white shoes to the party.",
+      "options": ["dress", "weather", "umbrella", "moment"],
+      "answer": 0,
+      "explanation": "'dress' có nghĩa là váy liền thân."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Wait a second! I am ___ on my coat before we go outside.",
+      "options": ["waiting", "putting", "calling", "carrying"],
+      "answer": 1,
+      "explanation": "Cụm động từ 'put on' có nghĩa là mặc vào/đội vào -> 'putting on my coat'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I am ___ for my friend at the bus stop. (đang đợi)",
+      "answer": "waiting",
+      "accept": ["waiting"],
+      "hint": "Dạng V-ing của động từ 'wait'",
+      "explanation": "'wait for' có nghĩa là đợi ai/cái gì -> 'I am waiting for my friend'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "He is wearing blue ___ and a white T-shirt. (quần bò)",
+      "answer": "jeans",
+      "accept": ["jeans"],
+      "hint": "Danh từ số nhiều bắt đầu bằng j...",
+      "explanation": "'jeans' có nghĩa là quần bò, quần jean."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Look! She is ___ a big blue bag. (đang mang/xách)",
+      "answer": "carrying",
+      "accept": ["carrying"],
+      "hint": "Dạng V-ing của 'carry'",
+      "explanation": "'carry' có nghĩa là mang, cầm, xách -> 'carrying'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The sky is gray and ___ today, but it is not raining. (nhiều mây)",
+      "answer": "cloudy",
+      "accept": ["cloudy"],
+      "hint": "Tính từ thời tiết bắt đầu bằng c...",
+      "explanation": "'cloudy' có nghĩa là nhiều mây, có mây."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Look outside! It ___ hard right now.",
+      "options": ["rains", "is raining", "raining", "are raining"],
+      "answer": 1,
+      "explanation": "Có dấu hiệu 'Look outside!' và 'right now' nên dùng hiện tại tiếp diễn: 'It is raining'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "What ___ you doing at the moment?",
+      "options": ["do", "is", "are", "am"],
+      "answer": 2,
+      "explanation": "Câu hỏi thì hiện tại tiếp diễn với chủ ngữ 'you' dùng trợ động từ 'are': 'What are you doing?'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Is Nam wearing a jacket today? – No, ___.",
+      "options": ["he doesn't", "he aren't", "he not", "he isn't"],
+      "answer": 3,
+      "explanation": "Câu trả lời ngắn phủ định cho câu hỏi 'Is Nam...?' là 'No, he isn't.'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My sister ___ a white shirt and black jeans now.",
+      "options": ["is wearing", "wears", "wearing", "are wearing"],
+      "answer": 0,
+      "explanation": "Hành động đang mặc đồ lúc nói ('now') dùng hiện tại tiếp diễn với chủ ngữ số ít 'My sister': 'is wearing'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I usually ___ a T-shirt, but today I'm wearing a coat because it's cold.",
+      "options": ["am wearing", "wear", "wearing", "wears"],
+      "answer": 1,
+      "explanation": "Có trạng từ chỉ tần suất 'usually' (thói quen) nên dùng thì hiện tại đơn: 'I usually wear'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "They ___ in the park right now because it is very windy.",
+      "options": ["don't walk", "isn't walking", "aren't walking", "not walking"],
+      "answer": 2,
+      "explanation": "Thể phủ định hiện tại tiếp diễn với chủ ngữ 'They' là 'aren't walking'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Listen! Someone ___ you on the phone.",
+      "options": ["calls", "call", "are calling", "is calling"],
+      "answer": 3,
+      "explanation": "Dấu hiệu 'Listen!' đi với hiện tại tiếp diễn; 'Someone' chia như chủ ngữ số ít: 'is calling'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Lan ___ coffee every morning, but at the moment she is drinking tea.",
+      "options": ["drinks", "is drinking", "drink", "drinking"],
+      "answer": 0,
+      "explanation": "'every morning' chỉ thói quen hằng ngày nên dùng hiện tại đơn với chủ ngữ 'Lan': 'drinks'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She ___ (sit) by the window in a café right now.",
+      "answer": "is sitting",
+      "accept": ["is sitting", "'s sitting"],
+      "hint": "Hiện tại tiếp diễn; gấp đôi 't' ở 'sit'",
+      "explanation": "Với 'She' và 'right now', ta dùng 'is sitting' (gấp đôi phụ âm 't')."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "We ___ (not / wait) for the bus. We are walking home.",
+      "answer": "aren't waiting",
+      "accept": ["aren't waiting", "are not waiting", "'re not waiting"],
+      "hint": "Phủ định hiện tại tiếp diễn với 'We'",
+      "explanation": "Phủ định hiện tại tiếp diễn với 'We' là 'aren't waiting' hoặc 'are not waiting'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ (be) your parents working at the moment?",
+      "answer": "Are",
+      "accept": ["Are"],
+      "hint": "'your parents' là chủ ngữ số nhiều",
+      "explanation": "'your parents' là số nhiều nên dùng 'Are' ở đầu câu hỏi."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "He usually ___ (go) to work by bike, but today he is driving.",
+      "answer": "goes",
+      "accept": ["goes"],
+      "hint": "Hiện tại đơn với 'He' (thêm -es)",
+      "explanation": "'usually' dùng thì hiện tại đơn; động từ 'go' chia với 'He' thành 'goes'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where is the writer sitting on Saturday afternoon?",
+      "options": ["At a bookstore", "In a small café near the lake", "At the bus stop", "In the park"],
+      "answer": 1,
+      "explanation": "Đoạn 1 nói: 'I am sitting by the window in a small café near the lake'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What do people usually wear in the park on Saturdays?",
+      "options": ["Long coats and hats", "Yellow dresses", "T-shirts and jeans", "Black jackets"],
+      "answer": 2,
+      "explanation": "Đoạn 2 nói: 'Usually, many people walk in the park on Saturdays, and they wear T-shirts and jeans'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Who is running to the bus stop?",
+      "options": ["Mai", "The writer", "Two girls under a red umbrella", "A young man in a blue jacket"],
+      "answer": 3,
+      "explanation": "Đoạn 2 nói: 'A young man in a blue jacket is running to the bus stop.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where is Mai waiting for the writer?",
+      "options": ["At the bookstore across the street", "Inside the café", "At the bus stop", "Near the lake"],
+      "answer": 0,
+      "explanation": "Đoạn 3 nói: 'She is waiting for me at the bookstore across the street.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is Mai wearing?",
+      "options": ["A blue jacket and jeans", "A yellow dress and a black jacket", "A long coat and a warm hat", "A white shirt and a red jacket"],
+      "answer": 1,
+      "explanation": "Đoạn 3 nói: 'I'm wearing a yellow dress and a black jacket.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "It is warm and sunny in Hanoi this Saturday afternoon.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 1 và 2 nói trời mưa to, có gió và khá lạnh ('very rainy and windy', 'quite cold')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Two girls are sharing one big red umbrella.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 2 nói: 'they are laughing together under one big red umbrella.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "At the end of the text, the writer is putting on a coat to meet Mai.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 3 nói: 'I am putting on my coat now. It's time to go!'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Where is David right now?",
+      "options": ["At the shopping center", "In Ho Chi Minh City", "In a small café near the market in Da Lat", "At a bookstore"],
+      "answer": 2,
+      "explanation": "David nói: 'I'm sitting in a small café near the market and drinking hot coffee' trong chuyến đi ở Đà Lạt."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is the weather like in Da Lat during the phone call?",
+      "options": ["Hot and sunny", "Warm and windy", "Cold and snowy", "Cloudy, windy, cold, and starting to rain"],
+      "answer": 3,
+      "explanation": "David nói: 'It's cloudy, windy, and quite cold. Oh, look! It's raining now!'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is David wearing?",
+      "options": ["Jeans, a warm jacket, and a hat", "A T-shirt and jeans", "A shirt and a long coat", "A jacket and new shoes"],
+      "answer": 0,
+      "explanation": "David nói: 'I'm wearing jeans, a warm jacket, and a hat.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Hoa's sister doing at the shopping center?",
+      "options": ["Drinking hot coffee", "Buying new shoes", "Calling her friend", "Buying an umbrella"],
+      "answer": 1,
+      "explanation": "Hoa nói: 'I'm waiting for my sister at the shopping center. She is buying new shoes.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "David does not have an umbrella with him.",
+      "answer": false,
+      "explanation": "Sai. David nói: 'Yes, I am carrying a small blue umbrella in my bag.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "What are you doing right now?",
+      "explanation": "Nghe và chép lại câu hỏi thì hiện tại tiếp diễn: 'What are you doing right now?'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "It is cloudy, windy, and quite cold.",
+      "explanation": "Nghe và chép lại câu miêu tả thời tiết với các tính từ: 'cloudy, windy, and quite cold'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I am wearing jeans and a warm jacket.",
+      "explanation": "Nghe và chép lại câu nói về trang phục đang mặc: 'I am wearing jeans and a warm jacket.'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Ngay lúc này bạn đang mặc gì?",
+      "words": ["wearing", "What", "you", "now?", "are", "right"],
+      "answer": "What are you wearing right now?",
+      "explanation": "Cấu trúc câu hỏi hiện tại tiếp diễn: What + are + you + V-ing + right now?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy đang cầm một chiếc ô màu đỏ.",
+      "words": ["red", "is", "a", "carrying", "She", "umbrella."],
+      "answer": "She is carrying a red umbrella.",
+      "explanation": "Cấu trúc thì hiện tại tiếp diễn: She is carrying + a red umbrella (tính từ đứng trước danh từ)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Họ đang đợi xe buýt dưới mưa.",
+      "words": ["the", "waiting", "are", "for", "bus", "They", "rain.", "in", "the"],
+      "answer": "They are waiting for the bus in the rain.",
+      "explanation": "Cấu trúc: Chủ ngữ + are + waiting for + tân ngữ + in the rain."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi thường mặc áo phông vào những ngày nắng.",
+      "words": ["on", "usually", "days.", "I", "a", "sunny", "wear", "T-shirt"],
+      "answer": "I usually wear a T-shirt on sunny days.",
+      "explanation": "Trạng từ tần suất 'usually' đứng trước động từ thường 'wear'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Trời đang mưa to bên ngoài.",
+      "answer": "It is raining hard outside.",
+      "accept": [
+        "It is raining hard outside.",
+        "It's raining hard outside.",
+        "It is raining heavily outside.",
+        "It's raining heavily outside."
+      ],
+      "explanation": "Dùng chủ ngữ giả 'It' + thì hiện tại tiếp diễn 'is raining' để nói trời đang mưa."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Anh ấy đang mặc áo khoác vào.",
+      "answer": "He is putting on his jacket.",
+      "accept": [
+        "He is putting on his jacket.",
+        "He's putting on his jacket.",
+        "He is putting on a jacket.",
+        "He's putting on a jacket.",
+        "He is putting on his coat.",
+        "He's putting on his coat."
+      ],
+      "explanation": "Cụm động từ 'put on' chia hiện tại tiếp diễn là 'is putting on' (gấp đôi chữ 't')."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bây giờ thời tiết ở Hà Nội thế nào?",
+      "answer": "What is the weather like in Hanoi now?",
+      "accept": [
+        "What is the weather like in Hanoi now?",
+        "What's the weather like in Hanoi now?",
+        "How is the weather in Hanoi now?",
+        "How's the weather in Hanoi now?"
+      ],
+      "explanation": "Mẫu câu chuẩn hỏi thời tiết: 'What is the weather like in ... now?' hoặc 'How is the weather in ... now?'."
+    }
+  ]
+}

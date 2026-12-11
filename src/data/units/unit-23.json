@@ -1,0 +1,751 @@
+{
+  "id": 23,
+  "level": "B1",
+  "title": "City life",
+  "titleVi": "Cuộc sống đô thị",
+  "objectives": [
+    "Sử dụng từ vựng B1 để mô tả giao thông, tiện ích và các vấn đề đô thị",
+    "Dùng cấu trúc used to / didn't use to để nói về thói quen và trạng thái trong quá khứ",
+    "Phân biệt được used to + V (đã từng) và be used to + V-ing / N (quen với)",
+    "So sánh sự thay đổi của một thành phố hoặc thị trấn giữa quá khứ và hiện tại"
+  ],
+  "vocabulary": [
+    {
+      "word": "traffic jam",
+      "ipa": "/ˈtræfɪk dʒæm/",
+      "pos": "noun",
+      "meaning": "tắc đường, kẹt xe",
+      "example": "I was late for work because of a huge traffic jam on the main road.",
+      "exampleVi": "Tôi bị muộn làm vì một vụ tắc đường lớn trên tuyến đường chính."
+    },
+    {
+      "word": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "pos": "verb",
+      "meaning": "đi lại hằng ngày giữa nhà và nơi làm việc",
+      "example": "She commutes from the suburbs to the city centre by train every morning.",
+      "exampleVi": "Cô ấy đi tàu từ ngoại ô vào trung tâm thành phố làm việc mỗi sáng."
+    },
+    {
+      "word": "commuter",
+      "ipa": "/kəˈmjuːtə(r)/",
+      "pos": "noun",
+      "meaning": "người đi làm xa hằng ngày",
+      "example": "Thousands of commuters wait on the platform before eight o'clock.",
+      "exampleVi": "Hàng nghìn người đi làm đứng chờ trên sân ga trước tám giờ."
+    },
+    {
+      "word": "rush hour",
+      "ipa": "/ˈrʌʃ aʊə(r)/",
+      "pos": "noun",
+      "meaning": "giờ cao điểm",
+      "example": "Try to avoid driving through downtown during rush hour.",
+      "exampleVi": "Hãy cố gắng tránh lái xe qua khu trung tâm vào giờ cao điểm."
+    },
+    {
+      "word": "public transport",
+      "ipa": "/ˌpʌblɪk ˈtrænspɔːt/",
+      "pos": "noun",
+      "meaning": "giao thông công cộng",
+      "example": "Good public transport helps reduce air pollution in big cities.",
+      "exampleVi": "Giao thông công cộng tốt giúp giảm ô nhiễm không khí ở các thành phố lớn."
+    },
+    {
+      "word": "pedestrian",
+      "ipa": "/pəˈdestriən/",
+      "pos": "noun",
+      "meaning": "người đi bộ",
+      "example": "Drivers must always slow down and stop for pedestrians at the crossing.",
+      "exampleVi": "Người lái xe phải luôn giảm tốc độ và dừng lại cho người đi bộ ở vạch qua đường."
+    },
+    {
+      "word": "pavement",
+      "ipa": "/ˈpeɪvmənt/",
+      "pos": "noun",
+      "meaning": "vỉa hè",
+      "example": "The pavements in the old quarter used to be much quieter than they are now.",
+      "exampleVi": "Vỉa hè ở khu phố cổ trước đây yên tĩnh hơn bây giờ nhiều."
+    },
+    {
+      "word": "crossroads",
+      "ipa": "/ˈkrɒsrəʊdz/",
+      "pos": "noun",
+      "meaning": "ngã tư",
+      "example": "Turn left at the busy crossroads next to the post office.",
+      "exampleVi": "Rẽ trái ở ngã tư đông đúc cạnh bưu điện."
+    },
+    {
+      "word": "suburb",
+      "ipa": "/ˈsʌbɜːb/",
+      "pos": "noun",
+      "meaning": "vùng ngoại ô",
+      "example": "Many young families choose to live in a quiet suburb outside the city.",
+      "exampleVi": "Nhiều gia đình trẻ chọn sống ở một vùng ngoại ô yên tĩnh bên ngoài thành phố."
+    },
+    {
+      "word": "downtown",
+      "ipa": "/ˌdaʊnˈtaʊn/",
+      "pos": "noun",
+      "meaning": "khu trung tâm thành phố",
+      "example": "Rents in downtown are much higher than in other parts of the city.",
+      "exampleVi": "Tiền thuê nhà ở khu trung tâm thành phố cao hơn nhiều so với các khu vực khác."
+    },
+    {
+      "word": "skyscraper",
+      "ipa": "/ˈskaɪskreɪpə(r)/",
+      "pos": "noun",
+      "meaning": "tòa nhà chọc trời",
+      "example": "There didn't use to be any skyscrapers along the river twenty years ago.",
+      "exampleVi": "Hai mươi năm trước không hề có tòa nhà chọc trời nào dọc bờ sông."
+    },
+    {
+      "word": "neighbourhood",
+      "ipa": "/ˈneɪbəhʊd/",
+      "pos": "noun",
+      "meaning": "khu phố, khu dân cư",
+      "example": "We moved to a friendly neighbourhood with a lovely park nearby.",
+      "exampleVi": "Chúng tôi đã chuyển đến một khu phố thân thiện có công viên xinh xắn gần đó."
+    },
+    {
+      "word": "resident",
+      "ipa": "/ˈrezɪdənt/",
+      "pos": "noun",
+      "meaning": "cư dân",
+      "example": "Local residents are happy about the new metro station in their area.",
+      "exampleVi": "Cư dân địa phương rất vui mừng về nhà ga tàu điện ngầm mới trong khu vực."
+    },
+    {
+      "word": "overcrowded",
+      "ipa": "/ˌəʊvəˈkraʊdɪd/",
+      "pos": "adjective",
+      "meaning": "quá đông đúc, chật chội",
+      "example": "The buses get very overcrowded between seven and nine in the morning.",
+      "exampleVi": "Xe buýt trở nên rất chật chội trong khoảng từ bảy đến chín giờ sáng."
+    },
+    {
+      "word": "pollution",
+      "ipa": "/pəˈluːʃn/",
+      "pos": "noun",
+      "meaning": "sự ô nhiễm",
+      "example": "Heavy traffic causes serious air and noise pollution in the capital.",
+      "exampleVi": "Giao thông đông đúc gây ra ô nhiễm không khí và tiếng ồn nghiêm trọng ở thủ đô."
+    },
+    {
+      "word": "noise",
+      "ipa": "/nɔɪz/",
+      "pos": "noun",
+      "meaning": "tiếng ồn",
+      "example": "At first I couldn't sleep because of the street noise, but now I'm used to it.",
+      "exampleVi": "Lúc đầu tôi không ngủ được vì tiếng ồn đường phố, nhưng giờ tôi quen rồi."
+    },
+    {
+      "word": "cost of living",
+      "ipa": "/ˌkɒst əv ˈlɪvɪŋ/",
+      "pos": "noun",
+      "meaning": "chi phí sinh hoạt",
+      "example": "The cost of living in Ho Chi Minh City has increased a lot in recent years.",
+      "exampleVi": "Chi phí sinh hoạt ở Thành phố Hồ Chí Minh đã tăng nhiều trong những năm gần đây."
+    },
+    {
+      "word": "affordable",
+      "ipa": "/əˈfɔːdəbl/",
+      "pos": "adjective",
+      "meaning": "giá cả phải chăng",
+      "example": "It is becoming harder to find an affordable flat near the city centre.",
+      "exampleVi": "Việc tìm một căn hộ giá cả phải chăng gần trung tâm thành phố đang ngày càng khó hơn."
+    },
+    {
+      "word": "convenient",
+      "ipa": "/kənˈviːniənt/",
+      "pos": "adjective",
+      "meaning": "thuận tiện, tiện lợi",
+      "example": "Living close to a bus stop is very convenient for students.",
+      "exampleVi": "Sống gần trạm xe buýt rất thuận tiện cho sinh viên."
+    },
+    {
+      "word": "lively",
+      "ipa": "/ˈlaɪvli/",
+      "pos": "adjective",
+      "meaning": "sôi động, nhộn nhịp",
+      "example": "The walking street becomes really lively every Saturday evening.",
+      "exampleVi": "Phố đi bộ trở nên thực sự sôi động vào mỗi tối thứ Bảy."
+    },
+    {
+      "word": "peaceful",
+      "ipa": "/ˈpiːsfl/",
+      "pos": "adjective",
+      "meaning": "yên bình, thanh bình",
+      "example": "My hometown used to be a peaceful fishing village before tourism arrived.",
+      "exampleVi": "Quê tôi trước đây từng là một làng chài yên bình trước khi du lịch phát triển."
+    },
+    {
+      "word": "modernize",
+      "ipa": "/ˈmɒdənaɪz/",
+      "pos": "verb",
+      "meaning": "hiện đại hóa",
+      "example": "The city council wants to modernize the old railway network.",
+      "exampleVi": "Hội đồng thành phố muốn hiện đại hóa mạng lưới đường sắt cũ."
+    },
+    {
+      "word": "develop",
+      "ipa": "/dɪˈveləp/",
+      "pos": "verb",
+      "meaning": "phát triển, xây dựng",
+      "example": "Da Nang has developed rapidly over the past fifteen years.",
+      "exampleVi": "Đà Nẵng đã phát triển nhanh chóng trong suốt mười lăm năm qua."
+    },
+    {
+      "word": "expand",
+      "ipa": "/ɪkˈspænd/",
+      "pos": "verb",
+      "meaning": "mở rộng",
+      "example": "The city continues to expand into the surrounding countryside.",
+      "exampleVi": "Thành phố tiếp tục mở rộng ra vùng nông thôn xung quanh."
+    },
+    {
+      "word": "facilities",
+      "ipa": "/fəˈsɪlətiz/",
+      "pos": "noun",
+      "meaning": "cơ sở vật chất, tiện ích",
+      "example": "This new district has excellent sports facilities and modern hospitals.",
+      "exampleVi": "Quận mới này có cơ sở vật chất thể thao tuyệt vời và các bệnh viện hiện đại."
+    },
+    {
+      "word": "green space",
+      "ipa": "/ˌɡriːn ˈspeɪs/",
+      "pos": "noun",
+      "meaning": "không gian xanh",
+      "example": "Urban planners should protect green space so residents can relax outdoors.",
+      "exampleVi": "Các nhà quy hoạch đô thị nên bảo vệ không gian xanh để cư dân có thể thư giãn ngoài trời."
+    },
+    {
+      "word": "congestion",
+      "ipa": "/kənˈdʒestʃən/",
+      "pos": "noun",
+      "meaning": "sự ùn tắc (giao thông)",
+      "example": "Building more underground lines will help reduce traffic congestion.",
+      "exampleVi": "Xây thêm các tuyến tàu điện ngầm sẽ giúp giảm tình trạng ùn tắc giao thông."
+    },
+    {
+      "word": "cycle lane",
+      "ipa": "/ˈsaɪkl leɪn/",
+      "pos": "noun",
+      "meaning": "làn đường dành cho xe đạp",
+      "example": "More people will ride to work if the city builds safer cycle lanes.",
+      "exampleVi": "Nhiều người sẽ đạp xe đi làm hơn nếu thành phố xây dựng các làn đường xe đạp an toàn hơn."
+    }
+  ],
+  "grammar": {
+    "title": "Cấu trúc USED TO và phân biệt với BE USED TO",
+    "intro": "Khi muốn nói về những thói quen lặp đi lặp lại hoặc trạng thái từng đúng trong quá khứ nhưng nay đã thay đổi, tiếng Anh dùng cấu trúc \"used to + V\". Đây là công cụ cực kỳ hữu ích khi so sánh cuộc sống đô thị xưa và nay. Ngoài ra, ở trình độ B1 bạn cần nhận biết sự khác nhau giữa \"used to\" (đã từng) và \"be used to\" (quen với).",
+    "sections": [
+      {
+        "heading": "1. Thể khẳng định: used to + động từ nguyên mẫu",
+        "explanation": "Dùng \"used to + V (nguyên mẫu)\" cho mọi chủ ngữ (I, you, he, she, we, they) để diễn tả một thói quen trong quá khứ hoặc một tình trạng từng tồn tại trước đây nhưng bây giờ không còn nữa.",
+        "table": [
+          ["Chủ ngữ", "Cấu trúc", "Ví dụ"],
+          ["I / You / We / They", "used to + V", "We used to walk to school every day."],
+          ["He / She / It", "used to + V", "This town used to be very quiet."],
+          ["There", "used to be + N", "There used to be a cinema on this corner."]
+        ],
+        "examples": [
+          { "en": "My grandfather used to cycle along the river every morning.", "vi": "Ông tôi trước đây thường đạp xe dọc bờ sông mỗi sáng." },
+          { "en": "This neighbourhood used to have a lot of green space.", "vi": "Khu phố này trước đây từng có rất nhiều không gian xanh." },
+          { "en": "There used to be small shops here, but now there is a skyscraper.", "vi": "Trước đây ở đây từng có những cửa hàng nhỏ, nhưng giờ là một tòa nhà chọc trời." }
+        ]
+      },
+      {
+        "heading": "2. Thể phủ định và câu hỏi: didn't use to / Did ... use to?",
+        "explanation": "Trong câu phủ định và câu hỏi, chúng ta mượn trợ động từ \"did / didn't\", vì vậy \"used\" phải bỏ chữ \"d\" thành \"use to\". Lưu ý phát âm của \"used to\" và \"use to\" đều giống nhau: /ˈjuːst tə/.",
+        "table": [
+          ["Dạng câu", "Cấu trúc", "Ví dụ"],
+          ["Phủ định", "S + didn't use to + V", "People didn't use to own so many cars."],
+          ["Câu hỏi Yes/No", "Did + S + use to + V?", "Did you use to live in the suburbs?"],
+          ["Câu hỏi Wh-", "Wh- + did + S + use to + V?", "Where did your family use to live?"]
+        ],
+        "examples": [
+          { "en": "There didn't use to be so much traffic congestion here.", "vi": "Trước đây ở đây không từng có nhiều ùn tắc giao thông như vậy." },
+          { "en": "I didn't use to like city life, but now I love it.", "vi": "Trước đây tôi không thích cuộc sống thành phố, nhưng giờ tôi rất thích." },
+          { "en": "Did your parents use to commute by motorbike?", "vi": "Bố mẹ bạn trước đây có từng đi làm bằng xe máy không?" }
+        ]
+      },
+      {
+        "heading": "3. So sánh used to và Quá khứ đơn (Past Simple)",
+        "explanation": "Với thói quen hay trạng thái lâu dài trong quá khứ, ta thường dùng được cả \"used to\" và Quá khứ đơn, nhưng \"used to\" nhấn mạnh sự tương phản với hiện tại. Tuy nhiên, nếu hành động chỉ xảy ra MỘT LẦN hoặc có khoảng thời gian cụ thể, ta CHỈ dùng Quá khứ đơn, không dùng \"used to\".",
+        "table": [
+          ["Tình huống", "Used to", "Past Simple"],
+          ["Thói quen / trạng thái quá khứ (đã đổi)", "✅ I used to live in Hue.", "✅ I lived in Hue when I was a child."],
+          ["Sự việc xảy ra 1 lần cụ thể", "❌ Last year I used to buy a flat.", "✅ Last year I bought a flat."],
+          ["Nói rõ bao nhiêu lần / bao lâu", "❌ I used to visit Hanoi twice.", "✅ I visited Hanoi twice."]
+        ],
+        "examples": [
+          { "en": "We used to have a big garden. (Bây giờ không còn nữa)", "vi": "Chúng tôi trước đây từng có một khu vườn lớn." },
+          { "en": "The city opened a new metro line in 2024. (Sự việc xảy ra 1 lần)", "vi": "Thành phố đã khai trương một tuyến tàu điện ngầm mới vào năm 2024." }
+        ]
+      },
+      {
+        "heading": "4. Nhận biết sự khác nhau: used to + V và be used to + V-ing / N",
+        "explanation": "\"used to + V\" chỉ quá khứ (đã từng làm gì). Trong khi đó, \"be used to + V-ing / danh từ\" diễn tả việc đã quen với một điều gì đó (thường dùng ở hiện tại, quá khứ hoặc tương lai) nên nó không còn lạ lẫm hay khó khăn nữa.",
+        "table": [
+          ["Cấu trúc", "Ý nghĩa", "Theo sau bởi", "Ví dụ"],
+          ["used to", "đã từng (quá khứ)", "V nguyên mẫu", "I used to wake up early."],
+          ["be used to", "đã quen với", "V-ing / Danh từ", "I am used to waking up early."],
+          ["be used to", "đã quen với", "Danh từ / Đại từ", "She is used to the city noise."]
+        ],
+        "examples": [
+          { "en": "Minh used to live in a quiet village.", "vi": "Minh trước đây từng sống ở một ngôi làng yên tĩnh." },
+          { "en": "After two years in Hanoi, Minh is used to living in a busy city.", "vi": "Sau hai năm ở Hà Nội, Minh đã quen với việc sống ở một thành phố bận rộn." },
+          { "en": "Are you used to commuting during rush hour?", "vi": "Bạn đã quen với việc đi làm vào giờ cao điểm chưa?" }
+        ]
+      }
+    ],
+    "tips": [
+      "Lỗi viết sai chính tả rất phổ biến: quên bỏ chữ 'd' sau didn't hoặc Did. ❌ I didn't used to live here. → ✅ I didn't use to live here.",
+      "Đừng nhầm 'used to + V' (đã từng) với 'be used to + V-ing/N' (quen với): ❌ I am used to live in a flat. → ✅ I used to live in a flat (đã từng) hoặc ✅ I am used to living in a flat (quen với).",
+      "Không bao giờ dùng 'use to' cho thói quen ở HIỆN TẠI — hãy dùng Present Simple + usually: ❌ I use to take the bus to work now. → ✅ I usually take the bus to work.",
+      "Không dùng 'used to' cho sự việc chỉ xảy ra một lần trong quá khứ: ❌ Yesterday I used to get stuck in a traffic jam. → ✅ Yesterday I got stuck in a traffic jam."
+    ]
+  },
+  "reading": {
+    "title": "How My Hometown Became a Modern City",
+    "text": "When I was a child, my hometown was a peaceful place by the river. There used to be wide rice fields just ten minutes from the centre, and almost everyone knew their neighbours. My friends and I used to cycle along quiet roads after school because there were very few cars. In fact, there didn't use to be a single traffic light in our neighbourhood, and nobody ever worried about air pollution or street noise.\n\nOver the last fifteen years, however, the town has developed and expanded rapidly. Local leaders wanted to modernize the area and attract new businesses. Today, tall skyscrapers stand where small wooden houses used to be, and downtown is full of shopping centres, cafés, and modern offices. The city now has much better facilities, including a large university, two new hospitals, and a lively walking street for pedestrians at weekends.\n\nOf course, these changes have also brought serious urban problems. During rush hour, the main crossroads become extremely crowded, and commuters often spend an hour stuck in a traffic jam. Because so many residents have moved here for work, the cost of living has risen sharply, and affordable housing is now hard to find near the centre. Many families have moved to the suburbs instead, even though they have to commute further every morning.\n\nStill, the city is trying to improve daily life. Last year, the council opened three new bus routes and built safe cycle lanes along the riverfront. They also promised to protect the remaining green space. At first, my grandmother missed the quiet town she used to know, and she wasn't used to the constant noise. Now, she is used to living in a busy city, and she enjoys how convenient everything has become.",
+    "translation": "Khi tôi còn nhỏ, quê hương tôi là một nơi yên bình bên dòng sông. Trước đây từng có những cánh đồng lúa rộng lớn chỉ cách trung tâm mười phút, và hầu như ai cũng quen biết hàng xóm của mình. Tôi và bạn bè từng đạp xe dọc những con đường vắng sau giờ học vì có rất ít ô tô. Thực tế, khu phố của chúng tôi trước đây thậm chí không có một chiếc đèn giao thông nào, và chẳng ai từng lo lắng về ô nhiễm không khí hay tiếng ồn đường phố.\n\nTuy nhiên, trong mười lăm năm qua, thị trấn đã phát triển và mở rộng nhanh chóng. Các nhà lãnh đạo địa phương muốn hiện đại hóa khu vực và thu hút các doanh nghiệp mới. Ngày nay, những tòa nhà chọc trời cao vút mọc lên nơi trước đây từng là những ngôi nhà gỗ nhỏ, và khu trung tâm đầy rẫy trung tâm thương mại, quán cà phê và văn phòng hiện đại. Thành phố hiện có cơ sở vật chất tốt hơn nhiều, bao gồm một trường đại học lớn, hai bệnh viện mới và một phố đi bộ sôi động cho người đi bộ vào cuối tuần.\n\nTất nhiên, những thay đổi này cũng mang lại những vấn đề đô thị nghiêm trọng. Vào giờ cao điểm, các ngã tư chính trở nên cực kỳ đông đúc, và người đi làm thường mất cả tiếng đồng hồ bị kẹt xe. Vì có quá nhiều cư dân chuyển đến đây làm việc, chi phí sinh hoạt đã tăng mạnh, và nhà ở giá cả phải chăng giờ rất khó tìm gần trung tâm. Nhiều gia đình đã chuyển ra vùng ngoại ô thay thế, dù họ phải đi làm xa hơn mỗi sáng.\n\nDù vậy, thành phố vẫn đang cố gắng cải thiện cuộc sống hằng ngày. Năm ngoái, hội đồng thành phố đã mở ba tuyến xe buýt mới và xây dựng các làn đường xe đạp an toàn dọc bờ sông. Họ cũng hứa sẽ bảo vệ không gian xanh còn lại. Lúc đầu, bà tôi rất nhớ thị trấn yên tĩnh mà bà từng biết, và bà không quen với tiếng ồn liên tục. Bây giờ, bà đã quen với việc sống ở một thành phố bận rộn, và bà rất thích sự thuận tiện của mọi thứ."
+  },
+  "listening": {
+    "title": "Moving Back to the City",
+    "context": "Lan gặp lại bạn cũ Minh ở một quán cà phê sau năm năm anh ấy sống ở ngoại ô.",
+    "lines": [
+      { "speaker": "Lan", "gender": "female", "text": "Minh! I can't believe you're back in the city! How long have you been here?" },
+      { "speaker": "Minh", "gender": "male", "text": "Just two weeks, Lan. My company opened a new office downtown, so I decided to move back." },
+      { "speaker": "Lan", "gender": "female", "text": "Wow, things have changed a lot since you left five years ago, haven't they?" },
+      { "speaker": "Minh", "gender": "male", "text": "Definitely! There didn't use to be so many skyscrapers near the station, and the pavements look much wider now." },
+      { "speaker": "Lan", "gender": "female", "text": "Yes, they modernized this whole neighbourhood last year. What about your old flat in the suburb?" },
+      { "speaker": "Minh", "gender": "male", "text": "I really loved it there. It was peaceful, affordable, and I used to walk in the park every evening." },
+      { "speaker": "Lan", "gender": "female", "text": "Then why did you leave it? Couldn't you commute to the new office?" },
+      { "speaker": "Minh", "gender": "male", "text": "I tried commuting for a month, but rush hour congestion was terrible. It took me ninety minutes each way!" },
+      { "speaker": "Lan", "gender": "female", "text": "Ninety minutes! That's exhausting. How do you get to work now?" },
+      { "speaker": "Minh", "gender": "male", "text": "I take the new metro line. Public transport here is much more convenient than it used to be." },
+      { "speaker": "Lan", "gender": "female", "text": "True, although the trains still get overcrowded at eight o'clock. Are you used to the city noise again?" },
+      { "speaker": "Minh", "gender": "male", "text": "Not really! I'm still used to sleeping in complete silence, so the traffic wakes me up early." },
+      { "speaker": "Lan", "gender": "female", "text": "Give it a few weeks. At least you have great restaurants and sports facilities right around the corner." },
+      { "speaker": "Minh", "gender": "male", "text": "That's true. I didn't use to go out much in the suburbs, so I'm enjoying how lively it is here." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a paragraph (120–140 words) comparing your hometown or city ten years ago with how it is today. Describe what it used to be like, what has changed, and one thing you like or dislike about city life now.",
+    "promptVi": "Viết một đoạn văn (120–140 từ) so sánh quê hương hoặc thành phố của bạn mười năm trước với hiện tại. Mô tả nơi đó trước đây từng như thế nào, điều gì đã thay đổi, và một điều bạn thích hoặc không thích về cuộc sống đô thị hiện nay.",
+    "minWords": 120,
+    "checklist": [
+      "Sử dụng ít nhất 2 câu với used to / didn't use to để mô tả quá khứ",
+      "Sử dụng ít nhất 1 câu với be used to + V-ing / danh từ",
+      "Dùng ít nhất 5 từ vựng về chủ đề đô thị trong bài (traffic jam, skyscraper, facilities, green space, affordable...)",
+      "Nêu rõ cả ưu điểm và một vấn đề của cuộc sống thành phố hiện nay"
+    ],
+    "usefulPhrases": [
+      "Ten years ago, my city used to be ...",
+      "There didn't use to be ...",
+      "Over the past decade, it has developed rapidly.",
+      "One big advantage today is that ...",
+      "However, residents now have to deal with ...",
+      "At first it was hard, but now I am used to ..."
+    ],
+    "sampleAnswer": "Ten years ago, my hometown used to be a small, peaceful town with very little traffic. There didn't use to be any tall skyscrapers or large shopping centres, and most residents knew each other well. Children used to play safely on the quiet streets after school. Over the past decade, however, the town has expanded and modernized rapidly. Today, downtown is lively and full of modern facilities, including new schools, cinemas, and better public transport. One big advantage is that daily life is much more convenient now. However, growth has also caused serious traffic congestion during rush hour, and the cost of living is no longer as affordable as it used to be. At first, I found the noise stressful, but now I am used to living in a busy city."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A person who travels regularly between home and work every day is a ___.",
+      "options": ["commuter", "pedestrian", "resident", "tourist"],
+      "answer": 0,
+      "explanation": "'commuter' là người đi làm xa hằng ngày giữa nhà và nơi làm việc; 'pedestrian' là người đi bộ."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The buses are always ___ at 8 a.m., so it is hard to find a seat.",
+      "options": ["peaceful", "affordable", "overcrowded", "convenient"],
+      "answer": 2,
+      "explanation": "'overcrowded' nghĩa là quá đông đúc, chật chội — phù hợp với ngữ cảnh khó tìm chỗ ngồi."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Drivers must stop to let ___ cross the street safely.",
+      "options": ["skyscrapers", "pedestrians", "suburbs", "crossroads"],
+      "answer": 1,
+      "explanation": "'pedestrians' là những người đi bộ sang đường."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Because rents in downtown are too high, many families move to a quiet ___.",
+      "options": ["rush hour", "pavement", "congestion", "suburb"],
+      "answer": 3,
+      "explanation": "'suburb' là vùng ngoại ô, nơi yên tĩnh hơn và thường rẻ hơn khu trung tâm."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The city council plans to ___ the old bus station with new technology.",
+      "options": ["commute", "modernize", "crowd", "pollute"],
+      "answer": 1,
+      "explanation": "'modernize' nghĩa là hiện đại hóa."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Parks and gardens give residents important ___ where they can exercise and relax.",
+      "options": ["green space", "traffic jam", "cost of living", "rush hour"],
+      "answer": 0,
+      "explanation": "'green space' là không gian xanh (công viên, vườn cây) trong thành phố."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We were stuck in a terrible traffic ___ for forty minutes this morning.",
+      "answer": "jam",
+      "accept": ["jam"],
+      "hint": "Cụm từ chỉ sự tắc đường (3 chữ cái)",
+      "explanation": "'traffic jam' là cụm danh từ cố định nghĩa là tắc đường, kẹt xe."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The ___ of living in big cities is much higher than in the countryside.",
+      "answer": "cost",
+      "accept": ["cost"],
+      "hint": "Chi phí sinh hoạt: ___ of living",
+      "explanation": "'cost of living' nghĩa là chi phí sinh hoạt."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "It is difficult for young workers to buy an ___ house near the city centre.",
+      "answer": "affordable",
+      "accept": ["affordable"],
+      "hint": "Tính từ: giá cả phải chăng (bắt đầu bằng 'a')",
+      "explanation": "'affordable' nghĩa là giá cả phải chăng, vừa túi tiền."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Riding a bike to work is much safer when there is a separate ___ lane.",
+      "answer": "cycle",
+      "accept": ["cycle", "bike", "bicycle"],
+      "hint": "Làn đường dành cho xe đạp",
+      "explanation": "'cycle lane' (hoặc 'bike lane') là làn đường dành riêng cho xe đạp."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Twenty years ago, there ___ be a small market on this street.",
+      "options": ["use to", "used to", "was used to", "uses to"],
+      "answer": 1,
+      "explanation": "Thể khẳng định diễn tả trạng thái trong quá khứ dùng 'used to + V': 'there used to be'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My parents ___ live in a big city; they grew up in a tiny village.",
+      "options": ["didn't used to", "not used to", "didn't use to", "weren't use to"],
+      "answer": 2,
+      "explanation": "Phủ định của 'used to' là 'didn't use to' (bỏ chữ 'd' sau 'didn't')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ you ___ take the train to school when you lived in Tokyo?",
+      "options": ["Did / use to", "Did / used to", "Were / use to", "Do / use to"],
+      "answer": 0,
+      "explanation": "Câu hỏi quá khứ với 'used to' dùng 'Did + S + use to + V?'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Lan has lived in London for three years, so she ___ driving on the left.",
+      "options": ["used to", "is used to", "use to", "didn't use to"],
+      "answer": 1,
+      "explanation": "Sau chỗ trống là V-ing ('driving') và câu nói về việc đã quen ở hiện tại → dùng 'is used to'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Last month, the city ___ a new bridge across the river.",
+      "options": ["used to open", "is used to opening", "opened", "didn't use to open"],
+      "answer": 2,
+      "explanation": "Sự việc chỉ xảy ra MỘT LẦN vào thời điểm cụ thể trong quá khứ ('Last month') → dùng Quá khứ đơn 'opened', không dùng 'used to'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I ___ the street noise now, so I can sleep easily.",
+      "options": ["used to", "am used to", "use to", "was use to"],
+      "answer": 1,
+      "explanation": "'am used to + danh từ (the street noise)' nghĩa là hiện tại tôi đã quen với tiếng ồn đường phố."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Which sentence is grammatically CORRECT?",
+      "options": [
+        "I use to go to work by bus every day now.",
+        "Did he used to live in Da Nang?",
+        "She is used to commuting during rush hour.",
+        "Yesterday we used to visit the new museum."
+      ],
+      "answer": 2,
+      "explanation": "'be used to + V-ing' hoàn toàn đúng. Câu A sai vì không dùng 'use to' cho hiện tại; câu B thừa 'd'; câu D là sự việc xảy ra 1 lần."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "When I was a student, I ___ (ride) my bike to campus every morning.",
+      "answer": "used to ride",
+      "accept": ["used to ride"],
+      "hint": "Dùng used to + động từ nguyên mẫu",
+      "explanation": "Thói quen lặp đi lặp lại trong quá khứ: 'used to ride'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "There ___ (not / use) to be so many cars in this neighbourhood.",
+      "answer": "didn't use",
+      "accept": ["didn't use", "did not use"],
+      "hint": "Thể phủ định với didn't",
+      "explanation": "Phủ định của 'used to': 'didn't use to' (nhớ bỏ 'd')."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "He is used to ___ (live) in a noisy apartment near the main road.",
+      "answer": "living",
+      "accept": ["living"],
+      "hint": "Sau 'be used to' dùng V-ing",
+      "explanation": "Sau 'be used to' ta dùng động từ thêm '-ing': 'living'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Did your grandfather ___ (use) to work at the old harbour?",
+      "answer": "use",
+      "accept": ["use"],
+      "hint": "Câu hỏi có trợ động từ Did",
+      "explanation": "Trong câu hỏi có 'Did', dùng dạng nguyên mẫu 'use' (không có 'd')."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "At first the metro was confusing, but now we ___ (be / used) to it.",
+      "answer": "are used",
+      "accept": ["are used", "'re used"],
+      "hint": "Hiện tại đã quen với điều đó (chủ ngữ we)",
+      "explanation": "Chủ ngữ 'we' ở hiện tại dùng 'are used to it' (đã quen với nó)."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What did the writer's hometown use to have ten minutes from the centre?",
+      "options": ["Shopping centres", "Wide rice fields", "Two hospitals", "Tall skyscrapers"],
+      "answer": 1,
+      "explanation": "Đoạn 1 nêu: 'There used to be wide rice fields just ten minutes from the centre.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why did local leaders want to modernize the town?",
+      "options": [
+        "To build more wooden houses",
+        "To attract new businesses",
+        "To reduce the number of residents",
+        "To close the old university"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 2 nói rõ: 'Local leaders wanted to modernize the area and attract new businesses.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why have many families moved to the suburbs?",
+      "options": [
+        "Because there are no schools downtown",
+        "Because the walking street is closed",
+        "Because affordable housing near the centre is hard to find",
+        "Because they want to commute longer"
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 3 nêu chi phí sinh hoạt tăng và nhà giá phải chăng gần trung tâm khó tìm nên nhiều gia đình chuyển ra ngoại ô."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What did the city council build along the riverfront last year?",
+      "options": ["A new airport", "Safe cycle lanes", "Wooden houses", "A large hospital"],
+      "answer": 1,
+      "explanation": "Đoạn 4 viết: 'Last year, the council opened three new bus routes and built safe cycle lanes along the riverfront.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How does the writer's grandmother feel about the city now?",
+      "options": [
+        "She still cannot sleep because of the noise.",
+        "She wants to move to the suburbs.",
+        "She is used to it and enjoys how convenient it is.",
+        "She never goes outside anymore."
+      ],
+      "answer": 2,
+      "explanation": "Câu cuối bài đọc: 'Now, she is used to living in a busy city, and she enjoys how convenient everything has become.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "When the writer was a child, there were already many traffic lights in the neighbourhood.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 1 ghi: 'there didn't use to be a single traffic light in our neighbourhood.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Commuters often spend an hour stuck in traffic during rush hour.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 3 nêu rõ: 'commuters often spend an hour stuck in a traffic jam.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer's grandmother loved the busy city immediately from the start.",
+      "answer": false,
+      "explanation": "Sai. Lúc đầu bà nhớ thị trấn yên tĩnh và chưa quen với tiếng ồn liên tục ('At first, my grandmother missed the quiet town...')."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why did Minh decide to move back to the city?",
+      "options": [
+        "His suburb flat became too expensive.",
+        "His company opened a new office downtown.",
+        "Lan asked him to share a flat.",
+        "The park in his suburb closed."
+      ],
+      "answer": 1,
+      "explanation": "Minh nói: 'My company opened a new office downtown, so I decided to move back.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How long did Minh's commute from the suburb take each way?",
+      "options": ["Thirty minutes", "Forty-five minutes", "Sixty minutes", "Ninety minutes"],
+      "answer": 3,
+      "explanation": "Minh kể: 'It took me ninety minutes each way!'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How does Minh travel to work now?",
+      "options": ["By motorbike", "By bus", "By the new metro line", "On foot"],
+      "answer": 2,
+      "explanation": "Minh trả lời: 'I take the new metro line.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Minh is already completely used to the street noise in the city.",
+      "answer": false,
+      "explanation": "Sai. Minh nói 'Not really! I'm still used to sleeping in complete silence, so the traffic wakes me up early.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Minh didn't use to go out much when he lived in the suburbs.",
+      "answer": true,
+      "explanation": "Đúng. Ở câu cuối, Minh nói: 'I didn't use to go out much in the suburbs, so I'm enjoying how lively it is here.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "There didn't use to be so many skyscrapers near the station.",
+      "explanation": "Nghe cấu trúc phủ định 'didn't use to be' và từ vựng 'skyscrapers'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Public transport here is much more convenient than it used to be.",
+      "explanation": "Chú ý cụm 'Public transport', so sánh hơn 'much more convenient' và 'used to be'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I used to walk in the park every evening.",
+      "explanation": "Câu đơn giản luyện nghe phát âm nối của 'used to' (/ˈjuːst tə/)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Khu phố này trước đây từng rất yên bình.",
+      "words": ["peaceful.", "used", "This", "be", "to", "very", "neighbourhood"],
+      "answer": "This neighbourhood used to be very peaceful.",
+      "explanation": "Cấu trúc: Chủ ngữ (This neighbourhood) + used to + be + tính từ (very peaceful)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Trước đây ở đây không từng có nhiều tắc đường như vậy.",
+      "words": ["traffic", "use", "There", "be", "jams.", "to", "didn't", "many"],
+      "answer": "There didn't use to be many traffic jams.",
+      "explanation": "Phủ định 'There didn't use to be + danh từ số nhiều'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn trước đây có từng sống ở ngoại ô không?",
+      "words": ["the", "use", "Did", "suburbs?", "live", "you", "in", "to"],
+      "answer": "Did you use to live in the suburbs?",
+      "explanation": "Câu hỏi Yes/No: Did + chủ ngữ + use to + V?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bây giờ tôi đã quen với việc đi làm bằng xe buýt.",
+      "words": ["bus.", "to", "am", "commuting", "I", "used", "by"],
+      "answer": "I am used to commuting by bus.",
+      "explanation": "Cấu trúc 'be used to + V-ing' diễn tả việc đã quen làm gì."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Trước đây từng có một công viên lớn gần nhà tôi.",
+      "answer": "There used to be a big park near my house.",
+      "accept": [
+        "There used to be a big park near my house.",
+        "There used to be a large park near my house.",
+        "There used to be a big park near my home."
+      ],
+      "explanation": "Dùng 'There used to be...' để nói về thứ từng tồn tại trong quá khứ."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Anh ấy trước đây không thích cuộc sống đô thị.",
+      "answer": "He didn't use to like city life.",
+      "accept": [
+        "He didn't use to like city life.",
+        "He did not use to like city life."
+      ],
+      "explanation": "Phủ định của 'used to' là 'didn't use to + V' (không có 'd')."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy đã quen với tiếng ồn đường phố.",
+      "answer": "She is used to the street noise.",
+      "accept": [
+        "She is used to the street noise.",
+        "She's used to the street noise.",
+        "She is used to street noise.",
+        "She's used to street noise."
+      ],
+      "explanation": "Dùng 'be used to + danh từ' để diễn tả đã quen với điều gì."
+    }
+  ]
+}

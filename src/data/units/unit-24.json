@@ -1,0 +1,762 @@
+{
+  "id": 24,
+  "level": "B1",
+  "title": "News and media",
+  "titleVi": "Tin tức & truyền thông",
+  "objectives": [
+    "Sử dụng từ vựng B1 về báo chí, truyền hình, tin tức trực tuyến và các phát minh",
+    "Thành lập và sử dụng câu bị động ở thì Hiện tại đơn (am/is/are + V3/ed)",
+    "Thành lập và sử dụng câu bị động ở thì Quá khứ đơn (was/were + V3/ed) cho các phát minh và sự kiện lịch sử",
+    "Biết khi nào cần dùng và khi nào nên lược bỏ 'by + tác nhân' trong câu bị động"
+  ],
+  "vocabulary": [
+    {
+      "word": "headline",
+      "ipa": "/ˈhedlaɪn/",
+      "pos": "noun",
+      "meaning": "tiêu đề bài báo",
+      "example": "I usually just read the front-page headlines over breakfast.",
+      "exampleVi": "Tôi thường chỉ đọc các tiêu đề trang nhất trong lúc ăn sáng."
+    },
+    {
+      "word": "article",
+      "ipa": "/ˈɑːtɪkl/",
+      "pos": "noun",
+      "meaning": "bài báo",
+      "example": "That online article about green energy was shared thousands of times.",
+      "exampleVi": "Bài báo trực tuyến đó về năng lượng xanh đã được chia sẻ hàng nghìn lần."
+    },
+    {
+      "word": "journalist",
+      "ipa": "/ˈdʒɜːnəlɪst/",
+      "pos": "noun",
+      "meaning": "nhà báo",
+      "example": "The journalist spent three weeks researching the story before writing it.",
+      "exampleVi": "Nhà báo đã dành ba tuần nghiên cứu câu chuyện trước khi viết nó."
+    },
+    {
+      "word": "reporter",
+      "ipa": "/rɪˈpɔːtə(r)/",
+      "pos": "noun",
+      "meaning": "phóng viên",
+      "example": "Our reporter is standing outside the stadium to bring you the latest news.",
+      "exampleVi": "Phóng viên của chúng tôi đang đứng bên ngoài sân vận động để mang đến tin mới nhất."
+    },
+    {
+      "word": "editor",
+      "ipa": "/ˈedɪtə(r)/",
+      "pos": "noun",
+      "meaning": "biên tập viên",
+      "example": "Every story is checked carefully by an editor before it goes online.",
+      "exampleVi": "Mọi bài viết đều được một biên tập viên kiểm tra kỹ trước khi đăng lên mạng."
+    },
+    {
+      "word": "broadcast",
+      "ipa": "/ˈbrɔːdkɑːst/",
+      "pos": "verb",
+      "meaning": "phát sóng",
+      "example": "The national news is broadcast live at seven o'clock every evening.",
+      "exampleVi": "Bản tin thời sự quốc gia được phát sóng trực tiếp lúc bảy giờ mỗi tối."
+    },
+    {
+      "word": "publish",
+      "ipa": "/ˈpʌblɪʃ/",
+      "pos": "verb",
+      "meaning": "xuất bản, đăng tải",
+      "example": "Hundreds of new articles are published on this website every day.",
+      "exampleVi": "Hàng trăm bài báo mới được đăng tải trên trang web này mỗi ngày."
+    },
+    {
+      "word": "print",
+      "ipa": "/prɪnt/",
+      "pos": "verb",
+      "meaning": "in ấn",
+      "example": "Fewer paper newspapers are printed today than twenty years ago.",
+      "exampleVi": "Ngày nay số lượng báo giấy được in ít hơn hai mươi năm trước."
+    },
+    {
+      "word": "press",
+      "ipa": "/pres/",
+      "pos": "noun",
+      "meaning": "báo chí",
+      "example": "The invention of the printing press changed how people shared information.",
+      "exampleVi": "Phát minh ra máy in đã thay đổi cách con người chia sẻ thông tin."
+    },
+    {
+      "word": "media",
+      "ipa": "/ˈmiːdiə/",
+      "pos": "noun",
+      "meaning": "truyền thông đại chúng",
+      "example": "The international football final received huge attention in the media.",
+      "exampleVi": "Trận chung kết bóng đá quốc tế đã nhận được sự chú ý lớn trên truyền thông."
+    },
+    {
+      "word": "channel",
+      "ipa": "/ˈtʃænl/",
+      "pos": "noun",
+      "meaning": "kênh truyền hình",
+      "example": "Which TV channel shows the weather forecast after the evening news?",
+      "exampleVi": "Kênh truyền hình nào chiếu dự báo thời tiết sau bản tin tối vậy?"
+    },
+    {
+      "word": "documentary",
+      "ipa": "/ˌdɒkjuˈmentri/",
+      "pos": "noun",
+      "meaning": "phim tài liệu",
+      "example": "Last night we watched a fascinating documentary about space travel.",
+      "exampleVi": "Tối qua chúng tôi đã xem một bộ phim tài liệu hấp dẫn về du hành vũ trụ."
+    },
+    {
+      "word": "breaking news",
+      "ipa": "/ˌbreɪkɪŋ ˈnjuːz/",
+      "pos": "noun",
+      "meaning": "tin nóng, tin khẩn",
+      "example": "The programme was interrupted for breaking news about the storm.",
+      "exampleVi": "Chương trình đã bị gián đoạn để phát tin nóng về cơn bão."
+    },
+    {
+      "word": "live",
+      "ipa": "/laɪv/",
+      "pos": "adjective",
+      "meaning": "trực tiếp (phát sóng)",
+      "example": "Millions of viewers watched the live broadcast of the concert.",
+      "exampleVi": "Hàng triệu khán giả đã xem buổi phát sóng trực tiếp của buổi hòa nhạc."
+    },
+    {
+      "word": "interview",
+      "ipa": "/ˈɪntəvjuː/",
+      "pos": "noun",
+      "meaning": "cuộc phỏng vấn",
+      "example": "The famous scientist gave a rare interview to a local radio station.",
+      "exampleVi": "Nhà khoa học nổi tiếng đã có một cuộc phỏng vấn hiếm hoi với đài phát thanh địa phương."
+    },
+    {
+      "word": "source",
+      "ipa": "/sɔːs/",
+      "pos": "noun",
+      "meaning": "nguồn tin",
+      "example": "Always check the original source before you share a dramatic story online.",
+      "exampleVi": "Hãy luôn kiểm tra nguồn tin gốc trước khi chia sẻ một câu chuyện giật gân trên mạng."
+    },
+    {
+      "word": "fake news",
+      "ipa": "/ˌfeɪk ˈnjuːz/",
+      "pos": "noun",
+      "meaning": "tin giả",
+      "example": "Fake news spreads very quickly on social media if people do not check facts.",
+      "exampleVi": "Tin giả lan truyền rất nhanh trên mạng xã hội nếu mọi người không kiểm chứng sự thật."
+    },
+    {
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "pos": "adjective",
+      "meaning": "đáng tin cậy",
+      "example": "Readers prefer reliable news websites with clear facts and real experts.",
+      "exampleVi": "Độc giả thích các trang tin tức đáng tin cậy với dữ kiện rõ ràng và chuyên gia thật."
+    },
+    {
+      "word": "accurate",
+      "ipa": "/ˈækjərət/",
+      "pos": "adjective",
+      "meaning": "chính xác",
+      "example": "Good reporters work hard to make sure every number in their report is accurate.",
+      "exampleVi": "Những phóng viên giỏi làm việc chăm chỉ để đảm bảo mọi con số trong bài đều chính xác."
+    },
+    {
+      "word": "advertisement",
+      "ipa": "/ədˈvɜːtɪsmənt/",
+      "pos": "noun",
+      "meaning": "quảng cáo",
+      "example": "Many free news sites are paid for by online advertisements.",
+      "exampleVi": "Nhiều trang tin miễn phí được chi trả bằng các quảng cáo trực tuyến."
+    },
+    {
+      "word": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "pos": "noun",
+      "meaning": "khán giả, công chúng",
+      "example": "The TV show attracts a large audience of teenagers and young adults.",
+      "exampleVi": "Chương trình truyền hình này thu hút một lượng lớn khán giả là thanh thiếu niên và người trẻ."
+    },
+    {
+      "word": "subscribe",
+      "ipa": "/səbˈskraɪb/",
+      "pos": "verb",
+      "meaning": "đăng ký theo dõi / đặt mua định kỳ",
+      "example": "My father subscribes to a weekly science magazine.",
+      "exampleVi": "Bố tôi đặt mua định kỳ một tạp chí khoa học hằng tuần."
+    },
+    {
+      "word": "invent",
+      "ipa": "/ɪnˈvent/",
+      "pos": "verb",
+      "meaning": "phát minh",
+      "example": "The telephone was invented by Alexander Graham Bell in 1876.",
+      "exampleVi": "Điện thoại được phát minh bởi Alexander Graham Bell vào năm 1876."
+    },
+    {
+      "word": "invention",
+      "ipa": "/ɪnˈvenʃn/",
+      "pos": "noun",
+      "meaning": "phát minh, sáng chế",
+      "example": "The internet is probably the most important invention of modern times.",
+      "exampleVi": "Internet có lẽ là phát minh quan trọng nhất của thời hiện đại."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "verb",
+      "meaning": "sản xuất",
+      "example": "Over fifty short news videos are produced in this studio each week.",
+      "exampleVi": "Hơn năm mươi video tin tức ngắn được sản xuất tại trường quay này mỗi tuần."
+    },
+    {
+      "word": "manufacture",
+      "ipa": "/ˌmænjuˈfæktʃə(r)/",
+      "pos": "verb",
+      "meaning": "chế tạo, sản xuất hàng loạt",
+      "example": "Millions of smartphones and TVs are manufactured in Vietnam every year.",
+      "exampleVi": "Hàng triệu điện thoại thông minh và TV được sản xuất tại Việt Nam mỗi năm."
+    },
+    {
+      "word": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "pos": "verb",
+      "meaning": "thiết kế",
+      "example": "This news app was designed to be fast and easy to read on small screens.",
+      "exampleVi": "Ứng dụng tin tức này được thiết kế để nhanh và dễ đọc trên màn hình nhỏ."
+    },
+    {
+      "word": "update",
+      "ipa": "/ˌʌpˈdeɪt/",
+      "pos": "verb",
+      "meaning": "cập nhật",
+      "example": "The homepage is updated every few minutes with breaking news.",
+      "exampleVi": "Trang chủ được cập nhật vài phút một lần với các tin nóng."
+    }
+  ],
+  "grammar": {
+    "title": "Câu bị động (Passive Voice) – Hiện tại đơn & Quá khứ đơn",
+    "intro": "Trong tin tức, báo chí và khi nói về các phát minh hay sản phẩm, chúng ta thường quan tâm đến SỰ VIỆC hoặc ĐỐI TƯỢNG hơn là người thực hiện hành động. Khi đó, tiếng Anh dùng câu bị động (Passive Voice) với công thức chung: be + quá khứ phân từ (V3/ed).",
+    "sections": [
+      {
+        "heading": "1. Câu chủ động vs. Câu bị động",
+        "explanation": "Trong câu chủ động (Active), chủ ngữ LÀM hành động. Trong câu bị động (Passive), tân ngữ được đưa lên làm chủ ngữ và CHỊU tác động của hành động đó. Động từ 'be' chia theo thì và chủ ngữ mới, theo sau luôn là V3/ed.",
+        "table": [
+          ["Dạng câu", "Chủ ngữ", "Động từ", "Ví dụ"],
+          ["Chủ động (Active)", "Người thực hiện", "V chia theo thì", "Journalists write thousands of articles."],
+          ["Bị động (Passive)", "Đối tượng chịu tác động", "be + V3/ed", "Thousands of articles are written (by journalists)."]
+        ],
+        "examples": [
+          { "en": "Active: People read online news every day.", "vi": "Chủ động: Mọi người đọc tin tức trực tuyến mỗi ngày." },
+          { "en": "Passive: Online news is read every day.", "vi": "Bị động: Tin tức trực tuyến được đọc mỗi ngày." }
+        ]
+      },
+      {
+        "heading": "2. Bị động thì Hiện tại đơn (Present Simple Passive)",
+        "explanation": "Dùng để nói về quy trình, sự thật hiển nhiên, nơi sản xuất sản phẩm hoặc hoạt động diễn ra thường xuyên. Cấu trúc: am / is / are + V3/ed.",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + am / is / are + V3/ed", "This newspaper is printed in Hanoi."],
+          ["Phủ định", "S + am / is / are + not + V3/ed", "These cameras aren't made in Japan."],
+          ["Câu hỏi", "Am / Is / Are + S + V3/ed?", "How often is the website updated?"]
+        ],
+        "examples": [
+          { "en": "Millions of smartphones are manufactured in Asia every year.", "vi": "Hàng triệu điện thoại thông minh được sản xuất ở châu Á mỗi năm." },
+          { "en": "The evening news is broadcast live at 7 p.m.", "vi": "Bản tin tối được phát sóng trực tiếp lúc 7 giờ tối." },
+          { "en": "Are all articles checked before they are published?", "vi": "Tất cả các bài báo có được kiểm tra trước khi đăng không?" }
+        ]
+      },
+      {
+        "heading": "3. Bị động thì Quá khứ đơn (Past Simple Passive)",
+        "explanation": "Dùng để nói về các phát minh, sự kiện lịch sử hoặc những việc đã hoàn thành trong quá khứ. Cấu trúc: was / were + V3/ed.",
+        "table": [
+          ["Thể", "Cấu trúc", "Ví dụ"],
+          ["Khẳng định", "S + was / were + V3/ed", "The printing press was invented in 1440."],
+          ["Phủ định", "S + wasn't / weren't + V3/ed", "The film wasn't shown on TV."],
+          ["Câu hỏi", "Was / Were + S + V3/ed?", "When was the first newspaper published?"]
+        ],
+        "examples": [
+          { "en": "The World Wide Web was invented by Tim Berners-Lee in 1989.", "vi": "Mạng lưới toàn cầu (WWW) được phát minh bởi Tim Berners-Lee vào năm 1989." },
+          { "en": "Two important interviews were recorded yesterday.", "vi": "Hai cuộc phỏng vấn quan trọng đã được ghi hình hôm qua." },
+          { "en": "This news app wasn't designed for old phones.", "vi": "Ứng dụng tin tức này không được thiết kế cho điện thoại cũ." }
+        ]
+      },
+      {
+        "heading": "4. Khi nào dùng 'by + tác nhân' (by + agent)?",
+        "explanation": "Dùng 'by + tên người/tổ chức' khi tác nhân là thông tin QUAN TRỌNG (như tên nhà phát minh, tác giả, công ty). BỎ 'by...' khi tác nhân là 'people, someone, they' hoặc quá hiển nhiên từ ngữ cảnh.",
+        "table": [
+          ["Trường hợp", "Nên dùng 'by'?", "Ví dụ"],
+          ["Tác nhân cụ thể, quan trọng", "✅ Có dùng", "The telephone was invented by Alexander Graham Bell."],
+          ["Tác nhân chung chung (people, they)", "❌ Bỏ đi", "Coffee is grown in Vietnam. (không cần 'by people')"],
+          ["Tác nhân hiển nhiên", "❌ Bỏ đi", "The thief was arrested last night. (hiển nhiên là cảnh sát)"]
+        ],
+        "examples": [
+          { "en": "The documentary was directed by a young Vietnamese filmmaker.", "vi": "Bộ phim tài liệu được đạo diễn bởi một nhà làm phim trẻ người Việt." },
+          { "en": "Breaking news is updated every minute on this channel.", "vi": "Tin nóng được cập nhật mỗi phút trên kênh này." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt rất hay quên động từ 'to be' trong câu bị động vì quen dịch từ tiếng Việt: ❌ This phone made in Vietnam. → ✅ This phone is made in Vietnam.",
+      "Nhớ dùng phân từ hai (V3), KHÔNG dùng quá khứ đơn (V2) với động từ bất quy tắc: ❌ The article was wrote yesterday. → ✅ The article was written yesterday.",
+      "Dùng 'was/were' (quá khứ) cho các phát minh trong lịch sử, không dùng 'is/are': ❌ Television is invented in the 1920s. → ✅ Television was invented in the 1920s.",
+      "Lưu ý động từ 'broadcast' có ba dạng giống nhau (broadcast – broadcast – broadcast): ✅ The match was broadcast live."
+    ]
+  },
+  "reading": {
+    "title": "From Printing Presses to Pocket Screens",
+    "text": "Today, breaking news reaches our phones in seconds, and we rarely stop to think about how people used to share information. For centuries, news travelled very slowly by letter or by word of mouth. Everything changed around 1440, when the movable-type printing press was invented by Johannes Gutenberg in Germany. Suddenly, books and news sheets were printed much faster and at a much lower cost. By the 1600s, the first regular newspapers were published in Europe, and ordinary citizens began to follow world events.\n\nIn the twentieth century, the media changed again with two huge inventions: radio and television. In 1920, one of the first regular radio news programmes was broadcast in the United States. Soon after, television sets were manufactured for family homes. By the 1960s, live news and documentaries were watched by millions of people every evening. Famous moments, such as the 1969 Moon landing, were seen by a global audience at the exact same time.\n\nNow, in the digital age, most news is read online. Major websites are updated every few minutes by teams of journalists and editors around the world. Smartphones are designed to send instant alerts, and millions of short news videos are produced each week. Many free online newspapers are paid for by digital advertisements, while other websites ask readers to subscribe for a monthly fee.\n\nHowever, fast online media also creates a serious problem: fake news. Because anyone can publish an article or a video in seconds, untrue stories are shared quickly on social media. For this reason, reliable press organisations are more important than ever. At trustworthy newsrooms, every source is checked carefully so that the final report is accurate before it reaches the public.",
+    "translation": "Ngày nay, tin nóng đến điện thoại của chúng ta chỉ trong vài giây, và chúng ta hiếm khi dừng lại để nghĩ về cách con người trước đây chia sẻ thông tin. Trong nhiều thế kỷ, tin tức đi rất chậm qua thư từ hoặc truyền miệng. Mọi thứ thay đổi vào khoảng năm 1440, khi máy in chữ rời được phát minh bởi Johannes Gutenberg ở Đức. Đột nhiên, sách và các tờ tin tức được in nhanh hơn nhiều và với chi phí thấp hơn nhiều. Đến thập niên 1600, những tờ báo định kỳ đầu tiên được xuất bản ở châu Âu, và người dân bình thường bắt đầu theo dõi các sự kiện thế giới.\n\nVào thế kỷ XX, truyền thông lại thay đổi nhờ hai phát minh vĩ đại: đài phát thanh và truyền hình. Năm 1920, một trong những chương trình tin tức phát thanh định kỳ đầu tiên được phát sóng tại Hoa Kỳ. Ngay sau đó, những chiếc TV được sản xuất hàng loạt cho các gia đình. Đến thập niên 1960, tin tức trực tiếp và phim tài liệu được hàng triệu người xem mỗi tối. Những khoảnh khắc nổi tiếng, như cuộc đổ bộ lên Mặt Trăng năm 1969, đã được khán giả toàn cầu theo dõi cùng một lúc.\n\nNgày nay, trong thời đại kỹ thuật số, hầu hết tin tức được đọc trực tuyến. Các trang web lớn được cập nhật vài phút một lần bởi các đội ngũ nhà báo và biên tập viên trên khắp thế giới. Điện thoại thông minh được thiết kế để gửi thông báo tức thì, và hàng triệu video tin tức ngắn được sản xuất mỗi tuần. Nhiều tờ báo mạng miễn phí được chi trả bằng quảng cáo kỹ thuật số, trong khi các trang khác yêu cầu độc giả đăng ký trả phí hằng tháng.\n\nTuy nhiên, truyền thông trực tuyến nhanh chóng cũng tạo ra một vấn đề nghiêm trọng: tin giả. Vì bất kỳ ai cũng có thể đăng một bài báo hoặc video trong vài giây, những câu chuyện sai sự thật bị chia sẻ rất nhanh trên mạng xã hội. Vì lý do đó, các cơ quan báo chí đáng tin cậy trở nên quan trọng hơn bao giờ hết. Tại các tòa soạn uy tín, mọi nguồn tin đều được kiểm tra cẩn thận để bản tin cuối cùng chính xác trước khi đến với công chúng."
+  },
+  "listening": {
+    "title": "Behind the Scenes at a Newsroom",
+    "context": "Nam dẫn em họ Mai đi tham quan tòa soạn báo điện tử nơi anh đang làm phóng viên.",
+    "lines": [
+      { "speaker": "Nam", "gender": "male", "text": "Welcome to our newsroom, Mai! This is where all our online articles are written and edited." },
+      { "speaker": "Mai", "gender": "female", "text": "Wow, it's so busy in here! How many stories are published on your website every day?" },
+      { "speaker": "Nam", "gender": "male", "text": "Usually around eighty. Our homepage is updated every ten minutes, especially when there is breaking news." },
+      { "speaker": "Mai", "gender": "female", "text": "That's amazing. Do you still print a paper newspaper, too?" },
+      { "speaker": "Nam", "gender": "male", "text": "Not anymore. Our first paper edition was printed in 1998, and it was sold at street kiosks for twenty years." },
+      { "speaker": "Mai", "gender": "female", "text": "When was the paper version stopped?" },
+      { "speaker": "Nam", "gender": "male", "text": "It was stopped in 2018 because most of our audience moved to smartphones and laptops." },
+      { "speaker": "Mai", "gender": "female", "text": "And how do you make sure your stories are accurate and not fake news?" },
+      { "speaker": "Nam", "gender": "male", "text": "Good question. Every article is checked by two editors before it is published, and every source is verified." },
+      { "speaker": "Mai", "gender": "female", "text": "Look at that glass room over there! What is made in there?" },
+      { "speaker": "Nam", "gender": "male", "text": "That's our video studio. Live interviews and short documentaries are broadcast from that room." },
+      { "speaker": "Mai", "gender": "female", "text": "So how does the company make money if the website is free to read?" },
+      { "speaker": "Nam", "gender": "male", "text": "Part of our work is paid for by online advertisements, and about fifty thousand readers subscribe for special reports." },
+      { "speaker": "Mai", "gender": "female", "text": "I'd love to become a journalist one day. Thanks for showing me around, Nam!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a paragraph (120–140 words) about how you usually get the news today and describe one important invention in media or communication (for example, the printing press, television, or the smartphone). Use both Present Simple Passive and Past Simple Passive.",
+    "promptVi": "Viết một đoạn văn (120–140 từ) về cách bạn thường xem tin tức hiện nay và mô tả một phát minh quan trọng trong lĩnh vực truyền thông hoặc giao tiếp (ví dụ: máy in, truyền hình, hoặc điện thoại thông minh). Sử dụng cả câu bị động Hiện tại đơn và Quá khứ đơn.",
+    "minWords": 120,
+    "checklist": [
+      "Sử dụng ít nhất 2 câu bị động ở thì Hiện tại đơn (is/are + V3/ed)",
+      "Sử dụng ít nhất 2 câu bị động ở thì Quá khứ đơn (was/were + V3/ed) và ít nhất 1 cụm 'by + tác nhân'",
+      "Dùng ít nhất 5 từ vựng về chủ đề tin tức, truyền thông hoặc phát minh trong bài",
+      "Nêu rõ cách bạn kiểm tra nguồn tin đáng tin cậy để tránh tin giả"
+    ],
+    "usefulPhrases": [
+      "Nowadays, most news is read ...",
+      "Online articles are updated ...",
+      "One of the most important inventions was ...",
+      "It was invented by ... in ...",
+      "Today, millions of devices are manufactured ...",
+      "Before I share a story, I always check whether the source is reliable."
+    ],
+    "sampleAnswer": "Nowadays, most of my daily news is read on my smartphone. Every morning, I check the main headlines on two reliable news apps because they are updated every few minutes with breaking news. I also enjoy watching short documentaries on a science channel at weekends. In my opinion, the World Wide Web is the greatest media invention of modern history. It was invented by Tim Berners-Lee in 1989, and soon after, the first websites were published for the public. Today, millions of articles and live interviews are broadcast online every day, and many free news sites are paid for by advertisements. However, fake news is shared very easily on social media. Before I believe a dramatic headline, I always check that the source is accurate and reliable."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The large title at the top of a newspaper story is called a ___.",
+      "options": ["source", "headline", "channel", "press"],
+      "answer": 1,
+      "explanation": "'headline' là tiêu đề in lớn ở đầu một bài báo."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Before an article goes online, every fact is checked by an ___.",
+      "options": ["audience", "advertisement", "editor", "invention"],
+      "answer": 2,
+      "explanation": "'editor' là biên tập viên — người kiểm tra và chỉnh sửa bài báo trước khi đăng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You shouldn't believe everything on social media because ___ spreads very fast.",
+      "options": ["fake news", "live broadcast", "printing press", "documentary"],
+      "answer": 0,
+      "explanation": "'fake news' nghĩa là tin giả, thường lan truyền nhanh trên mạng xã hội."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Last night I watched an interesting ___ about how wild elephants live in Africa.",
+      "options": ["headline", "advertisement", "journalist", "documentary"],
+      "answer": 3,
+      "explanation": "'documentary' là phim tài liệu về các chủ đề có thật."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Always use ___ news websites so you know the information is true.",
+      "options": ["live", "reliable", "breaking", "printed"],
+      "answer": 1,
+      "explanation": "'reliable' nghĩa là đáng tin cậy."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Thousands of cars and electronic devices are ___ in this factory every month.",
+      "options": ["subscribed", "interviewed", "manufactured", "broadcast"],
+      "answer": 2,
+      "explanation": "'manufactured' (quá khứ phân từ của 'manufacture') nghĩa là được sản xuất hàng loạt trong nhà máy."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The football final was ___ live on national television at 8 p.m.",
+      "answer": "broadcast",
+      "accept": ["broadcast", "shown"],
+      "hint": "Động từ: phát sóng (V3 giống V1)",
+      "explanation": "'broadcast' là phát sóng; dạng quá khứ phân từ của 'broadcast' vẫn là 'broadcast'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The news website is ___ every five minutes with the latest scores.",
+      "answer": "updated",
+      "accept": ["updated"],
+      "hint": "Dạng V3 của động từ 'cập nhật' (update)",
+      "explanation": "'is updated' nghĩa là được cập nhật."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "You can ___ to our weekly newsletter to receive top stories by email.",
+      "answer": "subscribe",
+      "accept": ["subscribe"],
+      "hint": "Động từ: đăng ký theo dõi / đặt mua định kỳ",
+      "explanation": "'subscribe to' nghĩa là đăng ký theo dõi hoặc đặt mua định kỳ."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Good journalists always check the original ___ to make sure their report is accurate.",
+      "answer": "source",
+      "accept": ["source", "sources"],
+      "hint": "Danh từ: nguồn tin",
+      "explanation": "'source' nghĩa là nguồn tin."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Thousands of newspapers ___ every morning before six o'clock.",
+      "options": ["print", "are printed", "is printed", "were print"],
+      "answer": 1,
+      "explanation": "Chủ ngữ số nhiều 'Thousands of newspapers' ở thì Hiện tại đơn bị động → 'are printed'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The telephone ___ by Alexander Graham Bell in 1876.",
+      "options": ["invented", "is invented", "was invented", "were invented"],
+      "answer": 2,
+      "explanation": "Sự kiện lịch sử năm 1876 với chủ ngữ số ít 'The telephone' → bị động Quá khứ đơn 'was invented'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "This news app ___ for older phones, so it runs very slowly on mine.",
+      "options": ["wasn't designed", "didn't designed", "isn't design", "weren't designed"],
+      "answer": 0,
+      "explanation": "Phủ định bị động Quá khứ đơn với chủ ngữ số ít 'This news app': 'wasn't designed'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "How many short videos ___ in this studio every week?",
+      "options": ["are produce", "do produce", "is produced", "are produced"],
+      "answer": 3,
+      "explanation": "Câu hỏi bị động Hiện tại đơn với chủ ngữ số nhiều 'short videos': 'are produced'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The first regular newspapers ___ in Europe in the 1600s.",
+      "options": ["were published", "was published", "are published", "published"],
+      "answer": 0,
+      "explanation": "Chủ ngữ số nhiều 'newspapers' trong quá khứ ('in the 1600s') → 'were published'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "That famous documentary was directed ___ a Vietnamese filmmaker.",
+      "options": ["from", "with", "by", "of"],
+      "answer": 2,
+      "explanation": "Trong câu bị động, ta dùng giới từ 'by' trước tác nhân thực hiện hành động."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Which sentence is grammatically CORRECT?",
+      "options": [
+        "These smartphones manufactured in Vietnam.",
+        "The article was wrote by a young journalist.",
+        "Online news is read by millions of people every day.",
+        "When did the printing press invented?"
+      ],
+      "answer": 2,
+      "explanation": "Câu C đúng cấu trúc 'is + V3 (read) + by'. Câu A thiếu 'are'; câu B sai V3 (phải là 'written'); câu D phải dùng 'was ... invented'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "English ___ (speak) in many international newsrooms around the world.",
+      "answer": "is spoken",
+      "accept": ["is spoken", "'s spoken"],
+      "hint": "Bị động Hiện tại đơn, chủ ngữ số ít (speak → spoken)",
+      "explanation": "Bị động Hiện tại đơn với 'English' (số ít) và V3 của 'speak' là 'spoken' → 'is spoken'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The printing press ___ (invent) by Johannes Gutenberg around 1440.",
+      "answer": "was invented",
+      "accept": ["was invented"],
+      "hint": "Bị động Quá khứ đơn, chủ ngữ số ít",
+      "explanation": "Sự kiện quá khứ (1440), chủ ngữ số ít → 'was invented'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "All news stories ___ (check) carefully by editors before publication.",
+      "answer": "are checked",
+      "accept": ["are checked"],
+      "hint": "Bị động Hiện tại đơn, chủ ngữ số nhiều",
+      "explanation": "Quy trình hằng ngày với chủ ngữ số nhiều 'All news stories' → 'are checked'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The live interviews ___ (record) at our city studio yesterday.",
+      "answer": "were recorded",
+      "accept": ["were recorded"],
+      "hint": "Bị động Quá khứ đơn, chủ ngữ số nhiều",
+      "explanation": "Có 'yesterday' và chủ ngữ số nhiều 'The live interviews' → 'were recorded'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Many free news websites ___ (pay) for by online advertisements.",
+      "answer": "are paid",
+      "accept": ["are paid"],
+      "hint": "Bị động Hiện tại đơn (pay → paid)",
+      "explanation": "V3 của 'pay' là 'paid', chủ ngữ số nhiều 'websites' → 'are paid'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Who invented the movable-type printing press around 1440?",
+      "options": [
+        "Alexander Graham Bell",
+        "Johannes Gutenberg",
+        "Tim Berners-Lee",
+        "An American radio reporter"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 1 nêu rõ: 'the movable-type printing press was invented by Johannes Gutenberg in Germany.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where was one of the first regular radio news programmes broadcast in 1920?",
+      "options": ["In Germany", "In Europe", "In the United States", "In Asia"],
+      "answer": 2,
+      "explanation": "Đoạn 2 viết: 'In 1920, one of the first regular radio news programmes was broadcast in the United States.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "According to the passage, what historic event in 1969 was seen by a global audience?",
+      "options": [
+        "The first printed newspaper",
+        "The invention of the smartphone",
+        "The Moon landing",
+        "The first online website"
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 2 nhắc đến: 'Famous moments, such as the 1969 Moon landing, were seen by a global audience at the exact same time.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How are many free online newspapers paid for?",
+      "options": [
+        "By selling paper books",
+        "By digital advertisements",
+        "By government radio channels",
+        "By printing presses"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 3 ghi: 'Many free online newspapers are paid for by digital advertisements.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why does fake news spread quickly online according to the final paragraph?",
+      "options": [
+        "Because editors do not use smartphones",
+        "Because anyone can publish an article or video in seconds",
+        "Because newspapers are too expensive",
+        "Because television broadcasts are too slow"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 4 nêu: 'Because anyone can publish an article or a video in seconds, untrue stories are shared quickly on social media.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Before the printing press was invented, news travelled very quickly around the world.",
+      "answer": false,
+      "explanation": "Sai. Đoạn 1 nói: 'For centuries, news travelled very slowly by letter or by word of mouth.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Some online news websites ask readers to pay a monthly subscription fee.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn 3 viết: 'while other websites ask readers to subscribe for a monthly fee.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "At trustworthy newsrooms, every source is checked carefully before a report reaches the public.",
+      "answer": true,
+      "explanation": "Đúng. Câu cuối bài đọc khẳng định: 'At trustworthy newsrooms, every source is checked carefully so that the final report is accurate before it reaches the public.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "About how many stories are published on Nam's website every day?",
+      "options": ["Around twenty", "Around fifty", "Around eighty", "Around a hundred"],
+      "answer": 2,
+      "explanation": "Nam trả lời Mai: 'Usually around eighty.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why was the paper version of Nam's newspaper stopped in 2018?",
+      "options": [
+        "Because the printing press broke down",
+        "Because most of the audience moved to smartphones and laptops",
+        "Because there were no more editors",
+        "Because street kiosks became too expensive"
+      ],
+      "answer": 1,
+      "explanation": "Nam giải thích: 'It was stopped in 2018 because most of our audience moved to smartphones and laptops.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What happens inside the glass room in the newsroom?",
+      "options": [
+        "Newspapers are printed there.",
+        "Online advertisements are designed there.",
+        "Live interviews and short documentaries are broadcast from there.",
+        "Readers come there to subscribe."
+      ],
+      "answer": 2,
+      "explanation": "Nam nói: 'That's our video studio. Live interviews and short documentaries are broadcast from that room.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Nam's newsroom still prints a paper newspaper every morning.",
+      "answer": false,
+      "explanation": "Sai. Nam nói 'Not anymore' và cho biết bản báo giấy đã dừng từ năm 2018."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Every article at Nam's newsroom is checked by two editors before it is published.",
+      "answer": true,
+      "explanation": "Đúng. Nam nói rõ: 'Every article is checked by two editors before it is published, and every source is verified.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Our first paper edition was printed in 1998.",
+      "explanation": "Luyện nghe câu bị động Quá khứ đơn 'was printed' và năm '1998'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Every article is checked by two editors before it is published.",
+      "explanation": "Chú ý hai mệnh đề bị động Hiện tại đơn 'is checked' và 'is published' cùng 'by two editors'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Live interviews and short documentaries are broadcast from that room.",
+      "explanation": "Luyện nghe từ vựng 'Live interviews', 'documentaries' và bị động 'are broadcast'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Trang web tin tức này được cập nhật mỗi giờ.",
+      "words": ["hour.", "news", "is", "This", "every", "updated", "website"],
+      "answer": "This news website is updated every hour.",
+      "explanation": "Cấu trúc bị động Hiện tại đơn: Chủ ngữ (This news website) + is + V3 (updated) + trạng từ thời gian."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Điện thoại được phát minh vào năm 1876.",
+      "words": ["in", "invented", "The", "1876.", "was", "telephone"],
+      "answer": "The telephone was invented in 1876.",
+      "explanation": "Cấu trúc bị động Quá khứ đơn: The telephone + was + invented + in 1876."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Hàng triệu điện thoại thông minh được sản xuất tại Việt Nam.",
+      "words": ["are", "smartphones", "Vietnam.", "Millions", "in", "manufactured", "of"],
+      "answer": "Millions of smartphones are manufactured in Vietnam.",
+      "explanation": "Bị động Hiện tại đơn với chủ ngữ số nhiều 'Millions of smartphones': 'are manufactured'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bài báo này được viết bởi một nhà báo nổi tiếng.",
+      "words": ["a", "written", "This", "famous", "by", "article", "journalist.", "was"],
+      "answer": "This article was written by a famous journalist.",
+      "explanation": "Bị động Quá khứ đơn có tác nhân cụ thể: 'was written by a famous journalist'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bản tin tối được phát sóng trực tiếp lúc 7 giờ.",
+      "answer": "The evening news is broadcast live at 7 o'clock.",
+      "accept": [
+        "The evening news is broadcast live at 7 o'clock.",
+        "The evening news is broadcast live at seven o'clock.",
+        "The evening news is broadcast live at 7 p.m.",
+        "The evening news is broadcast live at 7."
+      ],
+      "explanation": "'news' là danh từ không đếm được nên đi với 'is': 'is broadcast live'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Máy in được phát minh bởi Johannes Gutenberg.",
+      "answer": "The printing press was invented by Johannes Gutenberg.",
+      "accept": [
+        "The printing press was invented by Johannes Gutenberg.",
+        "The printing press was invented by Gutenberg."
+      ],
+      "explanation": "Bị động Quá khứ đơn với tác nhân: 'was invented by Johannes Gutenberg'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Những chiếc TV này không được sản xuất ở đây.",
+      "answer": "These TVs aren't made here.",
+      "accept": [
+        "These TVs aren't made here.",
+        "These TVs are not made here.",
+        "These TVs aren't manufactured here.",
+        "These TVs are not manufactured here.",
+        "These televisions aren't made here.",
+        "These televisions are not made here."
+      ],
+      "explanation": "Phủ định bị động Hiện tại đơn với chủ ngữ số nhiều: 'aren't made / aren't manufactured'."
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "id": 8,
+  "level": "A1",
+  "title": "My home and my town",
+  "titleVi": "Nhà & thị trấn của tôi",
+  "objectives": [
+    "Gọi tên các phòng, đồ nội thất trong nhà và địa điểm quen thuộc trong thị trấn",
+    "Sử dụng thành thạo There is / There are ở thể khẳng định, phủ định và nghi vấn",
+    "Mô tả vị trí đồ vật và địa điểm bằng giới từ chỉ nơi chốn (in, on, under, next to, between, opposite)",
+    "Hỏi và chỉ đường cơ bản trong thị trấn"
+  ],
+  "vocabulary": [
+    {
+      "word": "living room",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "pos": "noun",
+      "meaning": "phòng khách",
+      "example": "There is a big sofa in our living room.",
+      "exampleVi": "Có một chiếc ghế sô-pha lớn trong phòng khách của chúng tôi."
+    },
+    {
+      "word": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "pos": "noun",
+      "meaning": "phòng ngủ",
+      "example": "There are three bedrooms in my house.",
+      "exampleVi": "Có ba phòng ngủ trong nhà tôi."
+    },
+    {
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "noun",
+      "meaning": "nhà bếp",
+      "example": "My mother cooks dinner in the kitchen.",
+      "exampleVi": "Mẹ tôi nấu bữa tối trong nhà bếp."
+    },
+    {
+      "word": "bathroom",
+      "ipa": "/ˈbɑːθruːm/",
+      "pos": "noun",
+      "meaning": "phòng tắm",
+      "example": "The bathroom is next to my bedroom.",
+      "exampleVi": "Phòng tắm ở bên cạnh phòng ngủ của tôi."
+    },
+    {
+      "word": "garden",
+      "ipa": "/ˈɡɑːdn/",
+      "pos": "noun",
+      "meaning": "khu vườn",
+      "example": "There are many flowers in the garden.",
+      "exampleVi": "Có nhiều hoa trong khu vườn."
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "pos": "noun",
+      "meaning": "cái giường",
+      "example": "There is a small bed in my room.",
+      "exampleVi": "Có một chiếc giường nhỏ trong phòng tôi."
+    },
+    {
+      "word": "sofa",
+      "ipa": "/ˈsəʊfə/",
+      "pos": "noun",
+      "meaning": "ghế sô-pha",
+      "example": "My cat sleeps on the sofa every afternoon.",
+      "exampleVi": "Con mèo của tôi ngủ trên ghế sô-pha mỗi buổi chiều."
+    },
+    {
+      "word": "table",
+      "ipa": "/ˈteɪbl/",
+      "pos": "noun",
+      "meaning": "cái bàn",
+      "example": "There is a glass of water on the table.",
+      "exampleVi": "Có một ly nước trên bàn."
+    },
+    {
+      "word": "chair",
+      "ipa": "/tʃeə(r)/",
+      "pos": "noun",
+      "meaning": "cái ghế",
+      "example": "There are four chairs around the kitchen table.",
+      "exampleVi": "Có bốn chiếc ghế xung quanh bàn bếp."
+    },
+    {
+      "word": "lamp",
+      "ipa": "/læmp/",
+      "pos": "noun",
+      "meaning": "cái đèn",
+      "example": "There is a white lamp next to the bed.",
+      "exampleVi": "Có một chiếc đèn màu trắng bên cạnh giường."
+    },
+    {
+      "word": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "pos": "noun",
+      "meaning": "cửa sổ",
+      "example": "My desk is under the window.",
+      "exampleVi": "Bàn học của tôi ở dưới cửa sổ."
+    },
+    {
+      "word": "street",
+      "ipa": "/striːt/",
+      "pos": "noun",
+      "meaning": "con đường, phố",
+      "example": "Our house is on a quiet street.",
+      "exampleVi": "Nhà chúng tôi nằm trên một con phố yên tĩnh."
+    },
+    {
+      "word": "park",
+      "ipa": "/pɑːk/",
+      "pos": "noun",
+      "meaning": "công viên",
+      "example": "There is a green park near my house.",
+      "exampleVi": "Có một công viên xanh gần nhà tôi."
+    },
+    {
+      "word": "supermarket",
+      "ipa": "/ˈsuːpəmɑːkɪt/",
+      "pos": "noun",
+      "meaning": "siêu thị",
+      "example": "We buy food at the supermarket opposite our street.",
+      "exampleVi": "Chúng tôi mua đồ ăn ở siêu thị đối diện phố mình."
+    },
+    {
+      "word": "bank",
+      "ipa": "/bæŋk/",
+      "pos": "noun",
+      "meaning": "ngân hàng",
+      "example": "Is there a bank near here?",
+      "exampleVi": "Có ngân hàng nào gần đây không?"
+    },
+    {
+      "word": "hospital",
+      "ipa": "/ˈhɒspɪtl/",
+      "pos": "noun",
+      "meaning": "bệnh viện",
+      "example": "My aunt works at the big hospital in town.",
+      "exampleVi": "Cô tôi làm việc ở bệnh viện lớn trong thị trấn."
+    },
+    {
+      "word": "post office",
+      "ipa": "/ˈpəʊst ɒfɪs/",
+      "pos": "noun",
+      "meaning": "bưu điện",
+      "example": "The post office is between the bank and the café.",
+      "exampleVi": "Bưu điện nằm giữa ngân hàng và quán cà phê."
+    },
+    {
+      "word": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "pos": "noun",
+      "meaning": "nhà ga, trạm xe",
+      "example": "There isn't a train station in my small town.",
+      "exampleVi": "Không có nhà ga tàu hỏa ở thị trấn nhỏ của tôi."
+    },
+    {
+      "word": "library",
+      "ipa": "/ˈlaɪbrəri/",
+      "pos": "noun",
+      "meaning": "thư viện",
+      "example": "I read books at the public library on Saturdays.",
+      "exampleVi": "Tôi đọc sách ở thư viện công cộng vào các ngày thứ Bảy."
+    },
+    {
+      "word": "opposite",
+      "ipa": "/ˈɒpəzɪt/",
+      "pos": "preposition",
+      "meaning": "đối diện",
+      "example": "The supermarket is opposite the park.",
+      "exampleVi": "Siêu thị ở đối diện công viên."
+    },
+    {
+      "word": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pos": "preposition",
+      "meaning": "ở giữa (hai vật/nơi)",
+      "example": "My desk is between the bed and the window.",
+      "exampleVi": "Bàn học của tôi ở giữa giường và cửa sổ."
+    },
+    {
+      "word": "next to",
+      "ipa": "/ˈnekst tuː/",
+      "pos": "preposition",
+      "meaning": "bên cạnh",
+      "example": "The lamp is next to the sofa.",
+      "exampleVi": "Cái đèn ở bên cạnh ghế sô-pha."
+    },
+    {
+      "word": "turn left",
+      "ipa": "/tɜːn left/",
+      "pos": "phrase",
+      "meaning": "rẽ trái",
+      "example": "Turn left at the bank.",
+      "exampleVi": "Hãy rẽ trái ở chỗ ngân hàng."
+    },
+    {
+      "word": "turn right",
+      "ipa": "/tɜːn raɪt/",
+      "pos": "phrase",
+      "meaning": "rẽ phải",
+      "example": "Turn right at the post office and you see the park.",
+      "exampleVi": "Rẽ phải ở bưu điện và bạn sẽ thấy công viên."
+    },
+    {
+      "word": "go straight",
+      "ipa": "/ɡəʊ streɪt/",
+      "pos": "phrase",
+      "meaning": "đi thẳng",
+      "example": "Go straight along this street for two minutes.",
+      "exampleVi": "Đi thẳng theo con đường này khoảng hai phút."
+    }
+  ],
+  "grammar": {
+    "title": "There is / There are & Giới từ chỉ vị trí (Prepositions of place)",
+    "intro": "Khi muốn nói 'có cái gì đó ở đâu' (như có một công viên gần nhà, có hai chiếc ghế trong phòng), tiếng Anh dùng cấu trúc There is / There are chứ không dùng have. Kết hợp với các giới từ chỉ vị trí, bạn có thể miêu tả căn nhà và thị trấn của mình rất rõ ràng.",
+    "sections": [
+      {
+        "heading": "1. Cấu trúc There is / There are (Khẳng định, phủ định, câu hỏi)",
+        "explanation": "Dùng There is với danh từ đếm được số ít (a/an) hoặc danh từ không đếm được. Dùng There are với danh từ đếm được số nhiều. Trong câu phủ định và câu hỏi với danh từ số nhiều, ta thường dùng any.",
+        "table": [
+          ["Thể", "Số ít / Không đếm được", "Số nhiều"],
+          ["Khẳng định (+)", "There is (There's) a park.", "There are two bedrooms."],
+          ["Phủ định (-)", "There isn't a station.", "There aren't any banks."],
+          ["Câu hỏi (?)", "Is there a hospital near here?", "Are there any chairs in the kitchen?"],
+          ["Trả lời ngắn", "Yes, there is. / No, there isn't.", "Yes, there are. / No, there aren't."]
+        ],
+        "examples": [
+          { "en": "There is a big table in the kitchen.", "vi": "Có một cái bàn lớn trong nhà bếp." },
+          { "en": "There are some books on the desk.", "vi": "Có vài quyển sách trên bàn học." },
+          { "en": "There isn't a garden behind my flat.", "vi": "Không có khu vườn nào sau căn hộ của tôi." },
+          { "en": "Are there any supermarkets on your street?", "vi": "Có siêu thị nào trên phố bạn không?" }
+        ]
+      },
+      {
+        "heading": "2. Giới từ chỉ vị trí (in, on, under, next to, between, opposite)",
+        "explanation": "Giới từ chỉ vị trí đứng trước danh từ chỉ địa điểm hoặc đồ vật để nói rõ một thứ nằm ở đâu so với thứ khác.",
+        "table": [
+          ["Giới từ", "Nghĩa tiếng Việt", "Ví dụ"],
+          ["in", "ở trong", "The milk is in the kitchen."],
+          ["on", "ở trên (tiếp xúc bề mặt)", "The lamp is on the table."],
+          ["under", "ở dưới", "My shoes are under the bed."],
+          ["next to", "ở bên cạnh", "The park is next to the supermarket."],
+          ["between ... and ...", "ở giữa (hai vật/nơi)", "The post office is between the bank and the café."],
+          ["opposite", "ở đối diện", "The library is opposite the school."]
+        ],
+        "examples": [
+          { "en": "There is a cat under the chair.", "vi": "Có một con mèo ở dưới ghế." },
+          { "en": "The bank is opposite the post office.", "vi": "Ngân hàng ở đối diện bưu điện." },
+          { "en": "My bedroom is between the bathroom and the living room.", "vi": "Phòng ngủ của tôi nằm giữa phòng tắm và phòng khách." }
+        ]
+      },
+      {
+        "heading": "3. Hỏi và chỉ đường cơ bản",
+        "explanation": "Để hỏi đường lịch sự, bắt đầu bằng 'Excuse me' và dùng 'Where is...?' hoặc 'Is there a ... near here?'. Khi chỉ đường, ta dùng câu mệnh lệnh đơn giản (động từ nguyên mẫu ở đầu câu) như Go straight, Turn left, Turn right.",
+        "table": [
+          ["Mục đích", "Mẫu câu thường dùng", "Nghĩa"],
+          ["Hỏi vị trí", "Excuse me, where is the station?", "Xin lỗi, nhà ga ở đâu ạ?"],
+          ["Hỏi có nơi nào gần không", "Is there a bank near here?", "Có ngân hàng nào gần đây không?"],
+          ["Chỉ hướng đi", "Go straight. / Turn left. / Turn right.", "Đi thẳng. / Rẽ trái. / Rẽ phải."],
+          ["Nói vị trí cuối cùng", "It's on your left / right, opposite the park.", "Nó ở bên trái / phải bạn, đối diện công viên."]
+        ],
+        "examples": [
+          { "en": "Excuse me, is there a post office near here?", "vi": "Xin lỗi, có bưu điện nào gần đây không?" },
+          { "en": "Go straight and turn left at the supermarket.", "vi": "Đi thẳng và rẽ trái ở chỗ siêu thị." },
+          { "en": "The hospital is on your right, next to the library.", "vi": "Bệnh viện ở bên phải bạn, bên cạnh thư viện." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt rất hay dịch 'ở nhà tôi có 3 phòng' thành 'In my house have 3 rooms' — điều này sai ngữ pháp! Hãy dùng ✅ There are three rooms in my house.",
+      "Nhớ chia đúng số ít/số nhiều: ❌ There is two chairs → ✅ There are two chairs.",
+      "Giới từ between luôn đi kèm với hai đối tượng nối bằng and: ❌ between the bank → ✅ between the bank and the café.",
+      "Không dùng dạng rút gọn 'There're' trong văn viết chuẩn; hãy viết đầy đủ 'There are'. Còn 'There is' có thể rút gọn thành 'There's'."
+    ]
+  },
+  "reading": {
+    "title": "Linh's House and Neighbourhood",
+    "text": "Linh lives in a small, quiet house in Hue with her parents. Her house has two bedrooms, a living room, a kitchen, and a bathroom. There is also a small garden behind the house. In the living room, there is a brown sofa, a low table, and two chairs. There is a bright lamp next to the sofa. Linh's bedroom is small but nice. There is a bed under the window and a desk between the bed and the door.\n\nLinh loves her neighbourhood because everything is near her street. There is a big supermarket opposite her house, and there is a green park next to the supermarket. Every morning, her parents walk in the park. On the main street, there is a bank, a post office, and a public library. There isn't a train station near her house, and there aren't any big shopping centres, but there is a hospital ten minutes away. It is a very friendly town.",
+    "translation": "Linh sống trong một ngôi nhà nhỏ yên tĩnh ở Huế cùng bố mẹ. Nhà cô ấy có hai phòng ngủ, một phòng khách, một nhà bếp và một phòng tắm. Cũng có một khu vườn nhỏ phía sau nhà. Trong phòng khách có một chiếc ghế sô-pha màu nâu, một cái bàn thấp và hai chiếc ghế. Có một chiếc đèn sáng bên cạnh ghế sô-pha. Phòng ngủ của Linh nhỏ nhưng đẹp. Có một chiếc giường dưới cửa sổ và một chiếc bàn học nằm giữa giường và cửa ra vào.\n\nLinh rất yêu khu phố của mình vì mọi thứ đều ở gần con đường nhà cô. Có một siêu thị lớn đối diện nhà cô ấy, và có một công viên xanh bên cạnh siêu thị. Mỗi sáng, bố mẹ cô ấy đi bộ trong công viên. Trên con đường chính có một ngân hàng, một bưu điện và một thư viện công cộng. Không có nhà ga tàu hỏa nào gần nhà cô ấy và cũng không có trung tâm mua sắm lớn nào, nhưng có một bệnh viện cách đó mười phút. Đó là một thị trấn rất thân thiện."
+  },
+  "listening": {
+    "title": "Asking for Directions",
+    "context": "Một du khách tên Mark đang hỏi đường đến bưu điện và thư viện từ một người dân địa phương tên Mai.",
+    "lines": [
+      { "speaker": "Mark", "gender": "male", "text": "Excuse me. Is there a post office near here?" },
+      { "speaker": "Mai", "gender": "female", "text": "Yes, there is! It's on Tran Phu Street." },
+      { "speaker": "Mark", "gender": "male", "text": "How do I get there?" },
+      { "speaker": "Mai", "gender": "female", "text": "Go straight along this street for two minutes. Then turn left at the supermarket." },
+      { "speaker": "Mark", "gender": "male", "text": "Turn left at the supermarket. Okay." },
+      { "speaker": "Mai", "gender": "female", "text": "Yes. The post office is on your right, opposite the park." },
+      { "speaker": "Mark", "gender": "male", "text": "Is it next to the bank?" },
+      { "speaker": "Mai", "gender": "female", "text": "That's right! It's between the bank and a small café." },
+      { "speaker": "Mark", "gender": "male", "text": "Thank you very much. Oh, and is there a library in this town?" },
+      { "speaker": "Mai", "gender": "female", "text": "Yes, there is a nice library near the hospital." },
+      { "speaker": "Mark", "gender": "male", "text": "Is it far from here?" },
+      { "speaker": "Mai", "gender": "female", "text": "No, it isn't. From the post office, turn right and go straight. The library is next to the hospital." },
+      { "speaker": "Mark", "gender": "male", "text": "Great! Thank you for your help." },
+      { "speaker": "Mai", "gender": "female", "text": "You're welcome. Have a nice day!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph describing your home (rooms and furniture) and the places near your house.",
+    "promptVi": "Viết một đoạn văn ngắn mô tả ngôi nhà của bạn (các phòng, đồ nội thất) và những địa điểm gần nhà bạn.",
+    "minWords": 45,
+    "checklist": [
+      "Kể tên các phòng trong nhà bạn bằng There is / There are",
+      "Mô tả ít nhất 2 đồ nội thất cùng vị trí (in, on, under, next to, between)",
+      "Nêu ít nhất 2 địa điểm gần nhà bạn (park, supermarket, bank, library...)",
+      "Sử dụng ít nhất một câu phủ định với There isn't hoặc There aren't"
+    ],
+    "usefulPhrases": [
+      "I live in a small house / flat in ...",
+      "There is a ... and there are ...",
+      "In my bedroom, there is a ... next to ...",
+      "Near my house, there is a ...",
+      "The ... is opposite / between ...",
+      "There isn't a ... / There aren't any ..."
+    ],
+    "sampleAnswer": "I live in a small flat in Ho Chi Minh City with my family. There are two bedrooms, a living room, a kitchen, and a bathroom. In the living room, there is a grey sofa and a lamp next to it. My bed is under the window in my bedroom. Near my building, there is a supermarket and a nice park opposite the street. There isn't a library on my street, but there is a bank between the café and the post office."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You cook food in this room. What is it?",
+      "options": ["bedroom", "kitchen", "bathroom", "garden"],
+      "answer": 1,
+      "explanation": "Kitchen là nhà bếp, nơi dùng để nấu ăn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You borrow or read books at this place in town.",
+      "options": ["bank", "hospital", "library", "station"],
+      "answer": 2,
+      "explanation": "Library là thư viện, nơi đọc và mượn sách."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Doctors and nurses work in a ___.",
+      "options": ["supermarket", "post office", "park", "hospital"],
+      "answer": 3,
+      "explanation": "Hospital là bệnh viện, nơi bác sĩ và y tá làm việc."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You sit on this comfortable seat in the living room to watch TV.",
+      "options": ["sofa", "lamp", "window", "bed"],
+      "answer": 0,
+      "explanation": "Sofa là ghế sô-pha thường đặt trong phòng khách."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You send letters and parcels at the ___.",
+      "options": ["bank", "post office", "library", "station"],
+      "answer": 1,
+      "explanation": "Post office là bưu điện, nơi gửi thư và bưu kiện."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "People walk, relax, and see trees and flowers in a ___.",
+      "options": ["supermarket", "bank", "park", "bathroom"],
+      "answer": 2,
+      "explanation": "Park là công viên, nơi mọi người đi dạo và ngắm cây cối, hoa lá."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My family sleeps in three ___ upstairs.",
+      "answer": "bedrooms",
+      "accept": ["bedrooms"],
+      "hint": "Phòng ngủ (số nhiều)",
+      "explanation": "Bedrooms là các phòng ngủ (số nhiều của bedroom)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "It is dark in here. Please turn on the ___.",
+      "answer": "lamp",
+      "accept": ["lamp"],
+      "hint": "Cái đèn (4 chữ cái, bắt đầu bằng l)",
+      "explanation": "Lamp là cái đèn, dùng khi trời tối."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We buy fruit, vegetables, and milk at the ___.",
+      "answer": "supermarket",
+      "accept": ["supermarket"],
+      "hint": "Siêu thị",
+      "explanation": "Supermarket là siêu thị, nơi mua trái cây, rau củ và sữa."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Go ___ along this street, then turn left.",
+      "answer": "straight",
+      "accept": ["straight"],
+      "hint": "Đi thẳng (go ___)",
+      "explanation": "Cụm từ 'go straight' có nghĩa là đi thẳng."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ a big sofa in the living room.",
+      "options": ["There are", "There is", "They are", "It have"],
+      "answer": 1,
+      "explanation": "'A big sofa' là danh từ số ít nên dùng 'There is'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ four chairs around the table.",
+      "options": ["There is", "Is there", "There are", "There isn't"],
+      "answer": 2,
+      "explanation": "'Four chairs' là danh từ số nhiều nên dùng 'There are'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "There ___ any banks on my street.",
+      "options": ["isn't", "is", "are", "aren't"],
+      "answer": 3,
+      "explanation": "Câu phủ định với 'any' và danh từ số nhiều 'banks' dùng 'aren't'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ a post office near here?",
+      "options": ["Is there", "Are there", "There is", "Do there"],
+      "answer": 0,
+      "explanation": "Câu hỏi với danh từ số ít 'a post office' dùng 'Is there...?'"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The post office is ___ the bank and the café.",
+      "options": ["opposite", "between", "under", "on"],
+      "answer": 1,
+      "explanation": "Cấu trúc 'between A and B' có nghĩa là ở giữa A và B."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My cat sleeps ___ the table.",
+      "options": ["between", "next", "under", "opposite to"],
+      "answer": 2,
+      "explanation": "'Under the table' có nghĩa là ở dưới gầm bàn."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "A: Are there any parks in your town? — B: Yes, ___.",
+      "options": ["there is", "they are", "there aren't", "there are"],
+      "answer": 3,
+      "explanation": "Câu hỏi bắt đầu bằng 'Are there...?' thì trả lời khẳng định là 'Yes, there are.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The lamp is ___ the bed.",
+      "options": ["next to", "between", "next", "in front"],
+      "answer": 0,
+      "explanation": "'Next to' (bên cạnh) là cụm giới từ đúng; 'next' và 'in front' thiếu giới từ đi kèm."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "There ___ (not / be) a train station in my town.",
+      "answer": "isn't",
+      "accept": ["isn't", "is not"],
+      "hint": "Phủ định của There is",
+      "explanation": "'A train station' là số ít nên dạng phủ định là 'There isn't' hoặc 'There is not'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ there any windows in the bathroom?",
+      "answer": "Are",
+      "accept": ["Are", "are"],
+      "hint": "windows là số nhiều",
+      "explanation": "'Windows' là danh từ số nhiều nên câu hỏi dùng 'Are there...?'"
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "There is a glass of water ___ the table.",
+      "answer": "on",
+      "accept": ["on"],
+      "hint": "ở trên mặt bàn",
+      "explanation": "Dùng giới từ 'on' để chỉ vị trí trên bề mặt cái bàn."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The supermarket is ___ my house, on the other side of the street.",
+      "answer": "opposite",
+      "accept": ["opposite"],
+      "hint": "đối diện (8 chữ cái)",
+      "explanation": "Opposite nghĩa là đối diện (ở phía bên kia đường)."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How many bedrooms are there in Linh's house?",
+      "options": ["One", "Two", "Three", "Four"],
+      "answer": 1,
+      "explanation": "Bài đọc viết: 'Her house has two bedrooms, a living room, a kitchen, and a bathroom.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where is the bright lamp?",
+      "options": ["Under the window", "In the kitchen", "Next to the sofa", "Between the bed and the door"],
+      "answer": 2,
+      "explanation": "Bài đọc viết: 'There is a bright lamp next to the sofa.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where is the desk in Linh's bedroom?",
+      "options": ["Next to the sofa", "Opposite the window", "Under the bed", "Between the bed and the door"],
+      "answer": 3,
+      "explanation": "Bài đọc viết: 'There is a bed under the window and a desk between the bed and the door.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is opposite Linh's house?",
+      "options": ["A big supermarket", "A train station", "A hospital", "A public library"],
+      "answer": 0,
+      "explanation": "Bài đọc nêu rõ: 'There is a big supermarket opposite her house'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Which place is NOT near Linh's house?",
+      "options": ["A green park", "A train station", "A post office", "A bank"],
+      "answer": 1,
+      "explanation": "Bài đọc viết: 'There isn't a train station near her house'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "There is a small garden behind Linh's house.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc viết: 'There is also a small garden behind the house.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Linh's parents walk in the park every evening.",
+      "answer": false,
+      "explanation": "Sai. Bố mẹ Linh đi bộ trong công viên vào mỗi buổi sáng ('Every morning, her parents walk in the park')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "There is a hospital ten minutes away from Linh's house.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc viết: 'there is a hospital ten minutes away.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What street is the post office on?",
+      "options": ["Le Loi Street", "Nguyen Hue Street", "Tran Phu Street", "Hai Ba Trung Street"],
+      "answer": 2,
+      "explanation": "Mai nói: 'It's on Tran Phu Street.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Where does Mark turn left?",
+      "options": ["At the hospital", "At the library", "At the bank", "At the supermarket"],
+      "answer": 3,
+      "explanation": "Mai chỉ đường: 'Go straight along this street for two minutes. Then turn left at the supermarket.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is opposite the post office?",
+      "options": ["The park", "The hospital", "The supermarket", "The library"],
+      "answer": 0,
+      "explanation": "Mai nói: 'The post office is on your right, opposite the park.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "The post office is between the bank and a small café.",
+      "answer": true,
+      "explanation": "Đúng. Mai xác nhận: 'That's right! It's between the bank and a small café.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "The library is very far from where Mark and Mai are.",
+      "answer": false,
+      "explanation": "Sai. Khi Mark hỏi 'Is it far from here?', Mai trả lời 'No, it isn't.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Excuse me. Is there a post office near here?",
+      "explanation": "Câu hỏi đường lịch sự với Excuse me và Is there...?"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Then turn left at the supermarket.",
+      "explanation": "Câu chỉ đường dùng cụm từ turn left."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "The library is next to the hospital.",
+      "explanation": "Câu mô tả vị trí dùng giới từ next to."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Có hai phòng ngủ trong nhà tôi.",
+      "words": ["in", "are", "bedrooms", "house.", "There", "my", "two"],
+      "answer": "There are two bedrooms in my house.",
+      "explanation": "Cấu trúc There are + danh từ số nhiều + nơi chốn."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Siêu thị ở đối diện công viên.",
+      "words": ["is", "park.", "opposite", "The", "the", "supermarket"],
+      "answer": "The supermarket is opposite the park.",
+      "explanation": "Chủ ngữ (The supermarket) + is + opposite + the park."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Có ngân hàng nào gần đây không?",
+      "words": ["a", "here?", "there", "Is", "near", "bank"],
+      "answer": "Is there a bank near here?",
+      "explanation": "Câu hỏi với danh từ số ít: Is there + a bank + near here?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Đi thẳng và rẽ phải ở bưu điện.",
+      "words": ["right", "the", "and", "Go", "turn", "at", "straight", "post", "office."],
+      "answer": "Go straight and turn right at the post office.",
+      "explanation": "Câu chỉ đường kết hợp Go straight và turn right at + địa điểm."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Có một cái đèn bên cạnh giường.",
+      "answer": "There is a lamp next to the bed.",
+      "accept": [
+        "There is a lamp next to the bed.",
+        "There's a lamp next to the bed."
+      ],
+      "explanation": "Dùng There is / There's + a lamp + next to the bed."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Không có khu vườn nào phía sau nhà tôi.",
+      "answer": "There isn't a garden behind my house.",
+      "accept": [
+        "There isn't a garden behind my house.",
+        "There is not a garden behind my house."
+      ],
+      "explanation": "Câu phủ định số ít dùng There isn't / There is not + a garden behind my house."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bưu điện nằm giữa ngân hàng và thư viện.",
+      "answer": "The post office is between the bank and the library.",
+      "accept": [
+        "The post office is between the bank and the library.",
+        "The post office's between the bank and the library."
+      ],
+      "explanation": "Dùng cấu trúc between A and B: between the bank and the library."
+    }
+  ]
+}

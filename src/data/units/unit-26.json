@@ -1,0 +1,749 @@
+{
+  "id": 26,
+  "level": "B1",
+  "title": "Stories and mysteries",
+  "titleVi": "Câu chuyện & bí ẩn",
+  "objectives": [
+    "Sử dụng từ vựng B1 về kể chuyện, điều bí ẩn, điều tra vụ án và từ nối trình tự sự kiện",
+    "Nắm vững công thức và cách dùng thì Quá khứ hoàn thành (Past Perfect: had + V3/ed)",
+    "Kết hợp linh hoạt ba thì kể chuyện: Quá khứ đơn, Quá khứ tiếp diễn và Quá khứ hoàn thành",
+    "Đọc hiểu truyện trinh thám ngắn và nghe hiểu câu chuyện kể về một sự việc kỳ lạ",
+    "Viết một câu chuyện ngắn (110–140 từ) có mở đầu, cao trào và kết thúc rõ ràng bằng các thì kể chuyện"
+  ],
+  "vocabulary": [
+    {
+      "word": "mystery",
+      "ipa": "/ˈmɪstri/",
+      "pos": "noun",
+      "meaning": "điều bí ẩn",
+      "example": "How the painting disappeared is still a complete mystery.",
+      "exampleVi": "Bức tranh đã biến mất như thế nào vẫn là một bí ẩn hoàn toàn."
+    },
+    {
+      "word": "mysterious",
+      "ipa": "/mɪˈstɪəriəs/",
+      "pos": "adjective",
+      "meaning": "bí ẩn, kỳ lạ",
+      "example": "We heard a mysterious noise coming from the attic.",
+      "exampleVi": "Chúng tôi nghe thấy một âm thanh kỳ lạ phát ra từ gác mái."
+    },
+    {
+      "word": "clue",
+      "ipa": "/kluː/",
+      "pos": "noun",
+      "meaning": "manh mối",
+      "example": "The detective found an important clue near the broken window.",
+      "exampleVi": "Vị thám tử đã tìm thấy một manh mối quan trọng gần cửa sổ bị vỡ."
+    },
+    {
+      "word": "detective",
+      "ipa": "/dɪˈtektɪv/",
+      "pos": "noun",
+      "meaning": "thám tử, cảnh sát điều tra",
+      "example": "Detective Hoa interviewed three people at the gallery.",
+      "exampleVi": "Cảnh sát điều tra Hoa đã thẩm vấn ba người tại phòng trưng bày."
+    },
+    {
+      "word": "crime",
+      "ipa": "/kraɪm/",
+      "pos": "noun",
+      "meaning": "tội phạm, vụ án",
+      "example": "The police arrived quickly at the scene of the crime.",
+      "exampleVi": "Cảnh sát đã nhanh chóng có mặt tại hiện trường vụ án."
+    },
+    {
+      "word": "thief",
+      "ipa": "/θiːf/",
+      "pos": "noun",
+      "meaning": "kẻ trộm",
+      "example": "The thief escaped before the security guard returned.",
+      "exampleVi": "Tên trộm đã tẩu thoát trước khi người bảo vệ quay lại."
+    },
+    {
+      "word": "steal",
+      "ipa": "/stiːl/",
+      "pos": "verb",
+      "meaning": "ăn trộm, đánh cắp",
+      "example": "Someone had stolen his bicycle from outside the station.",
+      "exampleVi": "Ai đó đã đánh cắp chiếc xe đạp của anh ấy bên ngoài nhà ga."
+    },
+    {
+      "word": "break into",
+      "ipa": "/ˌbreɪk ˈɪntuː/",
+      "pos": "phrasal verb",
+      "meaning": "đột nhập vào",
+      "example": "Two men tried to break into the jewellery shop at midnight.",
+      "exampleVi": "Hai người đàn ông đã cố đột nhập vào tiệm trang sức lúc nửa đêm."
+    },
+    {
+      "word": "witness",
+      "ipa": "/ˈwɪtnəs/",
+      "pos": "noun",
+      "meaning": "nhân chứng",
+      "example": "A witness saw a blue car leaving the street very fast.",
+      "exampleVi": "Một nhân chứng đã nhìn thấy một chiếc xe màu xanh rời khỏi con phố rất nhanh."
+    },
+    {
+      "word": "suspect",
+      "ipa": "/ˈsʌspekt/",
+      "pos": "noun",
+      "meaning": "nghi phạm",
+      "example": "The police questioned the main suspect for two hours.",
+      "exampleVi": "Cảnh sát đã thẩm vấn nghi phạm chính trong hai giờ."
+    },
+    {
+      "word": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pos": "noun",
+      "meaning": "bằng chứng",
+      "example": "There was not enough evidence to arrest the man.",
+      "exampleVi": "Không có đủ bằng chứng để bắt giữ người đàn ông đó."
+    },
+    {
+      "word": "investigate",
+      "ipa": "/ɪnˈvestɪɡeɪt/",
+      "pos": "verb",
+      "meaning": "điều tra",
+      "example": "Officers are investigating the disappearance of the rare book.",
+      "exampleVi": "Các sĩ quan đang điều tra vụ biến mất của cuốn sách quý."
+    },
+    {
+      "word": "solve",
+      "ipa": "/sɒlv/",
+      "pos": "verb",
+      "meaning": "giải quyết, phá án",
+      "example": "She eventually solved the mystery using a single photograph.",
+      "exampleVi": "Cuối cùng cô ấy đã phá giải bí ẩn nhờ một bức ảnh duy nhất."
+    },
+    {
+      "word": "disappear",
+      "ipa": "/ˌdɪsəˈpɪə/",
+      "pos": "verb",
+      "meaning": "biến mất",
+      "example": "The dark figure disappeared into the fog within seconds.",
+      "exampleVi": "Bóng người mặc đồ tối đã biến mất vào màn sương trong vài giây."
+    },
+    {
+      "word": "discover",
+      "ipa": "/dɪˈskʌvə/",
+      "pos": "verb",
+      "meaning": "phát hiện ra",
+      "example": "They discovered a hidden door behind the old bookshelf.",
+      "exampleVi": "Họ đã phát hiện ra một cánh cửa bí mật phía sau kệ sách cũ."
+    },
+    {
+      "word": "realise",
+      "ipa": "/ˈrɪəlaɪz/",
+      "pos": "verb",
+      "meaning": "nhận ra",
+      "example": "When I got home, I realised I had left my keys in the office.",
+      "exampleVi": "Khi về đến nhà, tôi nhận ra mình đã để quên chìa khóa ở văn phòng."
+    },
+    {
+      "word": "footprint",
+      "ipa": "/ˈfʊtprɪnt/",
+      "pos": "noun",
+      "meaning": "dấu chân",
+      "example": "We followed the muddy footprints across the wooden floor.",
+      "exampleVi": "Chúng tôi lần theo những dấu chân dính bùn ngang qua sàn gỗ."
+    },
+    {
+      "word": "shadow",
+      "ipa": "/ˈʃædəʊ/",
+      "pos": "noun",
+      "meaning": "cái bóng, bóng tối",
+      "example": "Suddenly, a tall shadow moved past the bedroom window.",
+      "exampleVi": "Đột nhiên, một cái bóng cao lớn lướt qua cửa sổ phòng ngủ."
+    },
+    {
+      "word": "scream",
+      "ipa": "/skriːm/",
+      "pos": "verb",
+      "meaning": "hét lên, la hét",
+      "example": "She screamed when the lights went out unexpectedly.",
+      "exampleVi": "Cô ấy hét lên khi đèn bất ngờ vụt tắt."
+    },
+    {
+      "word": "whisper",
+      "ipa": "/ˈwɪspə/",
+      "pos": "verb",
+      "meaning": "thì thầm",
+      "example": "He whispered quietly so nobody outside could hear us.",
+      "exampleVi": "Anh ấy thì thầm thật nhỏ để không ai bên ngoài có thể nghe thấy chúng tôi."
+    },
+    {
+      "word": "frightened",
+      "ipa": "/ˈfraɪtnd/",
+      "pos": "adjective",
+      "meaning": "sợ hãi, hoảng sợ",
+      "example": "The child felt frightened by the strange sounds in the dark.",
+      "exampleVi": "Đứa trẻ cảm thấy sợ hãi trước những âm thanh kỳ lạ trong bóng tối."
+    },
+    {
+      "word": "curious",
+      "ipa": "/ˈkjʊəriəs/",
+      "pos": "adjective",
+      "meaning": "tò mò",
+      "example": "I was curious about the locked box, so I walked closer.",
+      "exampleVi": "Tôi tò mò về chiếc hộp bị khóa nên đã bước lại gần hơn."
+    },
+    {
+      "word": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pos": "adverb",
+      "meaning": "đột nhiên, bất ngờ",
+      "example": "We were walking quietly when suddenly the door slammed shut.",
+      "exampleVi": "Chúng tôi đang bước đi lặng lẽ thì đột nhiên cánh cửa đóng sầm lại."
+    },
+    {
+      "word": "immediately",
+      "ipa": "/ɪˈmiːdiətli/",
+      "pos": "adverb",
+      "meaning": "ngay lập tức",
+      "example": "As soon as he saw the broken glass, he immediately called the police.",
+      "exampleVi": "Ngay khi thấy tấm kính vỡ, anh ấy đã gọi cảnh sát ngay lập tức."
+    },
+    {
+      "word": "meanwhile",
+      "ipa": "/ˈmiːnwaɪl/",
+      "pos": "adverb",
+      "meaning": "trong lúc đó",
+      "example": "Hoa checked the garden; meanwhile, her partner searched the hall.",
+      "exampleVi": "Hoa kiểm tra khu vườn; trong lúc đó, đồng đội của cô lục soát đại sảnh."
+    },
+    {
+      "word": "eventually",
+      "ipa": "/ɪˈventʃuəli/",
+      "pos": "adverb",
+      "meaning": "cuối cùng thì, rốt cuộc",
+      "example": "After hours of searching, they eventually found the missing ring.",
+      "exampleVi": "Sau nhiều giờ tìm kiếm, cuối cùng họ cũng tìm thấy chiếc nhẫn bị mất."
+    },
+    {
+      "word": "at first",
+      "ipa": "/æt ˈfɜːst/",
+      "pos": "phrase",
+      "meaning": "lúc đầu, ban đầu",
+      "example": "At first, everyone thought the noise was just the wind.",
+      "exampleVi": "Ban đầu, mọi người đều nghĩ tiếng động đó chỉ là tiếng gió."
+    },
+    {
+      "word": "in the end",
+      "ipa": "/ɪn ði ˈend/",
+      "pos": "phrase",
+      "meaning": "cuối cùng, sau cùng",
+      "example": "In the end, the mystery had a very simple explanation.",
+      "exampleVi": "Cuối cùng thì bí ẩn đó lại có một lời giải thích rất đơn giản."
+    }
+  ],
+  "grammar": {
+    "title": "Thì Quá khứ hoàn thành (Past Perfect) & Các thì kể chuyện (Narrative Tenses)",
+    "intro": "Khi kể lại một câu chuyện hoặc một sự việc bí ẩn trong quá khứ, bạn không chỉ dùng thì Quá khứ đơn. Kết hợp Quá khứ đơn, Quá khứ tiếp diễn và Quá khứ hoàn thành giúp người nghe hình dung rõ bối cảnh, chuỗi sự kiện chính và những gì đã xảy ra từ trước đó.",
+    "sections": [
+      {
+        "heading": "1. Thì Quá khứ hoàn thành (Past Perfect: had + V3/ed)",
+        "explanation": "Ta dùng thì Quá khứ hoàn thành để nói về một hành động đã xảy ra và hoàn thành TRƯỚC một hành động hoặc thời điểm khác trong quá khứ (còn gọi là 'quá khứ của quá khứ'). Thường đi với 'before', 'after', 'by the time', 'already', 'never ... before'.",
+        "table": [
+          ["Thể", "Công thức", "Ví dụ"],
+          ["Khẳng định (+)", "S + had ('d) + V3/ed", "The thief had already escaped."],
+          ["Phủ định (-)", "S + had not (hadn't) + V3/ed", "Nobody had heard any noise."],
+          ["Nghi vấn (?)", "Had + S + V3/ed?", "Had she ever seen the suspect before?"]
+        ],
+        "examples": [
+          { "en": "When we arrived at the gallery, the painting had disappeared.", "vi": "Khi chúng tôi đến phòng trưng bày, bức tranh đã biến mất rồi." },
+          { "en": "He realised he had forgotten to lock the back door.", "vi": "Anh ấy nhận ra mình đã quên khóa cửa sau." },
+          { "en": "By the time the police got there, the thief had run away.", "vi": "Vào lúc cảnh sát đến đó, tên trộm đã chạy trốn mất rồi." }
+        ]
+      },
+      {
+        "heading": "2. Kết hợp 3 thì kể chuyện (Narrative Tenses)",
+        "explanation": "Trong một câu chuyện quá khứ, mỗi thì đảm nhận một vai trò riêng: Quá khứ tiếp diễn tả bối cảnh hoặc hành động đang diễn ra, Quá khứ đơn kể các sự kiện chính nối tiếp nhau, và Quá khứ hoàn thành lùi lại giải thích điều gì đã xảy ra trước đó.",
+        "table": [
+          ["Thì", "Vai trò trong câu chuyện", "Ví dụ"],
+          ["Past Continuous (was/were + V-ing)", "Mô tả bối cảnh hoặc hành động đang diễn ra", "It was raining heavily and the guard was walking upstairs."],
+          ["Past Simple (V2/ed)", "Các hành động chính xảy ra liên tiếp hoặc hành động xen vào", "Suddenly, the detective saw muddy footprints and stopped."],
+          ["Past Perfect (had + V3/ed)", "Sự việc xảy ra trước thời điểm chính của câu chuyện", "Someone had climbed through the window twenty minutes earlier."]
+        ],
+        "examples": [
+          { "en": "The wind was blowing strongly when I heard a strange whisper.", "vi": "Gió đang thổi mạnh thì tôi nghe thấy một tiếng thì thầm kỳ lạ." },
+          { "en": "She opened the box, looked inside, and immediately screamed.", "vi": "Cô ấy mở hộp ra, nhìn vào trong và lập tức hét lên." },
+          { "en": "The street was wet because it had rained all afternoon.", "vi": "Con đường bị ướt vì trời đã mưa suốt cả buổi chiều." }
+        ]
+      },
+      {
+        "heading": "3. Dùng từ nối trình tự để câu chuyện mạch lạc",
+        "explanation": "Để câu chuyện tự nhiên và hấp dẫn hơn, ta kết hợp các thì kể chuyện với những trạng từ và cụm từ nối chỉ thời gian như 'at first', 'suddenly', 'meanwhile', 'immediately', 'eventually', 'in the end'.",
+        "examples": [
+          { "en": "At first, I thought I was alone in the house.", "vi": "Ban đầu, tôi nghĩ mình đang ở một mình trong nhà." },
+          { "en": "I was checking the kitchen; meanwhile, my brother was searching the garden.", "vi": "Tôi đang kiểm tra nhà bếp; trong lúc đó, anh trai tôi đang tìm ngoài vườn." },
+          { "en": "Eventually, we discovered what had caused the strange sound.", "vi": "Cuối cùng, chúng tôi đã phát hiện ra điều gì đã gây ra âm thanh kỳ lạ đó." }
+        ]
+      }
+    ],
+    "tips": [
+      "Không dùng Quá khứ hoàn thành khi chỉ kể một sự việc đơn lẻ ở quá khứ: ❌ Last night I had watched a mystery film. → ✅ Last night I watched a mystery film.",
+      "Hành động xảy ra TRƯỚC dùng 'had + V3/ed', hành động xảy ra SAU dùng Quá khứ đơn: ✅ After he had checked the clues, he called the witness.",
+      "Cẩn thận với dạng quá khứ phân từ (V3) của các động từ bất quy tắc hay gặp trong truyện trinh thám: steal → stolen, break → broken, leave → left, hide → hidden.",
+      "Phân biệt viết tắt 'd: 'She'd seen' = She had seen (theo sau là V3); 'She'd like' = She would like (theo sau là V nguyên mẫu)."
+    ]
+  },
+  "reading": {
+    "title": "The Missing Painting at the Old Gallery",
+    "text": "Last Friday evening, it was raining heavily when Detective Hoa arrived at the small town gallery. The night guard was waiting nervously by the entrance. Twenty minutes earlier, someone had broken into the main hall and stolen a valuable landscape painting.\n\nAt first, there seemed to be very few clues. Nobody had heard any strange noises, and the front door was still locked from the inside. Hoa walked slowly around the quiet room while her notebook was getting wet from her raincoat. Suddenly, she noticed a line of muddy footprints near a back window. The thief had climbed in from the garden while the guard was checking the upstairs offices.\n\nMeanwhile, another officer was interviewing a witness from the café across the street. The witness remembered seeing a tall man in a dark coat. The man had hurried out of the garden gate at half past eight and walked quickly towards the main road.\n\nHoa returned to the garden to look more closely. Behind a wooden bench, she discovered a small silver key in the wet grass. The thief had dropped it while running away. On the metal tag, Hoa saw the name of a local hotel and a room number: 204. She drove to the hotel immediately.\n\nBy the time Hoa reached the hotel lobby, the suspect had already packed his suitcase and was asking the receptionist for a taxi. Eventually, Hoa stopped him before he could leave. Inside his large bag, the police found the rolled-up painting. In the end, Detective Hoa solved the mystery in less than three hours, and the painting was safely returned to the gallery.",
+    "translation": "Tối thứ Sáu tuần trước, trời đang mưa rất to khi cảnh sát điều tra Hoa đến phòng trưng bày nhỏ của thị trấn. Người bảo vệ trực đêm đang chờ đợi đầy lo lắng bên lối vào. Hai mươi phút trước đó, ai đó đã đột nhập vào sảnh chính và đánh cắp một bức tranh phong cảnh quý giá.\n\nBan đầu, dường như có rất ít manh mối. Không ai nghe thấy bất kỳ tiếng động lạ nào, và cửa chính vẫn được khóa từ bên trong. Hoa bước chậm rãi quanh căn phòng yên tĩnh trong khi cuốn sổ tay của cô bị ướt vì chiếc áo mưa. Đột nhiên, cô nhận thấy một hàng dấu chân dính bùn gần cửa sổ phía sau. Tên trộm đã trèo vào từ khu vườn trong lúc người bảo vệ đang kiểm tra các văn phòng trên tầng.\n\nTrong lúc đó, một sĩ quan khác đang thẩm vấn một nhân chứng từ quán cà phê bên kia đường. Nhân chứng nhớ đã nhìn thấy một người đàn ông cao lớn mặc áo khoác tối màu. Người đàn ông đó đã vội vã bước ra khỏi cổng vườn lúc tám giờ rưỡi và đi nhanh về phía đường lớn.\n\nHoa quay lại khu vườn để quan sát kỹ hơn. Phía sau một chiếc ghế gỗ, cô phát hiện ra một chiếc chìa khóa nhỏ bằng bạc trên bãi cỏ ướt. Tên trộm đã làm rơi nó trong lúc bỏ chạy. Trên thẻ kim loại, Hoa thấy tên của một khách sạn địa phương và số phòng: 204. Cô lái xe đến khách sạn ngay lập tức.\n\nVào lúc Hoa đến sảnh khách sạn, nghi phạm đã đóng gói xong vali và đang nhờ lễ tân gọi taxi. Cuối cùng, Hoa đã chặn anh ta lại trước khi anh ta kịp rời đi. Bên trong chiếc túi lớn của anh ta, cảnh sát tìm thấy bức tranh được cuộn tròn. Sau cùng, cảnh sát điều tra Hoa đã phá giải bí ẩn chỉ trong chưa đầy ba giờ, và bức tranh đã được trả về phòng trưng bày an toàn."
+  },
+  "listening": {
+    "title": "A Strange Night in the Countryside",
+    "context": "Khoa kể cho bạn thân là Vy nghe về một sự việc kỳ lạ xảy ra tại nhà gỗ của chú anh ấy vào cuối tuần trước.",
+    "lines": [
+      { "speaker": "Vy", "gender": "female", "text": "Hey Khoa! How was your weekend at your uncle's countryside house?" },
+      { "speaker": "Khoa", "gender": "male", "text": "It was relaxing at first, Vy, until something really mysterious happened on Saturday night." },
+      { "speaker": "Vy", "gender": "female", "text": "Ooh, tell me! What happened?" },
+      { "speaker": "Khoa", "gender": "male", "text": "Well, my uncle had gone to visit a neighbour, so I was staying in the house alone. Around ten o'clock, I was reading in the living room when I suddenly heard a loud crash in the kitchen." },
+      { "speaker": "Vy", "gender": "female", "text": "Oh no! Were you frightened?" },
+      { "speaker": "Khoa", "gender": "male", "text": "Yes, a little! I stood up slowly and walked towards the kitchen. Then I saw a dark shadow move past the table." },
+      { "speaker": "Vy", "gender": "female", "text": "Did you think a thief had broken into the house?" },
+      { "speaker": "Khoa", "gender": "male", "text": "That's exactly what I thought! I switched on the light immediately, but nobody was there. The shadow had completely disappeared." },
+      { "speaker": "Vy", "gender": "female", "text": "That sounds creepy! Did you find any clues?" },
+      { "speaker": "Khoa", "gender": "male", "text": "Yes! A plate had fallen onto the floor, and there were tiny muddy footprints near the open window." },
+      { "speaker": "Vy", "gender": "female", "text": "Wait — tiny footprints? Not a person's footprints?" },
+      { "speaker": "Khoa", "gender": "male", "text": "Right! I became curious instead of scared. I looked under the kitchen table, and I discovered a big orange cat." },
+      { "speaker": "Vy", "gender": "female", "text": "Haha, a cat! Where had it come from?" },
+      { "speaker": "Khoa", "gender": "male", "text": "It belonged to my uncle's neighbour. I had left the kitchen window open after dinner, and the cat had climbed in to look for fish." },
+      { "speaker": "Vy", "gender": "female", "text": "So in the end, you solved the mystery all by yourself!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short mystery or strange story (110–140 words) about an unusual event that happened to you or someone you know. Use past simple, past continuous, and past perfect.",
+    "promptVi": "Viết một câu chuyện ngắn kỳ lạ hoặc bí ẩn (110–140 từ) về một sự việc khác thường đã xảy ra với bạn hoặc người bạn biết. Sử dụng quá khứ đơn, quá khứ tiếp diễn và quá khứ hoàn thành.",
+    "minWords": 110,
+    "checklist": [
+      "Mở đầu bằng bối cảnh rõ ràng sử dụng thì Quá khứ tiếp diễn (ví dụ: trời đang mưa, tôi đang đi bộ...)",
+      "Dùng thì Quá khứ hoàn thành (had + V3/ed) ít nhất 2 lần cho các sự việc xảy ra trước đó",
+      "Sử dụng ít nhất 4 từ vựng hoặc từ nối bài 26 (ví dụ: suddenly, mystery, clue, discover, realise, in the end)",
+      "Có kết thúc rõ ràng giải thích hoặc khép lại câu chuyện"
+    ],
+    "usefulPhrases": [
+      "Last weekend / One evening, it was raining when ...",
+      "At first, I thought ...",
+      "Suddenly, I heard / noticed ...",
+      "I realised that someone had ...",
+      "Meanwhile, ...",
+      "Eventually / In the end, we discovered that ..."
+    ],
+    "sampleAnswer": "One rainy evening last month, I was walking home from my English class when I noticed something strange outside my apartment door. At first, I felt a little frightened because the hallway light had gone out earlier. Suddenly, I heard a soft scratching sound near the stairs. I was curious, so I turned on my phone flashlight immediately. On the floor, I discovered a small cardboard box and a few muddy footprints. Someone had left the box right in front of my door and disappeared. I stepped closer and whispered, 'Hello?' Suddenly, a tiny white puppy pushed its head out of the box! Later, I realised that my downstairs neighbour had forgotten to close her balcony gate, and her new puppy had walked upstairs by itself. In the end, I carried the puppy back to her apartment, and we both laughed at the funny mystery."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The detective looked carefully at the floor to find a ___ about the thief.",
+      "options": ["witness", "clue", "shadow", "scream"],
+      "answer": 1,
+      "explanation": "'clue' nghĩa là manh mối giúp cảnh sát điều tra phá án."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A ___ saw the man running out of the bank at 3 p.m.",
+      "options": ["crime", "mystery", "witness", "footprint"],
+      "answer": 2,
+      "explanation": "'witness' là nhân chứng — người tận mắt nhìn thấy sự việc xảy ra."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Someone tried to ___ our neighbour's house while they were on holiday.",
+      "options": ["break into", "solve", "whisper", "disappear"],
+      "answer": 0,
+      "explanation": "'break into' là cụm động từ nghĩa là đột nhập vào (nhà, cửa hàng...)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "The police could not arrest the suspect because there was not enough ___.",
+      "options": ["shadow", "mystery", "detective", "evidence"],
+      "answer": 3,
+      "explanation": "'evidence' nghĩa là bằng chứng (danh từ không đếm được)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "When I opened my bag at the station, I ___ that my wallet was missing.",
+      "options": ["realised", "whispered", "investigated", "stole"],
+      "answer": 0,
+      "explanation": "'realised' (nhận ra) phù hợp nhất khi bất ngờ phát hiện ví bị mất."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I was checking the front door; ___, my sister was looking out of the back window.",
+      "options": ["suddenly", "meanwhile", "immediately", "at first"],
+      "answer": 1,
+      "explanation": "'meanwhile' (trong lúc đó) dùng để nối hai hành động xảy ra song song cùng một lúc."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The dark figure quickly ___ into the thick fog, and we never saw it again.",
+      "answer": "disappeared",
+      "accept": ["disappeared"],
+      "hint": "biến mất (quá khứ đơn)",
+      "explanation": "'disappear' (biến mất) chia ở quá khứ đơn là 'disappeared'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The police are going to ___ the strange disappearance of the museum key.",
+      "answer": "investigate",
+      "accept": ["investigate"],
+      "hint": "điều tra",
+      "explanation": "'investigate' nghĩa là điều tra một vụ việc hoặc vụ án."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "After three hours of searching, they ___ found the lost dog behind the park.",
+      "answer": "eventually",
+      "accept": ["eventually"],
+      "hint": "cuối cùng thì, rốt cuộc",
+      "explanation": "'eventually' nghĩa là cuối cùng thì (sau một khoảng thời gian dài)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "She felt very ___ when she heard strange footsteps in the dark hallway.",
+      "answer": "frightened",
+      "accept": ["frightened"],
+      "hint": "sợ hãi, hoảng sợ",
+      "explanation": "'frightened' là tính từ mô tả cảm giác sợ hãi, hoảng sợ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "When the police arrived at the shop, the thief ___ already escaped.",
+      "options": ["has", "was", "had", "did"],
+      "answer": 2,
+      "explanation": "Hành động trốn thoát xảy ra TRƯỚC khi cảnh sát đến nên dùng Quá khứ hoàn thành: 'had already escaped'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "It ___ heavily when Detective Hoa walked into the old gallery.",
+      "options": ["was raining", "had rained", "rained", "is raining"],
+      "answer": 0,
+      "explanation": "Dùng Quá khứ tiếp diễn ('was raining') để mô tả bối cảnh đang diễn ra khi hành động chính xen vào."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "He was very upset because someone ___ his new bicycle.",
+      "options": ["stole", "was stealing", "has stolen", "had stolen"],
+      "answer": 3,
+      "explanation": "Việc mất xe xảy ra trước lúc anh ấy buồn bã nên dùng Quá khứ hoàn thành: 'had stolen' (V3 của steal)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "By the time we reached the hotel, the suspect ___ the building.",
+      "options": ["leaves", "had left", "was leaving", "has left"],
+      "answer": 1,
+      "explanation": "Cấu trúc 'By the time + QKĐ, S + QKHT': 'had left' diễn tả việc đã xảy ra xong trước một mốc quá khứ."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I ___ a book in the living room when I suddenly heard a loud crash.",
+      "options": ["read", "had read", "was reading", "have read"],
+      "answer": 2,
+      "explanation": "Hành động đang diễn ra ('was reading') bị hành động khác bất ngờ xen vào ('heard')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She couldn't open the door because she ___ her key at work.",
+      "options": ["had forgotten", "forgets", "was forgetting", "has forgotten"],
+      "answer": 0,
+      "explanation": "Việc quên chìa khóa xảy ra trước lúc cô ấy không mở được cửa nên dùng Quá khứ hoàn thành: 'had forgotten'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ you ever seen that man before he entered the café?",
+      "options": ["Did", "Were", "Have", "Had"],
+      "answer": 3,
+      "explanation": "Câu hỏi thì Quá khứ hoàn thành về trải nghiệm trước một mốc quá khứ dùng 'Had + S + V3'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "When Minh got to the station, the train ___ (already / leave).",
+      "answer": "had already left",
+      "accept": ["had already left", "'d already left"],
+      "hint": "Quá khứ hoàn thành (leave → left)",
+      "explanation": "Tàu rời đi trước khi Minh đến ga nên dùng 'had already left'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Nobody ___ (hear) any noise before the guard noticed the empty wall.",
+      "answer": "had heard",
+      "accept": ["had heard"],
+      "hint": "Quá khứ hoàn thành (hear → heard)",
+      "explanation": "Sự việc xảy ra trước mốc 'noticed' trong quá khứ nên dùng 'had heard'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The thief broke into the hall while the guard ___ (check) the upstairs rooms.",
+      "answer": "was checking",
+      "accept": ["was checking"],
+      "hint": "Quá khứ tiếp diễn sau 'while'",
+      "explanation": "Hành động đang diễn ra song song ở quá khứ sau 'while' dùng Quá khứ tiếp diễn: 'was checking'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The detective looked at the window and realised someone ___ (break) the lock.",
+      "answer": "had broken",
+      "accept": ["had broken"],
+      "hint": "Quá khứ hoàn thành (break → broken)",
+      "explanation": "Việc phá khóa xảy ra trước khi thám tử nhận ra nên dùng 'had broken'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "They ___ (not / find) any evidence until Hoa spotted the silver key.",
+      "answer": "had not found",
+      "accept": ["had not found", "hadn't found"],
+      "hint": "Phủ định của Quá khứ hoàn thành",
+      "explanation": "Trước thời điểm Hoa thấy chiếc chìa khóa, họ vẫn chưa tìm được bằng chứng nào: 'had not found / hadn't found'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What had been stolen from the town gallery?",
+      "options": [
+        "A valuable landscape painting",
+        "A silver key from room 204",
+        "A wooden bench in the garden",
+        "The night guard's raincoat"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn 1 nêu rõ: 'someone had broken into the main hall and stolen a valuable landscape painting.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How did the thief get into the gallery?",
+      "options": [
+        "Through the unlocked front door",
+        "Through the upstairs offices",
+        "Through a back window from the garden",
+        "Through the café across the street"
+      ],
+      "answer": 2,
+      "explanation": "Đoạn 2 viết: 'The thief had climbed in from the garden while the guard was checking the upstairs offices.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What did the witness from the café remember seeing?",
+      "options": [
+        "A guard running towards the main road",
+        "A tall man in a dark coat hurrying out of the garden gate",
+        "Two officers searching the wooden bench",
+        "A man carrying a suitcase into the gallery"
+      ],
+      "answer": 1,
+      "explanation": "Đoạn 3 nêu: 'The witness remembered seeing a tall man in a dark coat. The man had hurried out of the garden gate at half past eight'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How did Detective Hoa know where to find the suspect?",
+      "options": [
+        "The guard recognised the suspect's face",
+        "A taxi driver called the police station",
+        "The suspect left his passport in the hall",
+        "She found a silver key with a hotel's name and room number on it"
+      ],
+      "answer": 3,
+      "explanation": "Đoạn 4 viết: 'she discovered a small silver key in the wet grass... On the metal tag, Hoa saw the name of a local hotel and a room number: 204.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What was the suspect doing when Hoa reached the hotel lobby?",
+      "options": [
+        "He was asking the receptionist for a taxi",
+        "He was sleeping in room 204",
+        "He was having dinner in the hotel café",
+        "He was talking to another witness"
+      ],
+      "answer": 0,
+      "explanation": "Đoạn cuối ghi: 'the suspect had already packed his suitcase and was asking the receptionist for a taxi.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The front door of the gallery had been broken by the thief.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: 'the front door was still locked from the inside.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The police discovered the rolled-up painting inside the suspect's bag.",
+      "answer": true,
+      "explanation": "Đúng. Đoạn cuối ghi: 'Inside his large bag, the police found the rolled-up painting.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "It took Detective Hoa more than a whole day to solve the mystery.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc ghi: 'Detective Hoa solved the mystery in less than three hours'."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What was Khoa doing when he heard a loud crash in the kitchen?",
+      "options": [
+        "He was cooking fish",
+        "He was visiting a neighbour",
+        "He was reading in the living room",
+        "He was sleeping upstairs"
+      ],
+      "answer": 2,
+      "explanation": "Khoa kể: 'Around ten o'clock, I was reading in the living room when I suddenly heard a loud crash in the kitchen.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What clues did Khoa see after he switched on the kitchen light?",
+      "options": [
+        "A broken door and a silver key",
+        "A fallen plate and tiny muddy footprints near the window",
+        "A dark coat on the kitchen table",
+        "An empty bag next to the fridge"
+      ],
+      "answer": 1,
+      "explanation": "Khoa nói: 'A plate had fallen onto the floor, and there were tiny muddy footprints near the open window.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Who had caused the strange noise in the kitchen?",
+      "options": [
+        "Khoa's uncle",
+        "A thief from the village",
+        "The neighbour's orange cat",
+        "A stray dog from the garden"
+      ],
+      "answer": 2,
+      "explanation": "Khoa phát hiện 'a big orange cat' và giải thích: 'It belonged to my uncle's neighbour.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Khoa's uncle was sleeping upstairs when the crash happened.",
+      "answer": false,
+      "explanation": "Sai. Khoa nói: 'my uncle had gone to visit a neighbour, so I was staying in the house alone.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Khoa had left the kitchen window open after dinner.",
+      "answer": true,
+      "explanation": "Đúng. Khoa thừa nhận: 'I had left the kitchen window open after dinner, and the cat had climbed in to look for fish.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "The shadow had completely disappeared.",
+      "explanation": "Lưu ý thì Quá khứ hoàn thành 'had completely disappeared'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I had left the kitchen window open after dinner.",
+      "explanation": "Chú ý động từ bất quy tắc 'left' (V3 của leave) trong thì Quá khứ hoàn thành."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "In the end, you solved the mystery all by yourself.",
+      "explanation": "Lưu ý cụm từ nối 'In the end' và cụm động từ 'solved the mystery'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Khi chúng tôi đến, tên trộm đã chạy trốn rồi.",
+      "words": ["already", "the", "we", "escaped.", "When", "had", "thief", "arrived,"],
+      "answer": "When we arrived, the thief had already escaped.",
+      "explanation": "Mệnh đề 'When we arrived,' (QKĐ) đi với 'the thief had already escaped.' (QKHT)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Trời đang mưa to khi thám tử phát hiện ra manh mối.",
+      "words": ["discovered", "heavily", "the", "was", "raining", "detective", "when", "It", "clue.", "the"],
+      "answer": "It was raining heavily when the detective discovered the clue.",
+      "explanation": "Bối cảnh 'It was raining heavily' (QKTD) + hành động xen vào 'when the detective discovered the clue.' (QKĐ)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh ấy nhận ra mình đã đánh mất chiếc chìa khóa.",
+      "words": ["lost", "realised", "had", "key.", "He", "he", "the"],
+      "answer": "He realised he had lost the key.",
+      "explanation": "Hành động mất chìa khóa xảy ra trước lúc nhận ra: 'He realised he had lost the key.'"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cuối cùng thì họ cũng phá giải được bí ẩn kỳ lạ đó.",
+      "words": ["eventually", "strange", "the", "They", "mystery.", "solved"],
+      "answer": "They eventually solved the strange mystery.",
+      "explanation": "Trạng từ 'eventually' đứng trước động từ chính 'solved': 'They eventually solved the strange mystery.'"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Ai đó đã đột nhập vào phòng trưng bày trước nửa đêm.",
+      "answer": "Someone had broken into the gallery before midnight.",
+      "accept": [
+        "Someone had broken into the gallery before midnight.",
+        "Somebody had broken into the gallery before midnight.",
+        "Someone broke into the gallery before midnight."
+      ],
+      "explanation": "Dùng cụm động từ 'break into' ở Quá khứ hoàn thành ('had broken into') để nhấn mạnh hành động xảy ra trước mốc nửa đêm."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi đang đọc sách thì đột nhiên nghe thấy một âm thanh kỳ lạ.",
+      "answer": "I was reading a book when I suddenly heard a strange sound.",
+      "accept": [
+        "I was reading a book when I suddenly heard a strange sound.",
+        "I was reading when I suddenly heard a strange sound.",
+        "I was reading a book when I suddenly heard a mysterious sound.",
+        "I was reading when I suddenly heard a strange noise."
+      ],
+      "explanation": "Kết hợp Quá khứ tiếp diễn ('was reading') với Quá khứ đơn ('suddenly heard')."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Vào lúc cảnh sát đến, nghi phạm đã rời khỏi khách sạn rồi.",
+      "answer": "By the time the police arrived, the suspect had already left the hotel.",
+      "accept": [
+        "By the time the police arrived, the suspect had already left the hotel.",
+        "By the time the police arrived, the suspect had left the hotel.",
+        "When the police arrived, the suspect had already left the hotel."
+      ],
+      "explanation": "Cấu trúc 'By the time + QKĐ, S + had (already) + V3/ed'."
+    }
+  ]
+}

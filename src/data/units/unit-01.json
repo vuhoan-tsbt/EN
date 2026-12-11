@@ -1,0 +1,683 @@
+{
+  "id": 1,
+  "level": "A1",
+  "title": "Hello! Nice to meet you",
+  "titleVi": "Chào hỏi & giới thiệu",
+  "objectives": [
+    "Chào hỏi và tạm biệt người khác theo các buổi trong ngày",
+    "Giới thiệu tên, tuổi và đánh vần tên bằng bảng chữ cái tiếng Anh",
+    "Sử dụng đúng đại từ nhân xưng (I, you, he, she, it, we, they) và động từ to be (am, is, are) ở thể khẳng định",
+    "Nhận biết và sử dụng các số đếm từ 0 đến 20"
+  ],
+  "vocabulary": [
+    {
+      "word": "hello",
+      "ipa": "/həˈləʊ/",
+      "pos": "exclamation",
+      "meaning": "xin chào",
+      "example": "Hello, my name is Mai.",
+      "exampleVi": "Xin chào, tên tôi là Mai."
+    },
+    {
+      "word": "hi",
+      "ipa": "/haɪ/",
+      "pos": "exclamation",
+      "meaning": "chào (thân mật)",
+      "example": "Hi! I am Ben.",
+      "exampleVi": "Chào bạn! Tôi là Ben."
+    },
+    {
+      "word": "good morning",
+      "ipa": "/ˌɡʊd ˈmɔːnɪŋ/",
+      "pos": "phrase",
+      "meaning": "chào buổi sáng",
+      "example": "Good morning! We are in Room 10.",
+      "exampleVi": "Chào buổi sáng! Chúng ta ở phòng 10."
+    },
+    {
+      "word": "good afternoon",
+      "ipa": "/ˌɡʊd ˌɑːftəˈnuːn/",
+      "pos": "phrase",
+      "meaning": "chào buổi chiều",
+      "example": "Good afternoon, everyone! I am your new teacher.",
+      "exampleVi": "Chào buổi chiều mọi người! Tôi là giáo viên mới của các bạn."
+    },
+    {
+      "word": "good evening",
+      "ipa": "/ˌɡʊd ˈiːvnɪŋ/",
+      "pos": "phrase",
+      "meaning": "chào buổi tối",
+      "example": "Good evening, Mr. Smith.",
+      "exampleVi": "Chào buổi tối, ông Smith."
+    },
+    {
+      "word": "goodbye",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "pos": "exclamation",
+      "meaning": "tạm biệt",
+      "example": "Goodbye, Anna! Have a nice day.",
+      "exampleVi": "Tạm biệt, Anna! Chúc một ngày tốt lành."
+    },
+    {
+      "word": "see you later",
+      "ipa": "/ˌsiː juː ˈleɪtə(r)/",
+      "pos": "phrase",
+      "meaning": "hẹn gặp lại sau",
+      "example": "Bye, Nam! See you later.",
+      "exampleVi": "Tạm biệt, Nam! Hẹn gặp lại sau."
+    },
+    {
+      "word": "nice to meet you",
+      "ipa": "/ˌnaɪs tə ˈmiːt juː/",
+      "pos": "phrase",
+      "meaning": "rất vui được gặp bạn",
+      "example": "Hi, Lan! Nice to meet you.",
+      "exampleVi": "Chào Lan! Rất vui được gặp bạn."
+    },
+    {
+      "word": "how are you",
+      "ipa": "/ˌhaʊ ɑː ˈjuː/",
+      "pos": "phrase",
+      "meaning": "bạn có khỏe không",
+      "example": "Hello, Tom! How are you?",
+      "exampleVi": "Xin chào, Tom! Bạn có khỏe không?"
+    },
+    {
+      "word": "fine",
+      "ipa": "/faɪn/",
+      "pos": "adjective",
+      "meaning": "khỏe, ổn",
+      "example": "I am fine, thank you.",
+      "exampleVi": "Tôi khỏe, cảm ơn bạn."
+    },
+    {
+      "word": "thank you",
+      "ipa": "/ˈθæŋk juː/",
+      "pos": "phrase",
+      "meaning": "cảm ơn",
+      "example": "Thank you very much, Ms. Hoa.",
+      "exampleVi": "Cảm ơn cô Hoa rất nhiều."
+    },
+    {
+      "word": "please",
+      "ipa": "/pliːz/",
+      "pos": "exclamation",
+      "meaning": "làm ơn, vui lòng",
+      "example": "Please spell your name.",
+      "exampleVi": "Vui lòng đánh vần tên của bạn."
+    },
+    {
+      "word": "sorry",
+      "ipa": "/ˈsɒri/",
+      "pos": "adjective",
+      "meaning": "xin lỗi",
+      "example": "Sorry, I am late.",
+      "exampleVi": "Xin lỗi, tôi đến muộn."
+    },
+    {
+      "word": "name",
+      "ipa": "/neɪm/",
+      "pos": "noun",
+      "meaning": "tên",
+      "example": "My name is Minh.",
+      "exampleVi": "Tên tôi là Minh."
+    },
+    {
+      "word": "first name",
+      "ipa": "/ˈfɜːst neɪm/",
+      "pos": "noun",
+      "meaning": "tên riêng",
+      "example": "My first name is Linh.",
+      "exampleVi": "Tên riêng của tôi là Linh."
+    },
+    {
+      "word": "last name",
+      "ipa": "/ˈlɑːst neɪm/",
+      "pos": "noun",
+      "meaning": "họ",
+      "example": "Her last name is Tran.",
+      "exampleVi": "Họ của cô ấy là Trần."
+    },
+    {
+      "word": "spell",
+      "ipa": "/spel/",
+      "pos": "verb",
+      "meaning": "đánh vần",
+      "example": "Please spell your last name.",
+      "exampleVi": "Vui lòng đánh vần họ của bạn."
+    },
+    {
+      "word": "letter",
+      "ipa": "/ˈletə(r)/",
+      "pos": "noun",
+      "meaning": "chữ cái",
+      "example": "A is the first letter of the alphabet.",
+      "exampleVi": "A là chữ cái đầu tiên trong bảng chữ cái."
+    },
+    {
+      "word": "alphabet",
+      "ipa": "/ˈælfəbet/",
+      "pos": "noun",
+      "meaning": "bảng chữ cái",
+      "example": "There are twenty-six letters in the English alphabet.",
+      "exampleVi": "Có 26 chữ cái trong bảng chữ cái tiếng Anh."
+    },
+    {
+      "word": "number",
+      "ipa": "/ˈnʌmbə(r)/",
+      "pos": "noun",
+      "meaning": "con số",
+      "example": "My lucky number is seven.",
+      "exampleVi": "Con số may mắn của tôi là bảy."
+    },
+    {
+      "word": "zero",
+      "ipa": "/ˈzɪərəʊ/",
+      "pos": "number",
+      "meaning": "số không (0)",
+      "example": "My student number is zero-four-nine.",
+      "exampleVi": "Mã số sinh viên của tôi là 0-4-9."
+    },
+    {
+      "word": "ten",
+      "ipa": "/ten/",
+      "pos": "number",
+      "meaning": "số mười (10)",
+      "example": "We are in Room ten.",
+      "exampleVi": "Chúng tôi ở phòng số mười."
+    },
+    {
+      "word": "twelve",
+      "ipa": "/twelv/",
+      "pos": "number",
+      "meaning": "số mười hai (12)",
+      "example": "She is twelve years old.",
+      "exampleVi": "Cô bé mười hai tuổi."
+    },
+    {
+      "word": "twenty",
+      "ipa": "/ˈtwenti/",
+      "pos": "number",
+      "meaning": "số hai mươi (20)",
+      "example": "He is twenty years old.",
+      "exampleVi": "Anh ấy hai mươi tuổi."
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "pos": "noun",
+      "meaning": "người bạn",
+      "example": "Nam is my good friend.",
+      "exampleVi": "Nam là bạn tốt của tôi."
+    }
+  ],
+  "grammar": {
+    "title": "Đại từ nhân xưng & Động từ TO BE (am / is / are)",
+    "intro": "Động từ \"to be\" (am, is, are) là động từ quan trọng nhất trong tiếng Anh. Chúng ta dùng \"to be\" để giới thiệu tên, tuổi, trạng thái, nghề nghiệp hoặc vị trí của người và vật. Mỗi đại từ nhân xưng chủ ngữ sẽ đi với một dạng \"to be\" tương ứng.",
+    "sections": [
+      {
+        "heading": "1. Đại từ nhân xưng chủ ngữ (Subject pronouns)",
+        "explanation": "Đại từ nhân xưng đứng ở đầu câu làm chủ ngữ để thay thế cho tên người hoặc vật. Lưu ý: \"I\" (tôi) luôn luôn viết hoa dù đứng ở đâu trong câu, còn \"you\" dùng cho cả \"bạn\" (số ít) và \"các bạn\" (số nhiều).",
+        "table": [
+          ["Đại từ", "Nghĩa tiếng Việt", "Cách dùng"],
+          ["I", "tôi", "Người nói (số ít)"],
+          ["you", "bạn / các bạn", "Người nghe (số ít & số nhiều)"],
+          ["he", "anh ấy, ông ấy", "1 người nam"],
+          ["she", "cô ấy, chị ấy, bà ấy", "1 người nữ"],
+          ["it", "nó", "1 đồ vật, con vật hoặc sự việc"],
+          ["we", "chúng tôi, chúng ta", "Nhiều người (có cả người nói)"],
+          ["they", "họ, chúng", "Nhiều người hoặc nhiều vật"]
+        ],
+        "examples": [
+          { "en": "I am Mai.", "vi": "Tôi là Mai." },
+          { "en": "He is Nam. He is my friend.", "vi": "Cậu ấy là Nam. Cậu ấy là bạn tôi." },
+          { "en": "They are in Class 12.", "vi": "Họ ở lớp 12." }
+        ]
+      },
+      {
+        "heading": "2. Động từ \"to be\" ở thể khẳng định (am / is / are)",
+        "explanation": "Trong giao tiếp hằng ngày, người bản xứ thường dùng dạng viết tắt (contractions) như I'm, you're, he's, she's, it's, we're, they're để nói tự nhiên và nhanh hơn.",
+        "table": [
+          ["Chủ ngữ", "Dạng đầy đủ", "Dạng viết tắt", "Ví dụ"],
+          ["I", "I am", "I'm", "I'm fine, thank you."],
+          ["you", "you are", "you're", "You're very kind."],
+          ["he", "he is", "he's", "He's nineteen."],
+          ["she", "she is", "she's", "She's a student."],
+          ["it", "it is", "it's", "It's Room 10."],
+          ["we", "we are", "we're", "We're friends."],
+          ["they", "they are", "they're", "They're happy."]
+        ],
+        "examples": [
+          { "en": "I am eighteen years old.", "vi": "Tôi mười tám tuổi." },
+          { "en": "She's my new friend.", "vi": "Cô ấy là bạn mới của tôi." },
+          { "en": "We're in Room 15.", "vi": "Chúng tôi ở phòng 15." },
+          { "en": "It is a nice name.", "vi": "Đó là một cái tên đẹp." }
+        ]
+      },
+      {
+        "heading": "3. Giới thiệu tên, tuổi và số đếm 0–20",
+        "explanation": "Để giới thiệu tên, bạn dùng \"My name is...\" (hoặc \"My name's...\") hoặc \"I am...\". Để nói tuổi, tiếng Anh dùng động từ \"to be\" (KHÔNG dùng \"have\"). Bạn có thể nói ngắn gọn \"I'm 18.\" hoặc đầy đủ \"I'm 18 years old.\".",
+        "table": [
+          ["Số", "Tiếng Anh", "Số", "Tiếng Anh"],
+          ["0 – 5", "zero, one, two, three, four, five", "11 – 15", "eleven, twelve, thirteen, fourteen, fifteen"],
+          ["6 – 10", "six, seven, eight, nine, ten", "16 – 20", "sixteen, seventeen, eighteen, nineteen, twenty"]
+        ],
+        "examples": [
+          { "en": "My first name is Linh and my last name is Le.", "vi": "Tên riêng của tôi là Linh và họ của tôi là Lê." },
+          { "en": "I'm twenty years old.", "vi": "Tôi hai mươi tuổi." },
+          { "en": "Ben is nineteen.", "vi": "Ben mười chín tuổi." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt rất hay quên động từ \"to be\" trước tính từ: ❌ I fine. → ✅ I am fine. / I'm fine.",
+      "Khi nói tuổi, luôn dùng \"to be\" chứ không dùng \"have\": ❌ I have 18 years old. → ✅ I am 18 years old.",
+      "Với tên riêng (một người), dùng \"is\" (Mai is a student.); với hai người trở lên, dùng \"are\" (Mai and Ben are friends.).",
+      "Đại từ \"I\" luôn phải viết hoa: ❌ Hi, i am Nam. → ✅ Hi, I am Nam."
+    ]
+  },
+  "reading": {
+    "title": "First Day in Room 12",
+    "text": "Good morning! My name is Mai Nguyen. My first name is Mai, and my last name is Nguyen. That is N-G-U-Y-E-N. I am eighteen years old. Today is my first day in English Class A1. We are in Room 12.\n\nIn my class, there are fifteen students. Everyone is very nice. My new friend is Ben. His last name is Carter, C-A-R-T-E-R. He is nineteen years old. Ben is friendly and happy. Another friend is Hana. She is twenty years old. Her student number is zero-one-seven.\n\nOur teacher is Mr. Brown. He is kind and patient. Every morning, he says, \"Good morning, class! How are you?\" And we say, \"We are fine, thank you!\" I am very happy in this class. Ben, Hana, and I are good friends now.",
+    "translation": "Chào buổi sáng! Tên tôi là Mai Nguyễn. Tên riêng của tôi là Mai, và họ của tôi là Nguyễn. Đánh vần là N-G-U-Y-E-N. Tôi mười tám tuổi. Hôm nay là ngày đầu tiên của tôi ở lớp tiếng Anh A1. Chúng tôi ở phòng 12.\n\nTrong lớp tôi có mười lăm học viên. Mọi người đều rất dễ mến. Người bạn mới của tôi là Ben. Họ của cậu ấy là Carter, C-A-R-T-E-R. Cậu ấy mười chín tuổi. Ben thân thiện và vui vẻ. Một người bạn khác là Hana. Cô ấy hai mươi tuổi. Mã số học viên của cô ấy là 0-1-7.\n\nGiáo viên của chúng tôi là thầy Brown. Thầy rất tốt bụng và kiên nhẫn. Mỗi buổi sáng, thầy nói: \"Chào buổi sáng cả lớp! Các em có khỏe không?\" Và chúng tôi đáp: \"Chúng em khỏe, cảm ơn thầy ạ!\" Tôi rất vui khi học ở lớp này. Ben, Hana và tôi bây giờ là những người bạn tốt."
+  },
+  "listening": {
+    "title": "Meeting a New Classmate",
+    "context": "Mai và Ben gặp nhau lần đầu tiên vào buổi sáng trước cửa lớp học tiếng Anh.",
+    "lines": [
+      { "speaker": "Ben", "gender": "male", "text": "Good morning! I'm Ben." },
+      { "speaker": "Mai", "gender": "female", "text": "Good morning, Ben! My name is Mai. Nice to meet you." },
+      { "speaker": "Ben", "gender": "male", "text": "Nice to meet you too, Mai. How are you today?" },
+      { "speaker": "Mai", "gender": "female", "text": "I'm fine, thank you. And you?" },
+      { "speaker": "Ben", "gender": "male", "text": "I'm great, thanks! Sorry, please spell your first name." },
+      { "speaker": "Mai", "gender": "female", "text": "It's M-A-I. My last name is Nguyen." },
+      { "speaker": "Ben", "gender": "male", "text": "Thank you! My last name is Carter. That's C-A-R-T-E-R." },
+      { "speaker": "Mai", "gender": "female", "text": "We are in the same class! Our class is in Room 12." },
+      { "speaker": "Ben", "gender": "male", "text": "Yes, Room 12. My student number is zero-zero-eight." },
+      { "speaker": "Mai", "gender": "female", "text": "My student number is zero-one-four. I'm eighteen years old." },
+      { "speaker": "Ben", "gender": "male", "text": "I'm nineteen! Look, Mr. Brown is here." },
+      { "speaker": "Mai", "gender": "female", "text": "Oh, it's time for class. See you later, Ben!" },
+      { "speaker": "Ben", "gender": "male", "text": "See you in class, Mai! Goodbye!" }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph to introduce yourself and one friend. Include your names, ages, and class or room number.",
+    "promptVi": "Viết một đoạn văn ngắn giới thiệu bản thân và một người bạn. Bao gồm tên, tuổi và số lớp hoặc số phòng học.",
+    "minWords": 40,
+    "checklist": [
+      "Mở đầu bằng một lời chào (Hello / Hi / Good morning)",
+      "Giới thiệu tên riêng (first name), họ (last name) và tuổi của bạn",
+      "Giới thiệu một người bạn (tên và tuổi)",
+      "Dùng đúng động từ to be (am, is, are) và kết thúc bằng lời chào tạm biệt"
+    ],
+    "usefulPhrases": [
+      "Hello! My name is ...",
+      "My first name is ... and my last name is ...",
+      "I am ... years old.",
+      "My friend is ...",
+      "He / She is ... years old.",
+      "We are in Room / Class ...",
+      "Nice to meet you!",
+      "See you later!"
+    ],
+    "sampleAnswer": "Hello! My name is Minh Tran. My first name is Minh, and my last name is Tran. I am nineteen years old. I am a student in English Class A1. We are in Room 10. My good friend is Lan. She is eighteen years old. She is very nice. We are happy in our class. Nice to meet you!"
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "You meet your teacher at 8:00 a.m. What do you say?",
+      "options": ["Good evening!", "Good morning!", "Goodbye!", "Good afternoon!"],
+      "answer": 1,
+      "explanation": "Lúc 8 giờ sáng là buổi sáng, nên dùng \"Good morning!\" (Chào buổi sáng)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My full name is Linh Pham. \"Pham\" is my ___.",
+      "options": ["first name", "letter", "last name", "alphabet"],
+      "answer": 2,
+      "explanation": "\"Last name\" nghĩa là họ (Pham), còn \"first name\" là tên riêng (Linh)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A: \"Nice to meet you, Anna!\" — B: \"___\"",
+      "options": ["Nice to meet you too!", "Good morning!", "I am twenty.", "My name is ten."],
+      "answer": 0,
+      "explanation": "Khi ai đó nói \"Nice to meet you\", ta đáp lại \"Nice to meet you too!\" (Tôi cũng rất vui được gặp bạn)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Which number is 12 in English?",
+      "options": ["twenty", "ten", "two", "twelve"],
+      "answer": 3,
+      "explanation": "Số 12 trong tiếng Anh là \"twelve\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A: \"How are you?\" — B: \"I'm ___, thank you.\"",
+      "options": ["sorry", "fine", "please", "zero"],
+      "answer": 1,
+      "explanation": "Để trả lời câu hỏi thăm sức khỏe \"How are you?\", ta dùng \"I'm fine, thank you.\" (Tôi khỏe, cảm ơn bạn)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "It is 3:00 p.m. What greeting is correct?",
+      "options": ["Good afternoon!", "Good morning!", "Good evening!", "See you later!"],
+      "answer": 0,
+      "explanation": "3 giờ chiều là buổi chiều, nên dùng \"Good afternoon!\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "B is the second ___ of the English alphabet.",
+      "options": ["number", "friend", "letter", "name"],
+      "answer": 2,
+      "explanation": "\"Letter\" nghĩa là chữ cái. B là chữ cái thứ hai trong bảng chữ cái tiếng Anh."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Please ___ your name. Is it M-A-I?",
+      "answer": "spell",
+      "accept": ["spell"],
+      "hint": "Động từ có nghĩa là 'đánh vần'",
+      "explanation": "\"Spell\" nghĩa là đánh vần (Please spell your name = Vui lòng đánh vần tên của bạn)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My lucky ___ is seven.",
+      "answer": "number",
+      "accept": ["number"],
+      "hint": "Danh từ có nghĩa là 'con số'",
+      "explanation": "\"Number\" nghĩa là con số (My lucky number is seven = Con số may mắn của tôi là bảy)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Bye, Nam! See you ___.",
+      "answer": "later",
+      "accept": ["later"],
+      "hint": "Cụm từ 'Hẹn gặp lại sau'",
+      "explanation": "Cụm từ \"See you later\" có nghĩa là \"Hẹn gặp lại sau\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I ___ a new student.",
+      "options": ["is", "are", "am", "be"],
+      "answer": 2,
+      "explanation": "Chủ ngữ \"I\" luôn đi với động từ to be \"am\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She ___ eighteen years old.",
+      "options": ["am", "is", "are", "have"],
+      "answer": 1,
+      "explanation": "Chủ ngữ ngôi thứ 3 số ít \"She\" đi với \"is\". Tiếng Anh dùng \"to be\" để nói tuổi."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Ben and Mai ___ good friends.",
+      "options": ["are", "is", "am", "be"],
+      "answer": 0,
+      "explanation": "\"Ben and Mai\" là hai người (số nhiều, tương đương \"they\"), nên dùng \"are\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "This is Nam. ___ is my friend.",
+      "options": ["She", "It", "They", "He"],
+      "answer": 3,
+      "explanation": "Nam là tên nam giới (một người nam), nên dùng đại từ \"He\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My room is Room 12. ___ is very nice.",
+      "options": ["He", "She", "It", "We"],
+      "answer": 2,
+      "explanation": "\"Room 12\" là một đồ vật/địa điểm số ít, nên dùng đại từ \"It\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Lan and I are in Class A1. ___ are happy.",
+      "options": ["They", "We", "You", "He"],
+      "answer": 1,
+      "explanation": "\"Lan and I\" (Lan và tôi) gồm nhiều người có cả người nói, nên dùng \"We\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Which sentence is CORRECT?",
+      "options": ["I fine, thank you.", "He are nineteen.", "They is students.", "We are in Room 10."],
+      "answer": 3,
+      "explanation": "\"We are in Room 10.\" đúng ngữ pháp. Các câu khác sai vì thiếu \"am\" hoặc chia sai \"to be\"."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "My name ___ Linh.",
+      "answer": "is",
+      "accept": ["is", "'s"],
+      "hint": "Dùng dạng to be cho danh từ số ít",
+      "explanation": "\"My name\" là chủ ngữ số ít (tương đương \"it\"), nên dùng \"is\"."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "You ___ very kind.",
+      "answer": "are",
+      "accept": ["are", "'re"],
+      "hint": "Chủ ngữ 'you' đi với động từ to be nào?",
+      "explanation": "Chủ ngữ \"You\" luôn đi với \"are\"."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Mr. Brown ___ our English teacher.",
+      "answer": "is",
+      "accept": ["is", "'s"],
+      "hint": "Mr. Brown là 1 người",
+      "explanation": "\"Mr. Brown\" là một người (tương đương \"he\"), nên dùng \"is\"."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I ___ twenty years old.",
+      "answer": "am",
+      "accept": ["am", "'m"],
+      "hint": "Chủ ngữ 'I' đi với to be nào?",
+      "explanation": "Chủ ngữ \"I\" đi với \"am\" (hoặc dạng viết tắt \"'m\")."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Hana and Ben ___ in Class A1.",
+      "answer": "are",
+      "accept": ["are"],
+      "hint": "Hai người là chủ ngữ số nhiều",
+      "explanation": "\"Hana and Ben\" là hai người (số nhiều), nên dùng \"are\"."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How old is Mai?",
+      "options": ["17", "18", "19", "20"],
+      "answer": 1,
+      "explanation": "Trong bài đọc, Mai nói: \"I am eighteen years old.\" (18 tuổi)."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Which room is Mai's English class in?",
+      "options": ["Room 10", "Room 15", "Room 12", "Room 17"],
+      "answer": 2,
+      "explanation": "Bài đọc viết: \"We are in Room 12.\""
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is Ben's last name?",
+      "options": ["Carter", "Brown", "Nguyen", "Hana"],
+      "answer": 0,
+      "explanation": "Bài đọc viết: \"My new friend is Ben. His last name is Carter, C-A-R-T-E-R.\""
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Who is the teacher of Class A1?",
+      "options": ["Ben", "Hana", "Mai", "Mr. Brown"],
+      "answer": 3,
+      "explanation": "Bài đọc viết: \"Our teacher is Mr. Brown.\""
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "There are fifteen students in Mai's class.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nói rõ: \"In my class, there are fifteen students.\""
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Ben is twenty years old.",
+      "answer": false,
+      "explanation": "Sai. Ben 19 tuổi (\"He is nineteen years old.\"), còn Hana mới 20 tuổi."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Hana's student number is 017.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc viết: \"Her student number is zero-one-seven.\" (017)."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Mai is sad in her new class.",
+      "answer": false,
+      "explanation": "Sai. Mai nói: \"I am very happy in this class.\""
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "When do Mai and Ben meet?",
+      "options": ["In the evening", "In the afternoon", "In the morning", "At night"],
+      "answer": 2,
+      "explanation": "Cả hai chào nhau bằng \"Good morning!\" nên họ gặp nhau vào buổi sáng."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Ben's student number?",
+      "options": ["008", "014", "012", "019"],
+      "answer": 0,
+      "explanation": "Ben nói: \"My student number is zero-zero-eight.\" (008)."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How old is Ben?",
+      "options": ["12", "18", "14", "19"],
+      "answer": 3,
+      "explanation": "Ben nói: \"I'm nineteen!\" (19 tuổi)."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Mai and Ben are in the same class.",
+      "answer": true,
+      "explanation": "Đúng. Mai nói: \"We are in the same class! Our class is in Room 12.\""
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Mai's student number is 008.",
+      "answer": false,
+      "explanation": "Sai. Mã số của Mai là 014 (\"My student number is zero-one-four.\"), còn 008 là của Ben."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Good morning! Nice to meet you.",
+      "explanation": "Câu chào buổi sáng và làm quen cơ bản: \"Good morning! Nice to meet you.\""
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I am fine, thank you.",
+      "explanation": "Cách trả lời lịch sự khi được hỏi thăm sức khỏe: \"I am fine, thank you.\""
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "We are in Room twelve.",
+      "explanation": "Câu dùng đại từ \"We\" với \"are\" và số đếm \"twelve\" (12)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tên tôi là Mai.",
+      "words": ["is", "Mai.", "My", "name"],
+      "answer": "My name is Mai.",
+      "explanation": "Cấu trúc giới thiệu tên: My name + is + tên."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi mười tám tuổi.",
+      "words": ["eighteen", "old.", "I", "years", "am"],
+      "answer": "I am eighteen years old.",
+      "explanation": "Cấu trúc nói tuổi: I am + số tuổi + years old."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Họ là những người bạn tốt.",
+      "words": ["friends.", "They", "good", "are"],
+      "answer": "They are good friends.",
+      "explanation": "Chủ ngữ số nhiều \"They\" đi với \"are\", tính từ \"good\" đứng trước danh từ \"friends\"."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Rất vui được gặp bạn.",
+      "words": ["to", "you.", "Nice", "meet"],
+      "answer": "Nice to meet you.",
+      "explanation": "Cụm từ cố định dùng khi gặp ai đó lần đầu: \"Nice to meet you.\""
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi khỏe, cảm ơn bạn.",
+      "answer": "I am fine, thank you.",
+      "accept": ["I am fine, thank you.", "I'm fine, thank you.", "I am fine, thanks.", "I'm fine, thanks."],
+      "explanation": "Dùng \"I am fine\" hoặc \"I'm fine\" kèm \"thank you\" hoặc \"thanks\"."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cậu ấy là bạn của tôi.",
+      "answer": "He is my friend.",
+      "accept": ["He is my friend.", "He's my friend."],
+      "explanation": "Chủ ngữ \"He\" đi với \"is\" (viết tắt \"He's\"), \"bạn của tôi\" là \"my friend\"."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Chúng tôi ở phòng mười hai.",
+      "answer": "We are in Room 12.",
+      "accept": ["We are in Room 12.", "We're in Room 12.", "We are in Room twelve.", "We're in Room twelve."],
+      "explanation": "Dùng \"We are\" / \"We're\" + \"in Room 12\" (hoặc \"Room twelve\")."
+    }
+  ]
+}

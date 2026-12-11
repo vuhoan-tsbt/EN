@@ -1,0 +1,756 @@
+{
+  "id": 11,
+  "level": "A2",
+  "title": "Last weekend",
+  "titleVi": "Cuối tuần trước",
+  "objectives": [
+    "Sử dụng động từ to be ở quá khứ đơn (was / were) trong câu khẳng định, phủ định và nghi vấn",
+    "Chia và phát âm đúng động từ có quy tắc thêm -ed (/t/, /d/, /ɪd/) ở thì quá khứ đơn",
+    "Dùng các cụm từ chỉ thời gian quá khứ như yesterday, last weekend và ago",
+    "Kể lại các hoạt động cuối tuần trước và miêu tả nơi gắn bó thời thơ ấu"
+  ],
+  "vocabulary": [
+    {
+      "word": "yesterday",
+      "ipa": "/ˈjestədeɪ/",
+      "pos": "adverb",
+      "meaning": "hôm qua",
+      "example": "Yesterday was a sunny and warm day.",
+      "exampleVi": "Hôm qua là một ngày nắng ấm."
+    },
+    {
+      "word": "ago",
+      "ipa": "/əˈɡəʊ/",
+      "pos": "adverb",
+      "meaning": "cách đây, trước đây",
+      "example": "We visited our grandparents two weeks ago.",
+      "exampleVi": "Chúng tôi đã thăm ông bà cách đây hai tuần."
+    },
+    {
+      "word": "last night",
+      "ipa": "/lɑːst naɪt/",
+      "pos": "phrase",
+      "meaning": "tối qua",
+      "example": "I was very tired last night.",
+      "exampleVi": "Tối qua tôi rất mệt."
+    },
+    {
+      "word": "last weekend",
+      "ipa": "/lɑːst ˌwiːkˈend/",
+      "pos": "phrase",
+      "meaning": "cuối tuần trước",
+      "example": "Last weekend, my friends and I walked in the park.",
+      "exampleVi": "Cuối tuần trước, bạn bè tôi và tôi đã đi bộ trong công viên."
+    },
+    {
+      "word": "the day before yesterday",
+      "ipa": "/ðə deɪ bɪˈfɔː ˈjestədeɪ/",
+      "pos": "phrase",
+      "meaning": "hôm kia",
+      "example": "She arrived in Da Nang the day before yesterday.",
+      "exampleVi": "Cô ấy đã đến Đà Nẵng vào hôm kia."
+    },
+    {
+      "word": "childhood",
+      "ipa": "/ˈtʃaɪldhʊd/",
+      "pos": "noun",
+      "meaning": "thời thơ ấu",
+      "example": "My childhood in the village was very happy.",
+      "exampleVi": "Thời thơ ấu của tôi ở ngôi làng rất hạnh phúc."
+    },
+    {
+      "word": "hometown",
+      "ipa": "/ˈhəʊmtaʊn/",
+      "pos": "noun",
+      "meaning": "quê hương",
+      "example": "Hue is my hometown, and I love it.",
+      "exampleVi": "Huế là quê hương của tôi và tôi rất yêu nơi đó."
+    },
+    {
+      "word": "countryside",
+      "ipa": "/ˈkʌntrisaɪd/",
+      "pos": "noun",
+      "meaning": "vùng nông thôn",
+      "example": "My grandparents lived in the countryside for fifty years.",
+      "exampleVi": "Ông bà tôi đã sống ở vùng nông thôn suốt năm mươi năm."
+    },
+    {
+      "word": "village",
+      "ipa": "/ˈvɪlɪdʒ/",
+      "pos": "noun",
+      "meaning": "ngôi làng",
+      "example": "The small village was very quiet in the morning.",
+      "exampleVi": "Ngôi làng nhỏ rất yên tĩnh vào buổi sáng."
+    },
+    {
+      "word": "playground",
+      "ipa": "/ˈpleɪɡraʊnd/",
+      "pos": "noun",
+      "meaning": "sân chơi",
+      "example": "There was a big playground near my old house.",
+      "exampleVi": "Ngày xưa có một sân chơi lớn gần ngôi nhà cũ của tôi."
+    },
+    {
+      "word": "neighbourhood",
+      "ipa": "/ˈneɪbəhʊd/",
+      "pos": "noun",
+      "meaning": "khu phố, khu dân cư",
+      "example": "Our old neighbourhood was friendly and safe.",
+      "exampleVi": "Khu phố cũ của chúng tôi rất thân thiện và an toàn."
+    },
+    {
+      "word": "primary school",
+      "ipa": "/ˈpraɪməri skuːl/",
+      "pos": "noun",
+      "meaning": "trường tiểu học",
+      "example": "I walked to my primary school every morning.",
+      "exampleVi": "Tôi đã đi bộ đến trường tiểu học mỗi sáng."
+    },
+    {
+      "word": "memory",
+      "ipa": "/ˈmeməri/",
+      "pos": "noun",
+      "meaning": "kỷ niệm, trí nhớ",
+      "example": "That trip is a wonderful childhood memory.",
+      "exampleVi": "Chuyến đi đó là một kỷ niệm thời thơ ấu tuyệt vời."
+    },
+    {
+      "word": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "verb",
+      "meaning": "thăm, ghé thăm",
+      "example": "We visited my aunt and uncle on Sunday.",
+      "exampleVi": "Chúng tôi đã thăm cô chú vào Chủ nhật."
+    },
+    {
+      "word": "stay",
+      "ipa": "/steɪ/",
+      "pos": "verb",
+      "meaning": "ở lại",
+      "example": "I stayed at home and listened to music.",
+      "exampleVi": "Tôi đã ở nhà và nghe nhạc."
+    },
+    {
+      "word": "clean",
+      "ipa": "/kliːn/",
+      "pos": "verb",
+      "meaning": "dọn dẹp, lau chùi",
+      "example": "Nam cleaned the kitchen after lunch.",
+      "exampleVi": "Nam đã dọn bếp sau bữa trưa."
+    },
+    {
+      "word": "tidy",
+      "ipa": "/ˈtaɪdi/",
+      "pos": "verb",
+      "meaning": "sắp xếp gọn gàng",
+      "example": "She tidied her bedroom on Saturday morning.",
+      "exampleVi": "Cô ấy đã sắp xếp gọn gàng phòng ngủ vào sáng thứ Bảy."
+    },
+    {
+      "word": "cook",
+      "ipa": "/kʊk/",
+      "pos": "verb",
+      "meaning": "nấu ăn",
+      "example": "My father cooked a delicious soup for dinner.",
+      "exampleVi": "Bố tôi đã nấu một món súp ngon cho bữa tối."
+    },
+    {
+      "word": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "verb",
+      "meaning": "thư giãn",
+      "example": "After a busy week, we relaxed in the garden.",
+      "exampleVi": "Sau một tuần bận rộn, chúng tôi đã thư giãn trong vườn."
+    },
+    {
+      "word": "walk",
+      "ipa": "/wɔːk/",
+      "pos": "verb",
+      "meaning": "đi bộ",
+      "example": "They walked along the river for an hour.",
+      "exampleVi": "Họ đã đi bộ dọc bờ sông suốt một tiếng."
+    },
+    {
+      "word": "chat",
+      "ipa": "/tʃæt/",
+      "pos": "verb",
+      "meaning": "trò chuyện",
+      "example": "We chatted with our old neighbours for two hours.",
+      "exampleVi": "Chúng tôi đã trò chuyện với hàng xóm cũ suốt hai tiếng."
+    },
+    {
+      "word": "arrive",
+      "ipa": "/əˈraɪv/",
+      "pos": "verb",
+      "meaning": "đến nơi",
+      "example": "The bus arrived at the village at nine o'clock.",
+      "exampleVi": "Xe buýt đã đến ngôi làng lúc chín giờ."
+    },
+    {
+      "word": "enjoy",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "pos": "verb",
+      "meaning": "tận hưởng, thích thú",
+      "example": "Everyone enjoyed the family meal last Sunday.",
+      "exampleVi": "Mọi người đều tận hưởng bữa cơm gia đình Chủ nhật tuần trước."
+    },
+    {
+      "word": "laugh",
+      "ipa": "/lɑːf/",
+      "pos": "verb",
+      "meaning": "cười lớn",
+      "example": "We laughed a lot at my brother's funny stories.",
+      "exampleVi": "Chúng tôi đã cười rất nhiều trước những câu chuyện hài của anh tôi."
+    },
+    {
+      "word": "remember",
+      "ipa": "/rɪˈmembə/",
+      "pos": "verb",
+      "meaning": "nhớ",
+      "example": "I remembered the name of my first teacher.",
+      "exampleVi": "Tôi đã nhớ ra tên cô giáo đầu tiên của mình."
+    },
+    {
+      "word": "quiet",
+      "ipa": "/ˈkwaɪət/",
+      "pos": "adjective",
+      "meaning": "yên tĩnh",
+      "example": "The street was very quiet at night.",
+      "exampleVi": "Con phố rất yên tĩnh vào ban đêm."
+    },
+    {
+      "word": "crowded",
+      "ipa": "/ˈkraʊdɪd/",
+      "pos": "adjective",
+      "meaning": "đông đúc",
+      "example": "The local market was crowded on Sunday morning.",
+      "exampleVi": "Chợ địa phương rất đông đúc vào sáng Chủ nhật."
+    },
+    {
+      "word": "peaceful",
+      "ipa": "/ˈpiːsfl/",
+      "pos": "adjective",
+      "meaning": "yên bình",
+      "example": "Life in the countryside was slow and peaceful.",
+      "exampleVi": "Cuộc sống ở vùng nông thôn chậm rãi và yên bình."
+    }
+  ],
+  "grammar": {
+    "title": "Thì quá khứ đơn: TO BE (was/were) & Động từ có quy tắc (-ed)",
+    "intro": "Chúng ta dùng thì quá khứ đơn (Past simple) để nói về những sự việc, trạng thái hoặc hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ (như hôm qua, cuối tuần trước, hay thời thơ ấu). Trong bài này, bạn sẽ nắm vững dạng quá khứ của động từ to be và cách chia động từ có quy tắc thêm -ed.",
+    "sections": [
+      {
+        "heading": "1. Động từ TO BE ở quá khứ đơn (was / were)",
+        "explanation": "Ở thì quá khứ đơn, am và is chuyển thành was (đi với I, he, she, it và danh từ số ít); are chuyển thành were (đi với you, we, they và danh từ số nhiều). Để tạo câu phủ định, thêm not sau was/were (viết tắt: wasn't / weren't). Để đặt câu hỏi, đảo was/were lên trước chủ ngữ.",
+        "table": [
+          ["Chủ ngữ", "Khẳng định", "Phủ định", "Nghi vấn"],
+          ["I / He / She / It", "was", "was not (wasn't)", "Was I / he / she / it ...?"],
+          ["You / We / They", "were", "were not (weren't)", "Were you / we / they ...?"]
+        ],
+        "examples": [
+          { "en": "I was at my grandparents' house yesterday.", "vi": "Hôm qua tôi ở nhà ông bà tôi." },
+          { "en": "The village wasn't crowded ten years ago.", "vi": "Ngôi làng không đông đúc cách đây mười năm." },
+          { "en": "We were very happy at primary school.", "vi": "Chúng tôi đã rất vui khi học tiểu học." },
+          { "en": "Were you tired last night? — Yes, I was.", "vi": "Tối qua bạn có mệt không? — Có, tôi mệt." }
+        ]
+      },
+      {
+        "heading": "2. Động từ có quy tắc thêm -ed (Thể khẳng định)",
+        "explanation": "Với hầu hết các động từ có quy tắc, ta chỉ cần thêm -ed vào sau động từ nguyên mẫu cho tất cả các ngôi (không cần chia theo chủ ngữ số ít hay số nhiều). Tuy nhiên, cần chú ý một số quy tắc chính tả khi thêm -ed.",
+        "table": [
+          ["Quy tắc", "Cách viết", "Ví dụ"],
+          ["Động từ thường", "Thêm -ed", "walk → walked, visit → visited, cook → cooked"],
+          ["Tận cùng bằng -e", "Chỉ thêm -d", "arrive → arrived, live → lived, love → loved"],
+          ["Phụ âm + y", "Đổi y → ied", "tidy → tidied, study → studied, carry → carried"],
+          ["Nguyên âm + y", "Giữ y, thêm -ed", "play → played, stay → stayed, enjoy → enjoyed"],
+          ["1 âm tiết: Phụ âm-Nguyên âm-Phụ âm", "Gấp đôi phụ âm cuối + -ed", "chat → chatted, stop → stopped, plan → planned"]
+        ],
+        "examples": [
+          { "en": "She tidied her room and cleaned the floor.", "vi": "Cô ấy đã sắp xếp phòng và lau sàn nhà." },
+          { "en": "We arrived in our hometown at ten o'clock.", "vi": "Chúng tôi đã đến quê nhà lúc mười giờ." },
+          { "en": "My brother and I chatted for two hours.", "vi": "Anh trai tôi và tôi đã trò chuyện suốt hai tiếng." },
+          { "en": "They stayed in a small village last weekend.", "vi": "Họ đã ở lại một ngôi làng nhỏ cuối tuần trước." }
+        ]
+      },
+      {
+        "heading": "3. Cách phát âm đuôi -ed (/t/, /d/, /ɪd/)",
+        "explanation": "Đuôi -ed có 3 cách phát âm khác nhau tùy vào âm cuối của động từ nguyên mẫu (xét theo âm thanh, không phải chữ cái). Chỉ khi động từ kết thúc bằng âm /t/ hoặc /d/ thì mới đọc thêm một âm tiết là /ɪd/.",
+        "table": [
+          ["Cách đọc", "Âm cuối của động từ gốc", "Ví dụ"],
+          ["/ɪd/", "/t/, /d/", "visited /ˈvɪzɪtɪd/, chatted /ˈtʃætɪd/, wanted /ˈwɒntɪd/"],
+          ["/t/", "Âm vô thanh: /p/, /k/, /f/, /s/, /ʃ/, /tʃ/", "walked /wɔːkt/, cooked /kʊkt/, laughed /lɑːft/, relaxed /rɪˈlækst/"],
+          ["/d/", "Các âm hữu thanh còn lại và nguyên âm", "cleaned /kliːnd/, stayed /steɪd/, arrived /əˈraɪvd/, lived /lɪvd/"]
+        ],
+        "examples": [
+          { "en": "I visited (/ɪd/) my aunt yesterday.", "vi": "Hôm qua tôi đã thăm cô của tôi." },
+          { "en": "He cooked (/t/) dinner and relaxed (/t/) on the sofa.", "vi": "Anh ấy đã nấu bữa tối và thư giãn trên ghế sô-pha." },
+          { "en": "We stayed (/d/) home and played (/d/) board games.", "vi": "Chúng tôi đã ở nhà và chơi trò chơi bàn cờ." }
+        ]
+      },
+      {
+        "heading": "4. Trạng từ chỉ thời gian quá khứ",
+        "explanation": "Các cụm từ chỉ thời gian quá khứ thường đứng ở cuối câu hoặc đầu câu (nếu đứng đầu câu có thể thêm dấu phẩy). Chú ý vị trí của từ ago và không dùng giới từ trước yesterday, last.",
+        "table": [
+          ["Cấu trúc", "Ví dụ", "Nghĩa"],
+          ["yesterday (+ buổi)", "yesterday, yesterday morning", "hôm qua, sáng hôm qua"],
+          ["last + thời gian", "last night, last weekend, last year", "tối qua, cuối tuần trước, năm ngoái"],
+          ["khoảng thời gian + ago", "two days ago, five years ago", "cách đây 2 ngày, cách đây 5 năm"],
+          ["in + năm quá khứ", "in 2015, in 2020", "vào năm 2015, vào năm 2020"]
+        ],
+        "examples": [
+          { "en": "We lived in that neighbourhood ten years ago.", "vi": "Chúng tôi đã sống ở khu phố đó cách đây mười năm." },
+          { "en": "Last weekend, my parents visited Hue.", "vi": "Cuối tuần trước, bố mẹ tôi đã thăm Huế." },
+          { "en": "Was your sister at home yesterday evening?", "vi": "Tối hôm qua chị gái bạn có ở nhà không?" }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay quên động từ to be (was/were) trước tính từ hoặc nơi chốn ở quá khứ: ❌ Yesterday I very tired → ✅ Yesterday I was very tired.",
+      "Không thêm giới từ (in, on, at) trước yesterday và last: ❌ on last weekend / in yesterday → ✅ last weekend / yesterday.",
+      "Từ ago luôn đứng SAU khoảng thời gian: ❌ ago three days → ✅ three days ago.",
+      "Đừng đọc tất cả đuôi -ed thành /ɪd/: từ walked đọc là /wɔːkt/ (1 âm tiết), không đọc là /wɔːk-ɪd/."
+    ]
+  },
+  "reading": {
+    "title": "A Weekend in My Hometown",
+    "text": "Last weekend, I visited my hometown in the countryside. It is a small village about sixty kilometres from the city. My parents and I arrived there on Saturday morning, and the air was fresh and cool.\n\nWhen I was a child, I lived in this village until I was twelve. Everything was very quiet then, and our neighbourhood was full of green trees. On Saturday afternoon, I walked past my old primary school and the playground near the river. The playground was small, and there were some new shops on the main street, so the centre was a bit crowded. Still, the village was peaceful, and I remembered many happy childhood memories.\n\nIn the evening, we stayed at my grandparents' house. My grandmother cooked traditional noodle soup and grilled fish. My mother and I cleaned the table and tidied the kitchen after dinner. Then we relaxed in the garden, chatted with our old neighbours, and laughed at funny stories from twenty years ago.\n\nOn Sunday afternoon, we returned to the city. I was a little tired last night, but I really enjoyed the trip. It was a wonderful weekend.",
+    "translation": "Cuối tuần trước, tôi đã về thăm quê hương ở vùng nông thôn. Đó là một ngôi làng nhỏ cách thành phố khoảng sáu mươi ki-lô-mét. Bố mẹ tôi và tôi đến đó vào sáng thứ Bảy, và không khí thật trong lành, mát mẻ.\n\nKhi tôi còn nhỏ, tôi đã sống ở ngôi làng này cho đến năm mười hai tuổi. Hồi đó mọi thứ rất yên tĩnh, và khu phố của chúng tôi đầy cây xanh. Vào chiều thứ Bảy, tôi đi bộ ngang qua trường tiểu học cũ và sân chơi gần bờ sông. Sân chơi rất nhỏ, và có vài cửa hàng mới trên con đường chính nên khu trung tâm hơi đông đúc. Dù vậy, ngôi làng vẫn yên bình, và tôi đã nhớ lại nhiều kỷ niệm thời thơ ấu hạnh phúc.\n\nVào buổi tối, chúng tôi ở lại nhà ông bà tôi. Bà tôi đã nấu món phở truyền thống và cá nướng. Mẹ tôi và tôi dọn bàn và sắp xếp gọn gàng nhà bếp sau bữa tối. Sau đó chúng tôi thư giãn trong vườn, trò chuyện với những người hàng xóm cũ và cười lớn trước những câu chuyện hài từ hai mươi năm trước.\n\nVào chiều Chủ nhật, chúng tôi quay trở lại thành phố. Tối qua tôi hơi mệt một chút, nhưng tôi thực sự tận hưởng chuyến đi. Đó là một cuối tuần tuyệt vời."
+  },
+  "listening": {
+    "title": "How Was Your Weekend?",
+    "context": "Minh và Hoa trò chuyện vào sáng thứ Hai về những việc họ đã làm cuối tuần trước.",
+    "lines": [
+      { "speaker": "Minh", "gender": "male", "text": "Good morning, Hoa! How was your weekend?" },
+      { "speaker": "Hoa", "gender": "female", "text": "Hi, Minh! It was really nice, thanks. I visited my grandparents in the countryside." },
+      { "speaker": "Minh", "gender": "male", "text": "Oh, lovely! Was the weather good there?" },
+      { "speaker": "Hoa", "gender": "female", "text": "Yes, it was warm and sunny on Saturday, but it rained a little yesterday morning." },
+      { "speaker": "Minh", "gender": "male", "text": "Were your cousins there too?" },
+      { "speaker": "Hoa", "gender": "female", "text": "No, they weren't. They were busy with their exams. Only my parents and I stayed at my grandparents' house." },
+      { "speaker": "Minh", "gender": "male", "text": "It sounds peaceful. What was the best part?" },
+      { "speaker": "Hoa", "gender": "female", "text": "My grandmother cooked a huge lunch on Sunday. We chatted for hours and laughed a lot." },
+      { "speaker": "Minh", "gender": "male", "text": "That sounds great! I remembered my own childhood in my hometown when you talked about that." },
+      { "speaker": "Hoa", "gender": "female", "text": "And what about you, Minh? Were you at home last weekend?" },
+      { "speaker": "Minh", "gender": "male", "text": "Yes, I was. On Saturday, I cleaned my flat and tidied my desk. It was very messy!" },
+      { "speaker": "Hoa", "gender": "female", "text": "Good job! And on Sunday?" },
+      { "speaker": "Minh", "gender": "male", "text": "In the morning, I walked in the park near my neighbourhood. It was quite crowded, so I returned home and relaxed with a good film." },
+      { "speaker": "Hoa", "gender": "female", "text": "Nice! Sometimes a quiet weekend at home is the best." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph about your last weekend or a visit to a place from your childhood. Use was/were, regular past simple verbs (-ed), and past time expressions.",
+    "promptVi": "Viết một đoạn văn ngắn về cuối tuần trước của bạn hoặc một lần quay lại nơi gắn bó thời thơ ấu. Sử dụng was/were, động từ có quy tắc ở quá khứ đơn (-ed) và các cụm từ chỉ thời gian quá khứ.",
+    "minWords": 70,
+    "checklist": [
+      "Nêu rõ thời điểm trong quá khứ (last weekend, yesterday, two weeks ago...)",
+      "Dùng ít nhất 2 câu với was/were hoặc wasn't/weren't",
+      "Dùng ít nhất 4 động từ có quy tắc thêm -ed (visited, walked, cooked, relaxed...)",
+      "Mô tả địa điểm và cảm xúc của bạn về cuối tuần đó"
+    ],
+    "usefulPhrases": [
+      "Last weekend, I visited ...",
+      "The weather was ...",
+      "There was / There were ...",
+      "In the morning / afternoon, I walked ...",
+      "We chatted and laughed ...",
+      "I stayed at ... and relaxed.",
+      "It was a peaceful / wonderful weekend."
+    ],
+    "sampleAnswer": "Last weekend, I stayed in my hometown with my family. On Saturday morning, the weather was cool and sunny, so I walked around my old neighbourhood and visited my primary school. The streets were quiet and peaceful, and I remembered many happy moments from my childhood. In the afternoon, I tidied my room and helped my mother in the kitchen. She cooked my favourite noodle dish for dinner. On Sunday, my cousins arrived, and we chatted and laughed all afternoon. I really enjoyed my weekend."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Which word means 'vùng nông thôn'?",
+      "options": ["neighbourhood", "countryside", "playground", "hometown"],
+      "answer": 1,
+      "explanation": "countryside có nghĩa là vùng nông thôn."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "There were too many people in the market on Sunday. It was very ___.",
+      "options": ["peaceful", "quiet", "crowded", "tidy"],
+      "answer": 2,
+      "explanation": "crowded (đông đúc) phù hợp với ngữ cảnh có quá nhiều người ở chợ."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I was born in Hue. Hue is my ___.",
+      "options": ["hometown", "childhood", "memory", "playground"],
+      "answer": 0,
+      "explanation": "hometown có nghĩa là quê hương — nơi bạn sinh ra và lớn lên."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "After a long week at work, I stayed at home and ___.",
+      "options": ["arrived", "remembered", "cleaned", "relaxed"],
+      "answer": 3,
+      "explanation": "relaxed (đã thư giãn) hợp nghĩa với việc ở nhà sau một tuần làm việc dài."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "My bedroom was very messy, so I ___ it on Saturday morning.",
+      "options": ["laughed", "tidied", "chatted", "walked"],
+      "answer": 1,
+      "explanation": "tidy (tidied) có nghĩa là sắp xếp gọn gàng."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Children love playing on the swings at the ___.",
+      "options": ["village", "primary school", "playground", "countryside"],
+      "answer": 2,
+      "explanation": "playground là sân chơi (thường có xích đu, cầu trượt cho trẻ em)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "We visited my grandparents three days ___.",
+      "answer": "ago",
+      "accept": ["ago"],
+      "hint": "cách đây (đứng sau khoảng thời gian)",
+      "explanation": "ago (cách đây) đứng sau khoảng thời gian: three days ago."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Today is Wednesday, so Tuesday was ___.",
+      "answer": "yesterday",
+      "accept": ["yesterday"],
+      "hint": "hôm qua",
+      "explanation": "Hôm nay là thứ Tư thì thứ Ba là yesterday (hôm qua)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "The village was very ___ — there was no traffic and no noise.",
+      "answer": "quiet",
+      "accept": ["quiet", "peaceful"],
+      "hint": "yên tĩnh / yên bình",
+      "explanation": "quiet (yên tĩnh) hoặc peaceful (yên bình) đều phù hợp khi không có xe cộ hay tiếng ồn."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My aunt and I ___ for two hours over a cup of tea.",
+      "answer": "chatted",
+      "accept": ["chatted"],
+      "hint": "đã trò chuyện (quá khứ của chat)",
+      "explanation": "chatted là dạng quá khứ đơn của chat (trò chuyện), gấp đôi chữ t trước khi thêm -ed."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My parents ___ in Da Lat last weekend.",
+      "options": ["was", "were", "are", "is"],
+      "answer": 1,
+      "explanation": "Chủ ngữ số nhiều (My parents) + last weekend (quá khứ) → dùng were."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ you at school yesterday morning?",
+      "options": ["Was", "Are", "Were", "Is"],
+      "answer": 2,
+      "explanation": "Câu hỏi quá khứ đơn với chủ ngữ you dùng Were."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "The weather ___ very nice yesterday. It rained all day.",
+      "options": ["wasn't", "weren't", "was", "isn't"],
+      "answer": 0,
+      "explanation": "The weather là danh từ không đếm được (số ít), mưa cả ngày nên thời tiết không đẹp → wasn't."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Choose the correct past simple form of 'tidy'.",
+      "options": ["tidyed", "tided", "tiddied", "tidied"],
+      "answer": 3,
+      "explanation": "tidy kết thúc bằng phụ âm + y nên đổi y thành ied → tidied."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Choose the correct past simple form of 'stay'.",
+      "options": ["stayed", "staied", "stayyed", "staid"],
+      "answer": 0,
+      "explanation": "stay kết thúc bằng nguyên âm a + y nên giữ nguyên y và thêm -ed → stayed."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "In which verb is the -ed ending pronounced /ɪd/?",
+      "options": ["walked", "cleaned", "visited", "cooked"],
+      "answer": 2,
+      "explanation": "visit kết thúc bằng âm /t/ nên visited đọc đuôi -ed là /ɪd/."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "In which verb is the -ed ending pronounced /t/?",
+      "options": ["played", "cooked", "arrived", "remembered"],
+      "answer": 1,
+      "explanation": "cook kết thúc bằng âm vô thanh /k/ nên cooked đọc đuôi -ed là /t/."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "We visited Hue on last weekend.",
+        "We visited Hue ago two weeks.",
+        "We visited Hue in yesterday.",
+        "We visited Hue two weeks ago."
+      ],
+      "answer": 3,
+      "explanation": "ago đứng sau khoảng thời gian (two weeks ago), và không dùng giới từ trước last hoặc yesterday."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I ___ (be) ten years old in 2016.",
+      "answer": "was",
+      "accept": ["was"],
+      "hint": "quá khứ của to be với I",
+      "explanation": "Chủ ngữ I đi với was ở thì quá khứ đơn."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "They ___ (not be) at home last night.",
+      "answer": "weren't",
+      "accept": ["weren't", "were not"],
+      "hint": "phủ định quá khứ của to be với They",
+      "explanation": "Chủ ngữ They ở phủ định quá khứ dùng were not hoặc weren't."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "The train ___ (arrive) ten minutes ago.",
+      "answer": "arrived",
+      "accept": ["arrived"],
+      "hint": "động từ tận cùng bằng -e",
+      "explanation": "arrive tận cùng bằng -e nên chỉ cần thêm -d → arrived."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "My brother ___ (study) English in his room yesterday evening.",
+      "answer": "studied",
+      "accept": ["studied"],
+      "hint": "phụ âm + y → ied",
+      "explanation": "study tận cùng bằng phụ âm d + y nên đổi y thành ied → studied."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "How far is the writer's hometown from the city?",
+      "options": ["About 12 kilometres", "About 20 kilometres", "About 60 kilometres", "About 16 kilometres"],
+      "answer": 2,
+      "explanation": "Bài đọc nêu: 'It is a small village about sixty kilometres from the city.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "When did the writer and their parents arrive in the village?",
+      "options": ["On Friday night", "On Saturday morning", "On Saturday afternoon", "On Sunday morning"],
+      "answer": 1,
+      "explanation": "Bài đọc nêu: 'My parents and I arrived there on Saturday morning'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why was the village centre a bit crowded?",
+      "options": [
+        "Because there was a big festival.",
+        "Because the primary school was very big.",
+        "Because many tourists stayed there.",
+        "Because there were some new shops on the main street."
+      ],
+      "answer": 3,
+      "explanation": "Bài đọc nêu: 'there were some new shops on the main street, so the centre was a bit crowded.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What did the writer's grandmother cook for dinner?",
+      "options": [
+        "Traditional noodle soup and grilled fish",
+        "Chicken soup and fried rice",
+        "Vegetable salad and grilled meat",
+        "Fish soup and bread"
+      ],
+      "answer": 0,
+      "explanation": "Bài đọc nêu: 'My grandmother cooked traditional noodle soup and grilled fish.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer lived in the village until the age of twelve.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nói: 'When I was a child, I lived in this village until I was twelve.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The old playground near the river was very big.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói sân chơi rất nhỏ ('The playground was small')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer and their mother cleaned the table and tidied the kitchen after dinner.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nêu rõ: 'My mother and I cleaned the table and tidied the kitchen after dinner.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The family returned to the city on Sunday morning.",
+      "answer": false,
+      "explanation": "Sai. Họ quay lại thành phố vào chiều Chủ nhật ('On Sunday afternoon, we returned to the city')."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Who did Hoa visit last weekend?",
+      "options": ["Her cousins", "Her grandparents", "Her old teacher", "Her friends"],
+      "answer": 1,
+      "explanation": "Hoa nói: 'I visited my grandparents in the countryside.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Why weren't Hoa's cousins at her grandparents' house?",
+      "options": [
+        "They were on holiday.",
+        "They were sick.",
+        "They were busy with their exams.",
+        "They were at work."
+      ],
+      "answer": 2,
+      "explanation": "Hoa trả lời: 'No, they weren't. They were busy with their exams.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What did Minh do on Saturday?",
+      "options": [
+        "He cleaned his flat and tidied his desk.",
+        "He walked in the park.",
+        "He visited his hometown.",
+        "He cooked a huge lunch."
+      ],
+      "answer": 0,
+      "explanation": "Minh nói: 'On Saturday, I cleaned my flat and tidied my desk.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "It rained a little on Sunday morning in the countryside.",
+      "answer": true,
+      "explanation": "Đúng. Cuộc trò chuyện diễn ra sáng thứ Hai, và Hoa nói 'it rained a little yesterday morning' (sáng Chủ nhật)."
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "The park near Minh's neighbourhood was very quiet on Sunday morning.",
+      "answer": false,
+      "explanation": "Sai. Minh nói công viên khá đông đúc ('It was quite crowded, so I returned home')."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "How was your weekend?",
+      "explanation": "Câu hỏi thông dụng dùng was để hỏi về cuối tuần vừa rồi."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I visited my grandparents in the countryside.",
+      "explanation": "Động từ có quy tắc visited (đọc đuôi /ɪd/) kết hợp với danh từ countryside."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "We chatted for hours and laughed a lot.",
+      "explanation": "Hai động từ có quy tắc ở quá khứ đơn: chatted (gấp đôi t) và laughed (đọc /lɑːft/)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Hôm qua thời tiết rất ấm áp và có nắng.",
+      "words": ["warm", "was", "yesterday.", "The", "and", "weather", "sunny"],
+      "answer": "The weather was warm and sunny yesterday.",
+      "explanation": "Trật tự câu: Chủ ngữ (The weather) + was + tính từ (warm and sunny) + trạng từ thời gian (yesterday)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cuối tuần trước chúng tôi đã thăm quê hương của mình.",
+      "words": ["visited", "our", "weekend.", "We", "hometown", "last"],
+      "answer": "We visited our hometown last weekend.",
+      "explanation": "Cấu trúc: S + V-ed + O + cụm từ thời gian quá khứ (last weekend)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tối qua bạn có ở nhà không?",
+      "words": ["at", "last", "you", "home", "Were", "night?"],
+      "answer": "Were you at home last night?",
+      "explanation": "Câu hỏi quá khứ với to be: Were + you + nơi chốn + thời gian?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy đã sắp xếp phòng và nấu bữa tối.",
+      "words": ["and", "her", "dinner.", "She", "room", "cooked", "tidied"],
+      "answer": "She tidied her room and cooked dinner.",
+      "explanation": "Hai hành động nối tiếp trong quá khứ đều chia ở quá khứ đơn: tidied và cooked."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Ngôi làng rất yên bình cách đây mười năm.",
+      "answer": "The village was very peaceful ten years ago.",
+      "accept": [
+        "The village was very peaceful ten years ago.",
+        "The village was very peaceful 10 years ago.",
+        "Ten years ago, the village was very peaceful."
+      ],
+      "explanation": "Dùng was cho chủ ngữ số ít The village, và đặt ago sau khoảng thời gian (ten years ago)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tối qua họ không ở nhà.",
+      "answer": "They weren't at home last night.",
+      "accept": [
+        "They weren't at home last night.",
+        "They were not at home last night.",
+        "Last night, they weren't at home.",
+        "Last night, they were not at home."
+      ],
+      "explanation": "Phủ định của were là weren't / were not; tối qua là last night (không dùng giới từ)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi đã đi bộ trong công viên với bạn bè hôm qua.",
+      "answer": "I walked in the park with my friends yesterday.",
+      "accept": [
+        "I walked in the park with my friends yesterday.",
+        "I walked in the park with friends yesterday.",
+        "Yesterday, I walked in the park with my friends."
+      ],
+      "explanation": "Động từ walk thêm -ed thành walked; hôm qua là yesterday."
+    }
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "id": 6,
+  "level": "A1",
+  "title": "Free time",
+  "titleVi": "Thời gian rảnh & sở thích",
+  "objectives": [
+    "Nói về sở thích, các hoạt động giải trí cuối tuần, các tháng và các mùa trong năm",
+    "Đặt câu phủ định (don't / doesn't) và câu hỏi (Do / Does) ở thì Hiện tại đơn",
+    "Sử dụng đúng vị trí các trạng từ chỉ tần suất (always, usually, often, sometimes, never)",
+    "Hỏi và trả lời về thói quen trong thời gian rảnh của bản thân và người khác"
+  ],
+  "vocabulary": [
+    {
+      "word": "free time",
+      "ipa": "/friː taɪm/",
+      "pos": "phrase",
+      "meaning": "thời gian rảnh",
+      "example": "What do you do in your free time?",
+      "exampleVi": "Bạn làm gì trong thời gian rảnh?"
+    },
+    {
+      "word": "hobby",
+      "ipa": "/ˈhɒbi/",
+      "pos": "noun",
+      "meaning": "sở thích",
+      "example": "My favourite hobby is photography.",
+      "exampleVi": "Sở thích yêu thích nhất của tôi là nhiếp ảnh."
+    },
+    {
+      "word": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "pos": "noun",
+      "meaning": "cuối tuần",
+      "example": "I usually relax at the weekend.",
+      "exampleVi": "Tôi thường thư giãn vào cuối tuần."
+    },
+    {
+      "word": "read",
+      "ipa": "/riːd/",
+      "pos": "verb",
+      "meaning": "đọc (sách, báo)",
+      "example": "She always reads a book before bed.",
+      "exampleVi": "Cô ấy luôn đọc sách trước khi đi ngủ."
+    },
+    {
+      "word": "listen to music",
+      "ipa": "/ˈlɪsn tuː ˈmjuːzɪk/",
+      "pos": "phrase",
+      "meaning": "nghe nhạc",
+      "example": "I often listen to music in the evening.",
+      "exampleVi": "Tôi thường nghe nhạc vào buổi tối."
+    },
+    {
+      "word": "watch TV",
+      "ipa": "/wɒtʃ ˌtiːˈviː/",
+      "pos": "phrase",
+      "meaning": "xem tivi",
+      "example": "My parents sometimes watch TV after dinner.",
+      "exampleVi": "Bố mẹ tôi thỉnh thoảng xem tivi sau bữa tối."
+    },
+    {
+      "word": "play video games",
+      "ipa": "/pleɪ ˈvɪdiəʊ ɡeɪmz/",
+      "pos": "phrase",
+      "meaning": "chơi trò chơi điện tử",
+      "example": "He doesn't play video games on weekdays.",
+      "exampleVi": "Anh ấy không chơi trò chơi điện tử vào các ngày trong tuần."
+    },
+    {
+      "word": "draw",
+      "ipa": "/drɔː/",
+      "pos": "verb",
+      "meaning": "vẽ (bằng bút)",
+      "example": "My sister draws animals in her notebook.",
+      "exampleVi": "Em gái tôi vẽ các con vật trong vở của em ấy."
+    },
+    {
+      "word": "paint",
+      "ipa": "/peɪnt/",
+      "pos": "verb",
+      "meaning": "vẽ tranh (bằng màu)",
+      "example": "Does she paint pictures at the weekend?",
+      "exampleVi": "Cô ấy có vẽ tranh vào cuối tuần không?"
+    },
+    {
+      "word": "take photos",
+      "ipa": "/teɪk ˈfəʊtəʊz/",
+      "pos": "phrase",
+      "meaning": "chụp ảnh",
+      "example": "We often take photos in the park.",
+      "exampleVi": "Chúng tôi thường chụp ảnh ở công viên."
+    },
+    {
+      "word": "go shopping",
+      "ipa": "/ɡəʊ ˈʃɒpɪŋ/",
+      "pos": "phrase",
+      "meaning": "đi mua sắm",
+      "example": "They sometimes go shopping on Sundays.",
+      "exampleVi": "Họ thỉnh thoảng đi mua sắm vào các ngày Chủ nhật."
+    },
+    {
+      "word": "meet friends",
+      "ipa": "/miːt frendz/",
+      "pos": "phrase",
+      "meaning": "gặp gỡ bạn bè",
+      "example": "I usually meet friends on Saturday afternoons.",
+      "exampleVi": "Tôi thường gặp gỡ bạn bè vào chiều thứ Bảy."
+    },
+    {
+      "word": "walk",
+      "ipa": "/wɔːk/",
+      "pos": "verb",
+      "meaning": "đi bộ",
+      "example": "My grandfather walks in the park every morning.",
+      "exampleVi": "Ông tôi đi bộ trong công viên mỗi sáng."
+    },
+    {
+      "word": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "verb",
+      "meaning": "thư giãn",
+      "example": "We always relax at home on Sunday.",
+      "exampleVi": "Chúng tôi luôn thư giãn ở nhà vào Chủ nhật."
+    },
+    {
+      "word": "spring",
+      "ipa": "/sprɪŋ/",
+      "pos": "noun",
+      "meaning": "mùa xuân",
+      "example": "Spring is a beautiful season in Vietnam.",
+      "exampleVi": "Mùa xuân là một mùa đẹp ở Việt Nam."
+    },
+    {
+      "word": "summer",
+      "ipa": "/ˈsʌmə(r)/",
+      "pos": "noun",
+      "meaning": "mùa hè",
+      "example": "Students don't go to school in July in the summer.",
+      "exampleVi": "Học sinh không đi học vào tháng Bảy trong mùa hè."
+    },
+    {
+      "word": "autumn",
+      "ipa": "/ˈɔːtəm/",
+      "pos": "noun",
+      "meaning": "mùa thu",
+      "example": "My favourite season is autumn.",
+      "exampleVi": "Mùa yêu thích nhất của tôi là mùa thu."
+    },
+    {
+      "word": "winter",
+      "ipa": "/ˈwɪntə(r)/",
+      "pos": "noun",
+      "meaning": "mùa đông",
+      "example": "In winter, I usually stay at home and read.",
+      "exampleVi": "Vào mùa đông, tôi thường ở nhà và đọc sách."
+    },
+    {
+      "word": "month",
+      "ipa": "/mʌnθ/",
+      "pos": "noun",
+      "meaning": "tháng",
+      "example": "January is the first month of the year.",
+      "exampleVi": "Tháng Một là tháng đầu tiên của năm."
+    },
+    {
+      "word": "season",
+      "ipa": "/ˈsiːzn/",
+      "pos": "noun",
+      "meaning": "mùa",
+      "example": "What is your favourite season?",
+      "exampleVi": "Mùa yêu thích của bạn là gì?"
+    },
+    {
+      "word": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pos": "adverb",
+      "meaning": "luôn luôn (100%)",
+      "example": "I always listen to music on the bus.",
+      "exampleVi": "Tôi luôn nghe nhạc trên xe buýt."
+    },
+    {
+      "word": "usually",
+      "ipa": "/ˈjuːʒuəli/",
+      "pos": "adverb",
+      "meaning": "thường xuyên (80%)",
+      "example": "She usually meets her friends on Saturdays.",
+      "exampleVi": "Cô ấy thường gặp bạn bè vào các ngày thứ Bảy."
+    },
+    {
+      "word": "often",
+      "ipa": "/ˈɒfn/",
+      "pos": "adverb",
+      "meaning": "thường (60–70%)",
+      "example": "Do you often watch TV at night?",
+      "exampleVi": "Bạn có thường xem tivi vào ban đêm không?"
+    },
+    {
+      "word": "sometimes",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "pos": "adverb",
+      "meaning": "thỉnh thoảng (40%)",
+      "example": "We sometimes go shopping at the weekend.",
+      "exampleVi": "Chúng tôi thỉnh thoảng đi mua sắm vào cuối tuần."
+    },
+    {
+      "word": "never",
+      "ipa": "/ˈnevə(r)/",
+      "pos": "adverb",
+      "meaning": "không bao giờ (0%)",
+      "example": "He never plays video games.",
+      "exampleVi": "Anh ấy không bao giờ chơi trò chơi điện tử."
+    }
+  ],
+  "grammar": {
+    "title": "Thì Hiện tại đơn (Phủ định & Nghi vấn) & Trạng từ chỉ tần suất",
+    "intro": "Ở bài 5, bạn đã học câu khẳng định thì Hiện tại đơn. Trong bài này, bạn sẽ học cách nói điều mình KHÔNG làm (don't / doesn't), cách đặt câu hỏi (Do / Does) và cách dùng trạng từ chỉ tần suất để nói mức độ thường xuyên của một hoạt động.",
+    "sections": [
+      {
+        "heading": "1. Thể phủ định với don't / doesn't",
+        "explanation": "Để phủ định động từ thường ở thì Hiện tại đơn, ta thêm don't (do not) trước động từ nguyên mẫu với I/you/we/they, và thêm doesn't (does not) với he/she/it. Động từ chính luôn ở dạng nguyên mẫu (không thêm -s/-es).",
+        "table": [
+          ["Chủ ngữ", "Trợ động từ phủ định", "Động từ nguyên mẫu", "Ví dụ"],
+          ["I / You / We / They", "don't (do not)", "V", "I don't watch TV."],
+          ["He / She / It", "doesn't (does not)", "V", "She doesn't play video games."]
+        ],
+        "examples": [
+          { "en": "I don't go shopping on Mondays.", "vi": "Tôi không đi mua sắm vào thứ Hai." },
+          { "en": "They don't watch TV in the morning.", "vi": "Họ không xem tivi vào buổi sáng." },
+          { "en": "He doesn't like winter.", "vi": "Anh ấy không thích mùa đông." },
+          { "en": "My sister doesn't read newspapers.", "vi": "Chị tôi không đọc báo." }
+        ]
+      },
+      {
+        "heading": "2. Câu hỏi Yes/No với Do / Does và câu trả lời ngắn",
+        "explanation": "Đặt Do trước I/you/we/they và Does trước he/she/it ở đầu câu hỏi. Động từ chính giữ ở dạng nguyên mẫu. Khi trả lời ngắn, ta dùng lại do/don't hoặc does/doesn't.",
+        "table": [
+          ["Câu hỏi", "Trả lời Có", "Trả lời Không"],
+          ["Do you read books?", "Yes, I do.", "No, I don't."],
+          ["Does he paint pictures?", "Yes, he does.", "No, he doesn't."],
+          ["Do they meet friends on Sundays?", "Yes, they do.", "No, they don't."]
+        ],
+        "examples": [
+          { "en": "Do you listen to music every day? – Yes, I do.", "vi": "Bạn có nghe nhạc mỗi ngày không? – Có." },
+          { "en": "Does Lan take photos in her free time? – No, she doesn't.", "vi": "Lan có chụp ảnh lúc rảnh không? – Không." }
+        ]
+      },
+      {
+        "heading": "3. Câu hỏi có từ để hỏi (Wh- questions)",
+        "explanation": "Ta đặt từ để hỏi (What, Where, When, How often...) ngay trước do hoặc does theo công thức: Từ để hỏi + do/does + Chủ ngữ + V (nguyên mẫu)?",
+        "table": [
+          ["Từ để hỏi", "do / does", "Chủ ngữ", "Động từ + phần còn lại"],
+          ["What", "do", "you", "do in your free time?"],
+          ["Where", "does", "she", "meet her friends?"],
+          ["When", "do", "they", "go shopping?"]
+        ],
+        "examples": [
+          { "en": "What do you do at the weekend?", "vi": "Bạn làm gì vào cuối tuần?" },
+          { "en": "Where does Nam walk in the morning?", "vi": "Nam đi bộ ở đâu vào buổi sáng?" },
+          { "en": "How often do you watch TV?", "vi": "Bạn có thường xem tivi không?" }
+        ]
+      },
+      {
+        "heading": "4. Trạng từ chỉ tần suất (Adverbs of frequency)",
+        "explanation": "Các trạng từ always (100%), usually (80%), often (60%), sometimes (40%), never (0%) cho biết một việc xảy ra thường xuyên đến mức nào. Chúng đứng TRƯỚC động từ thường nhưng đứng SAU động từ to be.",
+        "table": [
+          ["Vị trí", "Công thức", "Ví dụ"],
+          ["Với động từ thường", "Chủ ngữ + trạng từ + V", "I usually read in the evening."],
+          ["Với động từ to be", "Chủ ngữ + am/is/are + trạng từ", "She is always happy on Fridays."]
+        ],
+        "examples": [
+          { "en": "I always relax on Sunday mornings.", "vi": "Tôi luôn thư giãn vào các sáng Chủ nhật." },
+          { "en": "He sometimes draws pictures at home.", "vi": "Anh ấy thỉnh thoảng vẽ tranh ở nhà." },
+          { "en": "We never play video games at night.", "vi": "Chúng tôi không bao giờ chơi game vào ban đêm." },
+          { "en": "Our weekends are always fun.", "vi": "Những ngày cuối tuần của chúng tôi luôn vui vẻ." }
+        ]
+      }
+    ],
+    "tips": [
+      "Sau doesn't và Does, động từ chính KHÔNG thêm -s/-es: ❌ She doesn't reads books. → ✅ She doesn't read books.",
+      "Không dùng 'no' hoặc 'not' đứng một mình trước động từ thường: ❌ I no watch TV. → ✅ I don't watch TV.",
+      "Nhớ vị trí trạng từ tần suất: đứng TRƯỚC động từ thường (I often walk...) nhưng đứng SAU to be (He is never late.).",
+      "Không dùng 'don't / doesn't' chung với 'never' vì sẽ bị phủ định kép: ❌ I don't never play games. → ✅ I never play games."
+    ]
+  },
+  "reading": {
+    "title": "Weekends in My Family",
+    "text": "Everyone in my family has a different hobby, so our weekends are always fun. On Saturday mornings, I usually wake up late and listen to music in my room. I don't play video games because I think they are boring. In the afternoon, I often meet my friends at the park. We walk and take photos together.\n\nMy older brother, Huy, doesn't like shopping, and he never goes to the mall. He always draws and paints in his free time. In summer, especially in June and July, he paints pictures of the sea.\n\nMy parents usually relax at home on Sundays. My mother often reads books, and my father sometimes watches TV in the evening. They don't go out on Sunday nights.\n\nWhat about the seasons? Our favourite season is autumn. In October, our whole family goes to the park for a long walk together.",
+    "translation": "Mọi người trong gia đình tôi đều có sở thích khác nhau, vì vậy những ngày cuối tuần của chúng tôi luôn vui vẻ. Vào các sáng thứ Bảy, tôi thường thức dậy muộn và nghe nhạc trong phòng. Tôi không chơi trò chơi điện tử vì tôi nghĩ chúng nhàm chán. Vào buổi chiều, tôi thường gặp bạn bè ở công viên. Chúng tôi đi bộ và chụp ảnh cùng nhau.\n\nAnh trai tôi, Huy, không thích mua sắm và anh ấy không bao giờ đi trung tâm thương mại. Anh ấy luôn vẽ chì và vẽ tranh màu trong thời gian rảnh. Vào mùa hè, đặc biệt là tháng Sáu và tháng Bảy, anh ấy vẽ những bức tranh về biển.\n\nBố mẹ tôi thường thư giãn ở nhà vào các ngày Chủ nhật. Mẹ tôi thường đọc sách, còn bố tôi thỉnh thoảng xem tivi vào buổi tối. Họ không ra ngoài vào tối Chủ nhật.\n\nCòn các mùa thì sao? Mùa yêu thích nhất của chúng tôi là mùa thu. Vào tháng Mười, cả gia đình tôi cùng đi bộ đường dài ở công viên."
+  },
+  "listening": {
+    "title": "What Do You Do in Your Free Time?",
+    "context": "Mai và Ben nói chuyện về sở thích, hoạt động cuối tuần và mùa yêu thích của họ.",
+    "lines": [
+      { "speaker": "Mai", "gender": "female", "text": "Hi, Ben! What do you usually do at the weekend?" },
+      { "speaker": "Ben", "gender": "male", "text": "Hi, Mai! On Saturdays, I usually meet my friends in the morning, and we walk in the park." },
+      { "speaker": "Mai", "gender": "female", "text": "Do you take photos in the park?" },
+      { "speaker": "Ben", "gender": "male", "text": "Yes, I do! Photography is my favourite hobby. What about you? Do you take photos?" },
+      { "speaker": "Mai", "gender": "female", "text": "No, I don't. I don't have a good camera. I usually read books and listen to music." },
+      { "speaker": "Ben", "gender": "male", "text": "Do you play video games?" },
+      { "speaker": "Mai", "gender": "female", "text": "No, I never play video games. Sometimes I watch TV with my parents in the evening." },
+      { "speaker": "Ben", "gender": "male", "text": "Does your sister watch TV with you too?" },
+      { "speaker": "Mai", "gender": "female", "text": "No, she doesn't. She always draws and paints in her room. She loves art!" },
+      { "speaker": "Ben", "gender": "male", "text": "That's cool! Does she go shopping with you?" },
+      { "speaker": "Mai", "gender": "female", "text": "Yes, she does. We often go shopping on Sunday afternoons." },
+      { "speaker": "Ben", "gender": "male", "text": "By the way, what is your favourite season, Mai?" },
+      { "speaker": "Mai", "gender": "female", "text": "I love spring, especially March and April. I don't like winter because it is very cold." },
+      { "speaker": "Ben", "gender": "male", "text": "I like autumn! October is my favourite month of the year." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph about your free time and hobbies. Say what you always, usually, sometimes, and never do at the weekend, and mention your favourite season.",
+    "promptVi": "Viết một đoạn văn ngắn về thời gian rảnh và sở thích của bạn. Nêu những việc bạn luôn, thường, thỉnh thoảng và không bao giờ làm vào cuối tuần, cùng mùa yêu thích của bạn.",
+    "minWords": 45,
+    "checklist": [
+      "Nêu ít nhất 3 hoạt động trong thời gian rảnh hoặc cuối tuần",
+      "Dùng ít nhất 1 câu phủ định với don't hoặc doesn't",
+      "Sử dụng ít nhất 3 trạng từ chỉ tần suất (always, usually, often, sometimes, never)",
+      "Nhắc đến mùa hoặc tháng yêu thích của bạn"
+    ],
+    "usefulPhrases": [
+      "In my free time, I usually ...",
+      "At the weekend, I always ...",
+      "I often meet my friends and ...",
+      "I sometimes ... in the evening.",
+      "I don't ... / I never ...",
+      "My favourite season is ..."
+    ],
+    "sampleAnswer": "In my free time, I usually listen to music and read books. At the weekend, I always relax on Saturday mornings. In the afternoon, I often meet my friends, and we walk in the park and take photos. I sometimes watch TV with my family on Sunday evenings. I don't go shopping very often, and I never play video games. My favourite season is autumn, especially October."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Saturday and Sunday are the ___.",
+      "options": ["weekday", "weekend", "month", "season"],
+      "answer": 1,
+      "explanation": "Thứ Bảy và Chủ nhật là 'weekend' (cuối tuần)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I often ___ with my camera in the park.",
+      "options": ["watch TV", "listen to music", "take photos", "go shopping"],
+      "answer": 2,
+      "explanation": "Với máy ảnh (camera), hoạt động phù hợp là 'take photos' (chụp ảnh)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Spring, summer, autumn, and ___ are the four seasons.",
+      "options": ["month", "hobby", "weekend", "winter"],
+      "answer": 3,
+      "explanation": "Bốn mùa trong năm là spring (xuân), summer (hè), autumn (thu), winter (đông)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "In my free time, I usually ___ books in my bedroom.",
+      "options": ["read", "walk", "meet", "listen"],
+      "answer": 0,
+      "explanation": "'read books' nghĩa là đọc sách."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Which adverb means 0% of the time?",
+      "options": ["always", "never", "often", "sometimes"],
+      "answer": 1,
+      "explanation": "'never' có nghĩa là không bao giờ (0%)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "After a busy week, I just want to stay at home and ___.",
+      "options": ["draw", "paint", "relax", "walk"],
+      "answer": 2,
+      "explanation": "'relax' nghĩa là thư giãn, nghỉ ngơi."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I often listen to ___ on my phone.",
+      "answer": "music",
+      "accept": ["music"],
+      "hint": "Cụm từ 'nghe nhạc'",
+      "explanation": "Cụm từ cố định là 'listen to music' (nghe nhạc)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "What do you do in your ___ time?",
+      "answer": "free",
+      "accept": ["free"],
+      "hint": "Cụm từ 'thời gian rảnh'",
+      "explanation": "'free time' nghĩa là thời gian rảnh."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "January is the first ___ of the year.",
+      "answer": "month",
+      "accept": ["month"],
+      "hint": "Danh từ nghĩa là 'tháng'",
+      "explanation": "Tháng Một (January) là 'month' (tháng) đầu tiên của năm."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My brother loves art. He draws and ___ pictures every weekend.",
+      "answer": "paints",
+      "accept": ["paints"],
+      "hint": "Động từ 'vẽ tranh màu' chia ngôi thứ ba số ít",
+      "explanation": "'paint pictures' là vẽ tranh màu; với chủ ngữ 'He' thêm -s thành 'paints'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I ___ watch TV in the morning.",
+      "options": ["don't", "doesn't", "not", "no"],
+      "answer": 0,
+      "explanation": "Chủ ngữ 'I' dùng trợ động từ phủ định 'don't' trước động từ thường."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She ___ play video games.",
+      "options": ["don't", "doesn't", "isn't", "no"],
+      "answer": 1,
+      "explanation": "Chủ ngữ ngôi thứ ba số ít 'She' dùng 'doesn't' trong câu phủ định."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ you like summer?",
+      "options": ["Are", "Does", "Do", "Is"],
+      "answer": 2,
+      "explanation": "Câu hỏi với động từ thường 'like' và chủ ngữ 'you' dùng trợ động từ 'Do'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Does your brother ___ books?",
+      "options": ["reads", "reading", "to read", "read"],
+      "answer": 3,
+      "explanation": "Sau trợ động từ 'Does', động từ chính luôn ở dạng nguyên mẫu: 'read'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Does Lan go shopping on Sundays? – No, she ___.",
+      "options": ["doesn't", "don't", "isn't", "does"],
+      "answer": 0,
+      "explanation": "Câu hỏi bắt đầu bằng 'Does' với chủ ngữ 'she', trả lời ngắn phủ định là 'No, she doesn't.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I go always shopping on Sunday.",
+        "I always go shopping on Sunday.",
+        "Always I go shopping on Sunday.",
+        "I go shopping always on Sunday."
+      ],
+      "answer": 1,
+      "explanation": "Trạng từ tần suất 'always' đứng TRƯỚC động từ thường 'go'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He always is happy at the weekend.",
+        "He is happy always at the weekend.",
+        "He is always happy at the weekend.",
+        "Always he is happy at the weekend."
+      ],
+      "answer": 2,
+      "explanation": "Trạng từ tần suất 'always' đứng SAU động từ to be ('is')."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Where ___ they meet their friends?",
+      "options": ["does", "are", "is", "do"],
+      "answer": 3,
+      "explanation": "Câu hỏi Wh- với chủ ngữ số nhiều 'they' và động từ thường 'meet' dùng 'do'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "He ___ (not / like) winter because it is cold.",
+      "answer": "doesn't like",
+      "accept": ["doesn't like", "does not like"],
+      "hint": "Phủ định với chủ ngữ 'He'",
+      "explanation": "Với 'He', ta dùng 'doesn't' + động từ nguyên mẫu 'like'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ your sister paint pictures in her free time?",
+      "answer": "Does",
+      "accept": ["Does"],
+      "hint": "Trợ động từ cho chủ ngữ số ít 'your sister'",
+      "explanation": "Chủ ngữ 'your sister' là ngôi thứ ba số ít nên câu hỏi bắt đầu bằng 'Does'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "We ___ (not / go) out on Sunday nights.",
+      "answer": "don't go",
+      "accept": ["don't go", "do not go"],
+      "hint": "Phủ định với chủ ngữ 'We'",
+      "explanation": "Với chủ ngữ 'We', ta dùng 'don't' + động từ nguyên mẫu 'go'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "What ___ you do at the weekend?",
+      "answer": "do",
+      "accept": ["do"],
+      "hint": "Trợ động từ cho chủ ngữ 'you'",
+      "explanation": "Câu hỏi Wh- với 'you' và động từ thường 'do' cần trợ động từ 'do'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What does the writer usually do on Saturday mornings?",
+      "options": [
+        "Wakes up late and listens to music",
+        "Plays video games",
+        "Goes shopping at the mall",
+        "Paints pictures of the sea"
+      ],
+      "answer": 0,
+      "explanation": "Bài đọc viết: 'On Saturday mornings, I usually wake up late and listen to music in my room.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Why doesn't the writer play video games?",
+      "options": [
+        "Because they are expensive.",
+        "Because the writer thinks they are boring.",
+        "Because the writer doesn't have a computer.",
+        "Because the writer is always busy."
+      ],
+      "answer": 1,
+      "explanation": "Bài đọc nêu rõ: 'I don't play video games because I think they are boring.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is Huy's hobby?",
+      "options": ["Going shopping", "Watching TV", "Drawing and painting", "Taking photos"],
+      "answer": 2,
+      "explanation": "Bài đọc nói về Huy: 'He always draws and paints in his free time.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What does the writer's mother often do on Sundays?",
+      "options": ["Goes to the mall", "Watches TV", "Walks in the park", "Reads books"],
+      "answer": 3,
+      "explanation": "Bài đọc viết: 'My mother often reads books'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is the family's favourite season?",
+      "options": ["Autumn", "Spring", "Summer", "Winter"],
+      "answer": 0,
+      "explanation": "Đoạn cuối bài đọc viết: 'Our favourite season is autumn.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer often meets friends at the park on Saturday afternoons.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nói: 'In the afternoon, I often meet my friends at the park.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Huy sometimes goes to the mall.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói Huy không bao giờ đi trung tâm thương mại ('he never goes to the mall')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "The writer's parents go out on Sunday nights.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: 'They don't go out on Sunday nights.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Ben's favourite hobby?",
+      "options": ["Reading books", "Photography", "Playing video games", "Painting"],
+      "answer": 1,
+      "explanation": "Ben nói: 'Photography is my favourite hobby.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What does Mai's sister always do in her room?",
+      "options": ["Watches TV", "Listens to music", "Draws and paints", "Reads books"],
+      "answer": 2,
+      "explanation": "Mai nói về em/chị gái: 'She always draws and paints in her room.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Ben's favourite month of the year?",
+      "options": ["March", "April", "July", "October"],
+      "answer": 3,
+      "explanation": "Ben nói ở cuối bài: 'October is my favourite month of the year.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Mai never plays video games.",
+      "answer": true,
+      "explanation": "Đúng. Mai nói: 'No, I never play video games.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Mai likes winter because it is cold.",
+      "answer": false,
+      "explanation": "Sai. Mai nói cô ấy không thích mùa đông ('I don't like winter because it is very cold.')."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "What do you usually do at the weekend?",
+      "explanation": "Câu hỏi Hiện tại đơn với trạng từ tần suất 'usually' đứng trước động từ 'do'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "No, I never play video games.",
+      "explanation": "Trạng từ 'never' đứng trước động từ thường 'play'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "October is my favourite month of the year.",
+      "explanation": "Tên tháng 'October' luôn viết hoa chữ cái đầu."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi không xem tivi vào buổi sáng.",
+      "words": ["TV", "don't", "morning.", "watch", "in", "I", "the"],
+      "answer": "I don't watch TV in the morning.",
+      "explanation": "Câu phủ định với 'I': I + don't + watch TV + in the morning."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn có thường nghe nhạc không?",
+      "words": ["often", "Do", "music?", "listen", "you", "to"],
+      "answer": "Do you often listen to music?",
+      "explanation": "Câu hỏi Yes/No: Do + you + often + listen to music?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh ấy không bao giờ chơi trò chơi điện tử.",
+      "words": ["video", "plays", "He", "games.", "never"],
+      "answer": "He never plays video games.",
+      "explanation": "'never' đứng trước động từ thường 'plays' (chia thêm -s theo chủ ngữ He)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy có đi mua sắm vào Chủ nhật không?",
+      "words": ["shopping", "on", "Does", "go", "Sundays?", "she"],
+      "answer": "Does she go shopping on Sundays?",
+      "explanation": "Câu hỏi với 'she': Does + she + go (nguyên mẫu) + shopping + on Sundays?"
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi thường đọc sách vào cuối tuần.",
+      "answer": "I usually read books at the weekend.",
+      "accept": [
+        "I usually read books at the weekend.",
+        "I usually read books on the weekend.",
+        "I usually read books on weekends.",
+        "I often read books at the weekend.",
+        "I often read books on weekends."
+      ],
+      "explanation": "'thường' dùng 'usually' hoặc 'often' đứng trước động từ 'read'; cuối tuần là 'at the weekend' / 'on weekends'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy không thích mùa đông.",
+      "answer": "She doesn't like winter.",
+      "accept": [
+        "She doesn't like winter.",
+        "She does not like winter."
+      ],
+      "explanation": "Câu phủ định với 'She' dùng 'doesn't' + động từ nguyên mẫu 'like'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Bạn làm gì trong thời gian rảnh?",
+      "answer": "What do you do in your free time?",
+      "accept": [
+        "What do you do in your free time?",
+        "What do you do in free time?"
+      ],
+      "explanation": "Cấu trúc hỏi sở thích quen thuộc: 'What do you do in your free time?'."
+    }
+  ]
+}

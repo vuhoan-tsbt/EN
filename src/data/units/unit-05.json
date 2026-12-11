@@ -1,0 +1,690 @@
+{
+  "id": 5,
+  "level": "A1",
+  "title": "My daily routine",
+  "titleVi": "Thói quen hằng ngày",
+  "objectives": [
+    "Mô tả các hoạt động sinh hoạt hằng ngày bằng tiếng Anh",
+    "Nói giờ giấc cơ bản và các buổi trong ngày, các ngày trong tuần",
+    "Chia động từ ở thì Hiện tại đơn thể khẳng định (thêm -s/-es đúng quy tắc)",
+    "Sử dụng đúng các giới từ chỉ thời gian at, on, in"
+  ],
+  "vocabulary": [
+    {
+      "word": "wake up",
+      "ipa": "/weɪk ʌp/",
+      "pos": "phrasal verb",
+      "meaning": "tỉnh giấc, thức dậy",
+      "example": "I wake up at six o'clock every morning.",
+      "exampleVi": "Tôi tỉnh giấc lúc sáu giờ mỗi sáng."
+    },
+    {
+      "word": "get up",
+      "ipa": "/ɡet ʌp/",
+      "pos": "phrasal verb",
+      "meaning": "thức dậy (ra khỏi giường)",
+      "example": "She gets up at half past six.",
+      "exampleVi": "Cô ấy thức dậy lúc sáu giờ rưỡi."
+    },
+    {
+      "word": "have a shower",
+      "ipa": "/hæv ə ˈʃaʊə(r)/",
+      "pos": "phrase",
+      "meaning": "tắm vòi sen",
+      "example": "He has a shower in the morning.",
+      "exampleVi": "Anh ấy tắm vòi sen vào buổi sáng."
+    },
+    {
+      "word": "brush",
+      "ipa": "/brʌʃ/",
+      "pos": "verb",
+      "meaning": "đánh (răng), chải (tóc)",
+      "example": "I brush my teeth after breakfast.",
+      "exampleVi": "Tôi đánh răng sau bữa sáng."
+    },
+    {
+      "word": "get dressed",
+      "ipa": "/ɡet drest/",
+      "pos": "phrase",
+      "meaning": "mặc quần áo",
+      "example": "Tom gets dressed at seven o'clock.",
+      "exampleVi": "Tom mặc quần áo lúc bảy giờ."
+    },
+    {
+      "word": "have breakfast",
+      "ipa": "/hæv ˈbrekfəst/",
+      "pos": "phrase",
+      "meaning": "ăn sáng",
+      "example": "We have breakfast together at home.",
+      "exampleVi": "Chúng tôi ăn sáng cùng nhau ở nhà."
+    },
+    {
+      "word": "go to work",
+      "ipa": "/ɡəʊ tuː wɜːk/",
+      "pos": "phrase",
+      "meaning": "đi làm",
+      "example": "My father goes to work at half past seven.",
+      "exampleVi": "Bố tôi đi làm lúc bảy giờ rưỡi."
+    },
+    {
+      "word": "go to school",
+      "ipa": "/ɡəʊ tuː skuːl/",
+      "pos": "phrase",
+      "meaning": "đi học",
+      "example": "The children go to school on weekdays.",
+      "exampleVi": "Bọn trẻ đi học vào các ngày trong tuần."
+    },
+    {
+      "word": "start",
+      "ipa": "/stɑːt/",
+      "pos": "verb",
+      "meaning": "bắt đầu",
+      "example": "My English class starts at eight o'clock.",
+      "exampleVi": "Lớp tiếng Anh của tôi bắt đầu lúc tám giờ."
+    },
+    {
+      "word": "finish",
+      "ipa": "/ˈfɪnɪʃ/",
+      "pos": "verb",
+      "meaning": "kết thúc, hoàn thành",
+      "example": "She finishes work at five o'clock.",
+      "exampleVi": "Cô ấy tan làm lúc năm giờ."
+    },
+    {
+      "word": "have lunch",
+      "ipa": "/hæv lʌntʃ/",
+      "pos": "phrase",
+      "meaning": "ăn trưa",
+      "example": "I have lunch at quarter past twelve.",
+      "exampleVi": "Tôi ăn trưa lúc mười hai giờ mười lăm."
+    },
+    {
+      "word": "go home",
+      "ipa": "/ɡəʊ həʊm/",
+      "pos": "phrase",
+      "meaning": "về nhà",
+      "example": "They go home in the afternoon.",
+      "exampleVi": "Họ về nhà vào buổi chiều."
+    },
+    {
+      "word": "cook",
+      "ipa": "/kʊk/",
+      "pos": "verb",
+      "meaning": "nấu ăn",
+      "example": "My mother cooks dinner at six o'clock.",
+      "exampleVi": "Mẹ tôi nấu bữa tối lúc sáu giờ."
+    },
+    {
+      "word": "have dinner",
+      "ipa": "/hæv ˈdɪnə(r)/",
+      "pos": "phrase",
+      "meaning": "ăn tối",
+      "example": "Our family has dinner at seven o'clock.",
+      "exampleVi": "Gia đình chúng tôi ăn tối lúc bảy giờ."
+    },
+    {
+      "word": "study",
+      "ipa": "/ˈstʌdi/",
+      "pos": "verb",
+      "meaning": "học, ôn bài",
+      "example": "Linh studies English in the evening.",
+      "exampleVi": "Linh học tiếng Anh vào buổi tối."
+    },
+    {
+      "word": "go to bed",
+      "ipa": "/ɡəʊ tuː bed/",
+      "pos": "phrase",
+      "meaning": "đi ngủ",
+      "example": "I go to bed at half past ten.",
+      "exampleVi": "Tôi đi ngủ lúc mười giờ rưỡi."
+    },
+    {
+      "word": "o'clock",
+      "ipa": "/əˈklɒk/",
+      "pos": "adverb",
+      "meaning": "giờ đúng",
+      "example": "It is nine o'clock now.",
+      "exampleVi": "Bây giờ là chín giờ đúng."
+    },
+    {
+      "word": "half past",
+      "ipa": "/hɑːf pɑːst/",
+      "pos": "phrase",
+      "meaning": "giờ rưỡi (30 phút qua)",
+      "example": "My class starts at half past eight.",
+      "exampleVi": "Lớp học của tôi bắt đầu lúc tám giờ rưỡi."
+    },
+    {
+      "word": "quarter past",
+      "ipa": "/ˈkwɔːtə(r) pɑːst/",
+      "pos": "phrase",
+      "meaning": "giờ mười lăm (15 phút qua)",
+      "example": "He wakes up at quarter past six.",
+      "exampleVi": "Anh ấy tỉnh giấc lúc sáu giờ mười lăm."
+    },
+    {
+      "word": "morning",
+      "ipa": "/ˈmɔːnɪŋ/",
+      "pos": "noun",
+      "meaning": "buổi sáng",
+      "example": "I have breakfast in the morning.",
+      "exampleVi": "Tôi ăn sáng vào buổi sáng."
+    },
+    {
+      "word": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "pos": "noun",
+      "meaning": "buổi chiều",
+      "example": "She finishes school at four in the afternoon.",
+      "exampleVi": "Cô ấy tan học lúc bốn giờ chiều."
+    },
+    {
+      "word": "evening",
+      "ipa": "/ˈiːvnɪŋ/",
+      "pos": "noun",
+      "meaning": "buổi tối",
+      "example": "We have dinner in the evening.",
+      "exampleVi": "Chúng tôi ăn tối vào buổi tối."
+    },
+    {
+      "word": "night",
+      "ipa": "/naɪt/",
+      "pos": "noun",
+      "meaning": "ban đêm",
+      "example": "He studies at night.",
+      "exampleVi": "Anh ấy học bài vào ban đêm."
+    },
+    {
+      "word": "weekday",
+      "ipa": "/ˈwiːkdeɪ/",
+      "pos": "noun",
+      "meaning": "ngày trong tuần (thứ Hai đến thứ Sáu)",
+      "example": "I get up early on weekdays.",
+      "exampleVi": "Tôi thức dậy sớm vào các ngày trong tuần."
+    },
+    {
+      "word": "Monday",
+      "ipa": "/ˈmʌndeɪ/",
+      "pos": "noun",
+      "meaning": "thứ Hai",
+      "example": "Monday is a busy day at work.",
+      "exampleVi": "Thứ Hai là một ngày bận rộn ở chỗ làm."
+    }
+  ],
+  "grammar": {
+    "title": "Thì Hiện tại đơn (Khẳng định) & Giới từ chỉ thời gian (at, on, in)",
+    "intro": "Chúng ta dùng thì Hiện tại đơn (Present Simple) để nói về thói quen hằng ngày và các hoạt động lặp đi lặp lại. Bên cạnh đó, các giới từ at, on, in giúp bạn nói chính xác thời điểm một việc diễn ra (mấy giờ, thứ mấy, buổi nào).",
+    "sections": [
+      {
+        "heading": "1. Thì Hiện tại đơn – Thể khẳng định",
+        "explanation": "Với chủ ngữ I, you, we, they và danh từ số nhiều, ta giữ nguyên động từ. Với chủ ngữ ngôi thứ ba số ít (he, she, it hoặc tên một người), ta thêm -s hoặc -es vào sau động từ.",
+        "table": [
+          ["Chủ ngữ", "Động từ", "Ví dụ"],
+          ["I / You / We / They", "V (nguyên mẫu)", "I work in an office."],
+          ["He / She / It", "V-s / V-es", "She works in a hospital."]
+        ],
+        "examples": [
+          { "en": "I get up at six o'clock.", "vi": "Tôi thức dậy lúc sáu giờ." },
+          { "en": "They start school at half past seven.", "vi": "Họ bắt đầu học lúc bảy giờ rưỡi." },
+          { "en": "He cooks dinner every evening.", "vi": "Anh ấy nấu bữa tối mỗi buổi tối." },
+          { "en": "My sister goes to work at eight o'clock.", "vi": "Chị tôi đi làm lúc tám giờ." }
+        ]
+      },
+      {
+        "heading": "2. Quy tắc thêm -s / -es cho ngôi thứ ba số ít",
+        "explanation": "Phần lớn động từ chỉ cần thêm -s. Tuy nhiên, nếu động từ tận cùng bằng -o, -ch, -sh, -s, -x thì thêm -es; nếu tận cùng bằng phụ âm + y thì đổi y thành -ies. Riêng động từ have biến đổi bất quy tắc thành has.",
+        "table": [
+          ["Quy tắc", "Động từ gốc", "Ngôi he / she / it"],
+          ["Thông thường: + s", "work, cook, start", "works, cooks, starts"],
+          ["Tận cùng -o, -ch, -sh, -s, -x: + es", "go, brush, finish", "goes, brushes, finishes"],
+          ["Phụ âm + y: đổi y → ies", "study", "studies"],
+          ["Bất quy tắc", "have", "has"]
+        ],
+        "examples": [
+          { "en": "Lan brushes her teeth at half past six.", "vi": "Lan đánh răng lúc sáu giờ rưỡi." },
+          { "en": "He finishes work at five o'clock.", "vi": "Anh ấy tan làm lúc năm giờ." },
+          { "en": "Nam studies English at night.", "vi": "Nam học tiếng Anh vào ban đêm." },
+          { "en": "She has breakfast at seven o'clock.", "vi": "Cô ấy ăn sáng lúc bảy giờ." }
+        ]
+      },
+      {
+        "heading": "3. Giới từ chỉ thời gian: at, on, in",
+        "explanation": "Dùng at cho giờ cụ thể và cụm 'at night'. Dùng on cho các ngày trong tuần (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday) và cụm 'on weekdays'. Dùng in cho các buổi trong ngày (morning, afternoon, evening).",
+        "table": [
+          ["Giới từ", "Cách dùng", "Ví dụ"],
+          ["at", "Giờ cụ thể, ban đêm", "at 7 o'clock, at half past six, at night"],
+          ["on", "Các ngày trong tuần, ngày cụ thể", "on Monday, on Fridays, on weekdays"],
+          ["in", "Các buổi trong ngày", "in the morning, in the afternoon, in the evening"]
+        ],
+        "examples": [
+          { "en": "I wake up at quarter past six.", "vi": "Tôi tỉnh giấc lúc sáu giờ mười lăm." },
+          { "en": "We have English class on Mondays.", "vi": "Chúng tôi có lớp tiếng Anh vào các ngày thứ Hai." },
+          { "en": "She goes home in the afternoon.", "vi": "Cô ấy về nhà vào buổi chiều." },
+          { "en": "He goes to bed at ten o'clock at night.", "vi": "Anh ấy đi ngủ lúc mười giờ đêm." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt rất hay quên thêm -s/-es với chủ ngữ he/she/it: ❌ She work at a bank. → ✅ She works at a bank.",
+      "Động từ 'have' khi đi với he/she/it là 'has', KHÔNG phải 'haves': ❌ He haves lunch at 12. → ✅ He has lunch at 12.",
+      "Nhớ cụm cố định 'at night' (không dùng 'in the night') và 'on Monday' (không dùng 'in Monday').",
+      "Với 'go home', không dùng 'to': ❌ I go to home at 5. → ✅ I go home at 5."
+    ]
+  },
+  "reading": {
+    "title": "Minh's Busy Weekdays",
+    "text": "Minh is twenty-four years old. He is an office worker in Da Nang, and he lives with his younger sister, Lan. On weekdays, Minh's day is very busy.\n\nMinh wakes up at six o'clock in the morning. He gets up at quarter past six, has a shower, and brushes his teeth. After that, he gets dressed. At half past six, Minh and Lan have breakfast together. Lan is a student, and she goes to school at seven o'clock.\n\nMinh goes to work at half past seven. He starts work at eight o'clock. At twelve o'clock, he has lunch with his friends at a small café near his office. He finishes work at five o'clock in the afternoon and goes home at half past five.\n\nIn the evening, Minh cooks dinner at six o'clock. Minh and Lan have dinner at seven o'clock. On Mondays and Wednesdays, Minh studies English for one hour. At night, he goes to bed at half past ten.",
+    "translation": "Minh hai mươi bốn tuổi. Anh ấy là nhân viên văn phòng ở Đà Nẵng và sống cùng em gái là Lan. Vào các ngày trong tuần, một ngày của Minh rất bận rộn.\n\nMinh tỉnh giấc lúc sáu giờ sáng. Anh ấy thức dậy lúc sáu giờ mười lăm, tắm vòi sen và đánh răng. Sau đó, anh ấy mặc quần áo. Lúc sáu giờ rưỡi, Minh và Lan ăn sáng cùng nhau. Lan là học sinh và cô bé đi học lúc bảy giờ.\n\nMinh đi làm lúc bảy giờ rưỡi. Anh ấy bắt đầu làm việc lúc tám giờ. Lúc mười hai giờ, anh ấy ăn trưa cùng bạn bè ở một quán cà phê nhỏ gần văn phòng. Anh ấy tan làm lúc năm giờ chiều và về nhà lúc năm giờ rưỡi.\n\nVào buổi tối, Minh nấu bữa tối lúc sáu giờ. Minh và Lan ăn tối lúc bảy giờ. Vào các ngày thứ Hai và thứ Tư, Minh học tiếng Anh trong một tiếng. Vào ban đêm, anh ấy đi ngủ lúc mười giờ rưỡi."
+  },
+  "listening": {
+    "title": "A Normal Weekday",
+    "context": "Anna và Tom trò chuyện về thói quen sinh hoạt vào các ngày trong tuần.",
+    "lines": [
+      { "speaker": "Anna", "gender": "female", "text": "Hi, Tom! You look tired today." },
+      { "speaker": "Tom", "gender": "male", "text": "Hi, Anna. Yes, Monday is always a busy day for me." },
+      { "speaker": "Anna", "gender": "female", "text": "What is your morning routine like?" },
+      { "speaker": "Tom", "gender": "male", "text": "I wake up at quarter past six and get up at half past six." },
+      { "speaker": "Anna", "gender": "female", "text": "That is early! I get up at seven o'clock." },
+      { "speaker": "Tom", "gender": "male", "text": "Then I have a shower, get dressed, and have breakfast at seven o'clock." },
+      { "speaker": "Anna", "gender": "female", "text": "What time is your first class? Wait, you are a teacher, right?" },
+      { "speaker": "Tom", "gender": "male", "text": "Yes, I am. I go to school at half past seven, and my first class starts at eight o'clock." },
+      { "speaker": "Anna", "gender": "female", "text": "What time is your lunch break?" },
+      { "speaker": "Tom", "gender": "male", "text": "I have lunch at half past twelve. Then I finish work at four o'clock in the afternoon." },
+      { "speaker": "Anna", "gender": "female", "text": "That is nice! I finish work at half past five and go home at six." },
+      { "speaker": "Tom", "gender": "male", "text": "In the evening, I cook dinner and study Spanish for an hour. I go to bed at ten o'clock at night." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph about your daily routine on weekdays. Include the times you get up, go to work or school, have meals, and go to bed.",
+    "promptVi": "Viết một đoạn văn ngắn về thói quen hằng ngày của bạn vào các ngày trong tuần. Nêu rõ thời gian bạn thức dậy, đi làm hoặc đi học, ăn các bữa và đi ngủ.",
+    "minWords": 40,
+    "checklist": [
+      "Nêu thời gian thức dậy và các hoạt động buổi sáng",
+      "Nêu giờ đi làm / đi học và giờ tan làm / tan học",
+      "Nêu ít nhất 2 hoạt động vào buổi tối hoặc ban đêm",
+      "Dùng đúng giới từ at, on, in và thì Hiện tại đơn"
+    ],
+    "usefulPhrases": [
+      "On weekdays, I wake up at ...",
+      "I get up at ... and have a shower.",
+      "I have breakfast at ...",
+      "I go to work / school at ...",
+      "I finish work / school at ...",
+      "In the evening, I cook dinner and ...",
+      "At night, I go to bed at ..."
+    ],
+    "sampleAnswer": "On weekdays, I wake up at six o'clock in the morning. I get up at quarter past six, brush my teeth, and get dressed. I have breakfast at half past six and go to work at seven o'clock. I start work at eight o'clock and have lunch at twelve. I finish work at five o'clock in the afternoon and go home. In the evening, I cook dinner and study English. I go to bed at half past ten at night."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "I ___ at six o'clock and get out of bed at quarter past six.",
+      "options": ["wake up", "go to bed", "have dinner", "go home"],
+      "answer": 0,
+      "explanation": "'wake up' nghĩa là tỉnh giấc (mở mắt), trước khi ra khỏi giường (get up)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "After I have a shower, I ___ my teeth.",
+      "options": ["cook", "brush", "start", "finish"],
+      "answer": 1,
+      "explanation": "Cụm từ đúng là 'brush my teeth' (đánh răng)."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "It is 7:30. It is ___ seven.",
+      "options": ["o'clock", "quarter past", "half past", "morning"],
+      "answer": 2,
+      "explanation": "7:30 là bảy giờ rưỡi, tiếng Anh nói là 'half past seven'."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "We ___ at twelve o'clock at school.",
+      "options": ["have breakfast", "have dinner", "go to bed", "have lunch"],
+      "answer": 3,
+      "explanation": "Lúc 12 giờ trưa là bữa trưa: 'have lunch'."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "It is 8:15. It is ___ eight.",
+      "options": ["quarter past", "half past", "o'clock", "weekday"],
+      "answer": 0,
+      "explanation": "8:15 (mười lăm phút qua tám giờ) là 'quarter past eight'."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Monday, Tuesday, Wednesday, Thursday, and Friday are ___.",
+      "options": ["mornings", "weekdays", "evenings", "nights"],
+      "answer": 1,
+      "explanation": "Từ thứ Hai đến thứ Sáu gọi là 'weekdays' (các ngày trong tuần)."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "In the evening, my mother ___ dinner for our family.",
+      "answer": "cooks",
+      "accept": ["cooks"],
+      "hint": "Động từ 'nấu ăn' chia ngôi thứ ba số ít",
+      "explanation": "'cook dinner' là nấu bữa tối; chủ ngữ 'my mother' là số ít nên thêm -s thành 'cooks'."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "I finish work at five ___ in the afternoon.",
+      "answer": "o'clock",
+      "accept": ["o'clock"],
+      "hint": "Từ chỉ giờ đúng",
+      "explanation": "'five o'clock' nghĩa là năm giờ đúng."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "At ten o'clock at night, I go to ___.",
+      "answer": "bed",
+      "accept": ["bed"],
+      "hint": "Cụm từ 'đi ngủ'",
+      "explanation": "Cụm từ 'go to bed' nghĩa là đi ngủ."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "She gets ___ at half past six, then she has breakfast.",
+      "answer": "dressed",
+      "accept": ["dressed"],
+      "hint": "Cụm từ 'mặc quần áo'",
+      "explanation": "Cụm từ 'get dressed' nghĩa là mặc quần áo."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "She ___ in a hospital.",
+      "options": ["work", "works", "workes", "working"],
+      "answer": 1,
+      "explanation": "Chủ ngữ 'She' là ngôi thứ ba số ít, động từ 'work' thêm -s thành 'works'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My brother ___ to school at seven o'clock.",
+      "options": ["go", "gos", "goes", "going"],
+      "answer": 2,
+      "explanation": "Động từ 'go' tận cùng bằng -o nên thêm -es thành 'goes' với chủ ngữ số ít 'My brother'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "He ___ breakfast at half past six.",
+      "options": ["have", "haves", "is have", "has"],
+      "answer": 3,
+      "explanation": "'have' là động từ bất quy tắc ở ngôi thứ ba số ít: 'he has'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Lan ___ English every evening.",
+      "options": ["studies", "studys", "study", "studyes"],
+      "answer": 0,
+      "explanation": "'study' tận cùng bằng phụ âm d + y nên đổi y thành -ies: 'studies'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "I wake up ___ six o'clock.",
+      "options": ["in", "at", "on", "to"],
+      "answer": 1,
+      "explanation": "Trước giờ cụ thể (six o'clock), ta dùng giới từ 'at'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "We have English class ___ Mondays.",
+      "options": ["at", "in", "on", "for"],
+      "answer": 2,
+      "explanation": "Trước các ngày trong tuần (Monday, Mondays), ta dùng giới từ 'on'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "He goes to bed at ten o'clock ___ night.",
+      "options": ["in", "on", "to", "at"],
+      "answer": 3,
+      "explanation": "Cụm từ cố định chỉ ban đêm là 'at night'."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My parents ___ home at six o'clock.",
+      "options": ["go", "goes", "to go", "going"],
+      "answer": 0,
+      "explanation": "Chủ ngữ 'My parents' là số nhiều nên động từ giữ nguyên là 'go'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Tom ___ (finish) work at five o'clock.",
+      "answer": "finishes",
+      "accept": ["finishes"],
+      "hint": "Tận cùng bằng -sh, thêm -es",
+      "explanation": "Động từ 'finish' tận cùng bằng -sh nên thêm -es thành 'finishes' với chủ ngữ 'Tom'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "She ___ (brush) her teeth in the morning.",
+      "answer": "brushes",
+      "accept": ["brushes"],
+      "hint": "Tận cùng bằng -sh, thêm -es",
+      "explanation": "Động từ 'brush' tận cùng bằng -sh nên thêm -es thành 'brushes' với chủ ngữ 'She'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "I have a shower ___ the morning.",
+      "answer": "in",
+      "accept": ["in"],
+      "hint": "Giới từ đi với 'the morning'",
+      "explanation": "Với các buổi trong ngày (morning, afternoon, evening), ta dùng giới từ 'in'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "My sister ___ (have) a shower at seven o'clock.",
+      "answer": "has",
+      "accept": ["has"],
+      "hint": "Dạng ngôi thứ ba số ít của 'have'",
+      "explanation": "Chủ ngữ 'My sister' là số ít nên 'have' đổi thành 'has'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is Minh's job?",
+      "options": ["He is a student.", "He is an office worker.", "He is a teacher.", "He is a chef."],
+      "answer": 1,
+      "explanation": "Bài đọc nêu rõ: 'He is an office worker in Da Nang'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What time does Minh get up on weekdays?",
+      "options": ["At 6:00", "At 6:30", "At 6:15", "At 7:00"],
+      "answer": 2,
+      "explanation": "Bài đọc nói: 'He gets up at quarter past six' (6:15)."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where does Minh have lunch?",
+      "options": ["At home", "At school", "In his office", "At a small café near his office"],
+      "answer": 3,
+      "explanation": "Bài đọc viết: 'he has lunch with his friends at a small café near his office'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What time does Minh finish work?",
+      "options": ["At 5:00 in the afternoon", "At 5:30 in the afternoon", "At 4:00 in the afternoon", "At 6:00 in the evening"],
+      "answer": 0,
+      "explanation": "Bài đọc nói: 'He finishes work at five o'clock in the afternoon'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "When does Minh study English?",
+      "options": ["Every morning", "On Mondays and Wednesdays", "On Tuesdays and Fridays", "At twelve o'clock"],
+      "answer": 1,
+      "explanation": "Bài đọc nêu: 'On Mondays and Wednesdays, Minh studies English for one hour.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh lives with his older brother.",
+      "answer": false,
+      "explanation": "Sai. Minh sống cùng em gái là Lan ('he lives with his younger sister, Lan')."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Lan goes to school at seven o'clock.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc viết: 'she goes to school at seven o'clock'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minh goes to bed at ten o'clock.",
+      "answer": false,
+      "explanation": "Sai. Minh đi ngủ lúc 10 giờ rưỡi ('he goes to bed at half past ten')."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What time does Tom get up?",
+      "options": ["At 6:15", "At 6:30", "At 7:00", "At 7:30"],
+      "answer": 1,
+      "explanation": "Tom nói: 'I wake up at quarter past six and get up at half past six' (6:30)."
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Tom's job?",
+      "options": ["An office worker", "A student", "A teacher", "A doctor"],
+      "answer": 2,
+      "explanation": "Anna hỏi 'you are a teacher, right?' và Tom đáp 'Yes, I am.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What time does Tom finish work?",
+      "options": ["At 5:30", "At 6:00", "At 5:00", "At 4:00"],
+      "answer": 3,
+      "explanation": "Tom nói: 'I finish work at four o'clock in the afternoon.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Anna gets up at seven o'clock.",
+      "answer": true,
+      "explanation": "Đúng. Anna nói: 'I get up at seven o'clock.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "In the evening, Tom studies French.",
+      "answer": false,
+      "explanation": "Sai. Tom học tiếng Tây Ban Nha ('study Spanish for an hour')."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I get up at half past six.",
+      "explanation": "'half past six' là sáu giờ rưỡi; dùng giới từ 'at' trước giờ."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "My first class starts at eight o'clock.",
+      "explanation": "Chủ ngữ số ít 'My first class' đi với 'starts'."
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "I go to bed at ten o'clock at night.",
+      "explanation": "Chú ý cụm 'go to bed' và 'at night'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Tôi thức dậy lúc sáu giờ.",
+      "words": ["six", "at", "get", "I", "up", "o'clock."],
+      "answer": "I get up at six o'clock.",
+      "explanation": "Trật tự câu: Chủ ngữ (I) + động từ (get up) + thời gian (at six o'clock)."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Cô ấy đi làm vào buổi sáng.",
+      "words": ["goes", "morning.", "in", "to", "She", "the", "work"],
+      "answer": "She goes to work in the morning.",
+      "explanation": "Chủ ngữ 'She' đi với 'goes to work', theo sau là 'in the morning'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh ấy ăn trưa lúc mười hai giờ rưỡi.",
+      "words": ["at", "lunch", "past", "has", "He", "twelve.", "half"],
+      "answer": "He has lunch at half past twelve.",
+      "explanation": "Chủ ngữ 'He' đi với 'has lunch', giờ rưỡi là 'at half past twelve'."
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Chúng tôi về nhà vào lúc năm giờ.",
+      "words": ["at", "home", "We", "o'clock.", "go", "five"],
+      "answer": "We go home at five o'clock.",
+      "explanation": "Nhớ dùng 'go home' (không có 'to') + 'at five o'clock'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi ăn sáng lúc bảy giờ.",
+      "answer": "I have breakfast at seven o'clock.",
+      "accept": [
+        "I have breakfast at seven o'clock.",
+        "I have breakfast at 7 o'clock.",
+        "I have breakfast at 7.",
+        "I have breakfast at seven."
+      ],
+      "explanation": "'ăn sáng' là 'have breakfast', trước giờ dùng 'at'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Anh ấy học tiếng Anh vào buổi tối.",
+      "answer": "He studies English in the evening.",
+      "accept": [
+        "He studies English in the evening.",
+        "He studies English in the evenings."
+      ],
+      "explanation": "Với 'He', động từ 'study' chia thành 'studies'; buổi tối là 'in the evening'."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy đi ngủ lúc mười giờ rưỡi đêm.",
+      "answer": "She goes to bed at half past ten at night.",
+      "accept": [
+        "She goes to bed at half past ten at night.",
+        "She goes to bed at half past 10 at night.",
+        "She goes to bed at 10:30 at night.",
+        "She goes to bed at half past ten."
+      ],
+      "explanation": "'đi ngủ' với 'She' là 'She goes to bed', 10:30 là 'at half past ten', ban đêm là 'at night'."
+    }
+  ]
+}

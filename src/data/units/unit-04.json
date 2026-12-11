@@ -1,0 +1,679 @@
+{
+  "id": 4,
+  "level": "A1",
+  "title": "Jobs and countries",
+  "titleVi": "Nghề nghiệp & quốc gia",
+  "objectives": [
+    "Gọi tên các nghề nghiệp và nơi làm việc phổ biến",
+    "Nói tên các quốc gia và quốc tịch cơ bản (Vietnam, Japan, Korea, the UK, the US...)",
+    "Đặt câu hỏi Wh- với động từ to be (What, Where, Who, How old, How)",
+    "Sử dụng đúng câu trả lời ngắn (Yes, I am / No, he isn't) trong giao tiếp"
+  ],
+  "vocabulary": [
+    {
+      "word": "teacher",
+      "ipa": "/ˈtiːtʃə(r)/",
+      "pos": "noun",
+      "meaning": "giáo viên",
+      "example": "My mother is an English teacher.",
+      "exampleVi": "Mẹ tôi là giáo viên tiếng Anh."
+    },
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "pos": "noun",
+      "meaning": "bác sĩ",
+      "example": "His brother is a doctor at a big hospital.",
+      "exampleVi": "Anh trai của anh ấy là bác sĩ ở một bệnh viện lớn."
+    },
+    {
+      "word": "nurse",
+      "ipa": "/nɜːs/",
+      "pos": "noun",
+      "meaning": "y tá",
+      "example": "Is your sister a nurse?",
+      "exampleVi": "Chị gái của bạn có phải là y tá không?"
+    },
+    {
+      "word": "engineer",
+      "ipa": "/ˌendʒɪˈnɪə(r)/",
+      "pos": "noun",
+      "meaning": "kỹ sư",
+      "example": "Ken is an engineer from Japan.",
+      "exampleVi": "Ken là một kỹ sư đến từ Nhật Bản."
+    },
+    {
+      "word": "driver",
+      "ipa": "/ˈdraɪvə(r)/",
+      "pos": "noun",
+      "meaning": "tài xế, người lái xe",
+      "example": "Mr Hung is a bus driver.",
+      "exampleVi": "Ông Hùng là một tài xế xe buýt."
+    },
+    {
+      "word": "waiter",
+      "ipa": "/ˈweɪtə(r)/",
+      "pos": "noun",
+      "meaning": "nhân viên phục vụ (nam)",
+      "example": "Tom is a waiter at a Korean restaurant.",
+      "exampleVi": "Tom là nhân viên phục vụ ở một nhà hàng Hàn Quốc."
+    },
+    {
+      "word": "chef",
+      "ipa": "/ʃef/",
+      "pos": "noun",
+      "meaning": "đầu bếp",
+      "example": "Her uncle is a famous chef.",
+      "exampleVi": "Chú của cô ấy là một đầu bếp nổi tiếng."
+    },
+    {
+      "word": "police officer",
+      "ipa": "/pəˈliːs ˈɒfɪsə(r)/",
+      "pos": "noun",
+      "meaning": "cảnh sát",
+      "example": "My father is a police officer.",
+      "exampleVi": "Bố tôi là một cảnh sát."
+    },
+    {
+      "word": "artist",
+      "ipa": "/ˈɑːtɪst/",
+      "pos": "noun",
+      "meaning": "nghệ sĩ, họa sĩ",
+      "example": "She is an artist from the UK.",
+      "exampleVi": "Cô ấy là một họa sĩ đến từ Vương quốc Anh."
+    },
+    {
+      "word": "student",
+      "ipa": "/ˈstjuːdənt/",
+      "pos": "noun",
+      "meaning": "học sinh, sinh viên",
+      "example": "I am a university student.",
+      "exampleVi": "Tôi là một sinh viên đại học."
+    },
+    {
+      "word": "office",
+      "ipa": "/ˈɒfɪs/",
+      "pos": "noun",
+      "meaning": "văn phòng",
+      "example": "My desk is in a big office.",
+      "exampleVi": "Bàn làm việc của tôi ở trong một văn phòng lớn."
+    },
+    {
+      "word": "hospital",
+      "ipa": "/ˈhɒspɪtl/",
+      "pos": "noun",
+      "meaning": "bệnh viện",
+      "example": "This new hospital is very clean.",
+      "exampleVi": "Bệnh viện mới này rất sạch sẽ."
+    },
+    {
+      "word": "school",
+      "ipa": "/skuːl/",
+      "pos": "noun",
+      "meaning": "trường học",
+      "example": "Where is your school?",
+      "exampleVi": "Trường học của bạn ở đâu?"
+    },
+    {
+      "word": "restaurant",
+      "ipa": "/ˈrestrɒnt/",
+      "pos": "noun",
+      "meaning": "nhà hàng",
+      "example": "That Japanese restaurant is very good.",
+      "exampleVi": "Nhà hàng Nhật Bản kia rất ngon."
+    },
+    {
+      "word": "Vietnam",
+      "ipa": "/ˌvjetˈnæm/",
+      "pos": "noun",
+      "meaning": "nước Việt Nam",
+      "example": "We are from Vietnam.",
+      "exampleVi": "Chúng tôi đến từ Việt Nam."
+    },
+    {
+      "word": "Vietnamese",
+      "ipa": "/ˌvjetnəˈmiːz/",
+      "pos": "adjective",
+      "meaning": "(thuộc) Việt Nam, người Việt Nam",
+      "example": "Lan is Vietnamese.",
+      "exampleVi": "Lan là người Việt Nam."
+    },
+    {
+      "word": "Japan",
+      "ipa": "/dʒəˈpæn/",
+      "pos": "noun",
+      "meaning": "nước Nhật Bản",
+      "example": "Is Yuki from Japan?",
+      "exampleVi": "Yuki có đến từ Nhật Bản không?"
+    },
+    {
+      "word": "Japanese",
+      "ipa": "/ˌdʒæpəˈniːz/",
+      "pos": "adjective",
+      "meaning": "(thuộc) Nhật Bản, người Nhật Bản",
+      "example": "He is a Japanese chef.",
+      "exampleVi": "Anh ấy là một đầu bếp người Nhật Bản."
+    },
+    {
+      "word": "Korea",
+      "ipa": "/kəˈriːə/",
+      "pos": "noun",
+      "meaning": "nước Hàn Quốc",
+      "example": "Minho is from Korea.",
+      "exampleVi": "Minho đến từ Hàn Quốc."
+    },
+    {
+      "word": "Korean",
+      "ipa": "/kəˈriːən/",
+      "pos": "adjective",
+      "meaning": "(thuộc) Hàn Quốc, người Hàn Quốc",
+      "example": "My friend is Korean.",
+      "exampleVi": "Bạn của tôi là người Hàn Quốc."
+    },
+    {
+      "word": "the UK",
+      "ipa": "/ðə ˌjuː ˈkeɪ/",
+      "pos": "noun",
+      "meaning": "Vương quốc Anh",
+      "example": "Our teacher is from the UK.",
+      "exampleVi": "Giáo viên của chúng tôi đến từ Vương quốc Anh."
+    },
+    {
+      "word": "British",
+      "ipa": "/ˈbrɪtɪʃ/",
+      "pos": "adjective",
+      "meaning": "(thuộc) Anh, người Anh",
+      "example": "David is British.",
+      "exampleVi": "David là người Anh."
+    },
+    {
+      "word": "the US",
+      "ipa": "/ðə ˌjuː ˈes/",
+      "pos": "noun",
+      "meaning": "nước Mỹ (Hoa Kỳ)",
+      "example": "Are they from the US?",
+      "exampleVi": "Họ có đến từ nước Mỹ không?"
+    },
+    {
+      "word": "American",
+      "ipa": "/əˈmerɪkən/",
+      "pos": "adjective",
+      "meaning": "(thuộc) Mỹ, người Mỹ",
+      "example": "Sarah is an American nurse.",
+      "exampleVi": "Sarah là một y tá người Mỹ."
+    },
+    {
+      "word": "country",
+      "ipa": "/ˈkʌntri/",
+      "pos": "noun",
+      "meaning": "đất nước, quốc gia",
+      "example": "Vietnam is a beautiful country.",
+      "exampleVi": "Việt Nam là một đất nước xinh đẹp."
+    }
+  ],
+  "grammar": {
+    "title": "Câu hỏi Wh- với động từ 'to be' & Câu trả lời ngắn",
+    "intro": "Khi muốn hỏi thông tin cụ thể như tên, nghề nghiệp, quê quán hay tuổi tác, ta dùng câu hỏi Wh- (What, Where, Who, How old, How) kết hợp với động từ to be. Ngoài ra, với câu hỏi Yes/No, người bản xứ thường dùng câu trả lời ngắn (short answers) để tự nhiên và lịch sự hơn.",
+    "sections": [
+      {
+        "heading": "1. Các từ để hỏi Wh- thông dụng",
+        "explanation": "Mỗi từ để hỏi dùng để hỏi một loại thông tin khác nhau. Với 'Where ... from?', ta hỏi ai đó đến từ đất nước hoặc thành phố nào.",
+        "table": [
+          ["Từ để hỏi", "Ý nghĩa", "Ví dụ"],
+          ["What", "Cái gì / Nghề gì", "What is your job?"],
+          ["Where", "Ở đâu", "Where are you from?"],
+          ["Who", "Ai", "Who is that man?"],
+          ["How old", "Bao nhiêu tuổi", "How old is your sister?"],
+          ["How", "Như thế nào", "How are you today?"]
+        ],
+        "examples": [
+          { "en": "What is his job? – He is a doctor.", "vi": "Nghề của anh ấy là gì? – Anh ấy là bác sĩ." },
+          { "en": "Where are they from? – They are from Korea.", "vi": "Họ đến từ đâu? – Họ đến từ Hàn Quốc." },
+          { "en": "Who is she? – She is my English teacher.", "vi": "Cô ấy là ai? – Cô ấy là giáo viên tiếng Anh của tôi." },
+          { "en": "How old is Tom? – He is 25.", "vi": "Tom bao nhiêu tuổi? – Anh ấy 25 tuổi." }
+        ]
+      },
+      {
+        "heading": "2. Trật tự câu hỏi Wh- với động từ 'to be'",
+        "explanation": "Trong câu hỏi Wh- với 'to be', từ để hỏi luôn đứng đầu câu, theo sau là động từ to be (am/is/are), rồi mới đến chủ ngữ. Có thể viết tắt What's, Where's, Who's, How's khi nói.",
+        "table": [
+          ["Từ để hỏi", "to be", "Chủ ngữ", "(Phần còn lại)"],
+          ["What", "is", "your name", "?"],
+          ["Where", "are", "you", "from?"],
+          ["Who", "is", "that woman", "?"],
+          ["How old", "are", "your brothers", "?"]
+        ],
+        "examples": [
+          { "en": "Where's your office?", "vi": "Văn phòng của bạn ở đâu?" },
+          { "en": "What's her nationality?", "vi": "Quốc tịch của cô ấy là gì?" },
+          { "en": "Who are those students?", "vi": "Những sinh viên kia là ai?" }
+        ]
+      },
+      {
+        "heading": "3. Câu trả lời ngắn (Short answers) cho câu hỏi Yes/No",
+        "explanation": "Khi trả lời câu hỏi Yes/No với 'to be', ta dùng 'Yes, + đại từ + am/is/are' hoặc 'No, + đại từ + am not / isn't / aren't'. Lưu ý: KHÔNG viết tắt ở câu trả lời ngắn khẳng định (Yes).",
+        "table": [
+          ["Câu hỏi", "Trả lời khẳng định (KHÔNG viết tắt)", "Trả lời phủ định"],
+          ["Are you a student?", "Yes, I am.", "No, I'm not."],
+          ["Is he from Japan?", "Yes, he is.", "No, he isn't."],
+          ["Is she a nurse?", "Yes, she is.", "No, she isn't."],
+          ["Are they British?", "Yes, they are.", "No, they aren't."]
+        ],
+        "examples": [
+          { "en": "Are you Vietnamese? – Yes, I am.", "vi": "Bạn có phải người Việt Nam không? – Đúng vậy." },
+          { "en": "Is Ken a doctor? – No, he isn't. He's an engineer.", "vi": "Ken có phải bác sĩ không? – Không, anh ấy là kỹ sư." },
+          { "en": "Are they from the US? – No, they aren't. They're from the UK.", "vi": "Họ có đến từ Mỹ không? – Không, họ đến từ Vương quốc Anh." }
+        ]
+      }
+    ],
+    "tips": [
+      "Người Việt hay đặt sai trật tự câu hỏi Wh- theo tiếng Việt: ❌ Where you are from? → ✅ Where are you from?",
+      "Luôn dùng mạo từ a/an trước tên nghề nghiệp số ít: ❌ She is doctor → ✅ She is a doctor. / ✅ He is an engineer.",
+      "KHÔNG viết tắt câu trả lời ngắn khẳng định: ❌ Yes, I'm. / ❌ Yes, he's. → ✅ Yes, I am. / ✅ Yes, he is.",
+      "Tên quốc gia và quốc tịch trong tiếng Anh luôn viết hoa chữ cái đầu: Vietnam, Vietnamese, Japan, Japanese."
+    ]
+  },
+  "reading": {
+    "title": "My International Friends",
+    "text": "Hello! My name is Hoa. I am 22 years old, and I am from Vietnam. I am a student at a language school in Hanoi. My classmates are from many different countries, and they are very friendly.\n\nOur teacher is David. Where is he from? He is from the UK, so he is British. He is 35 years old. His wife, Sarah, is not British. She is American, and she is a nurse at a big hospital in Hanoi.\n\nMy best friend in the class is Yuki. She is 24, and she is Japanese. What is her job? She is an artist. Her brother, Ken, is in Vietnam too. He is 28, and he is an engineer in a big office. Another classmate is Minho. He is from Korea. He is a chef at a new Korean restaurant near our school. We are a happy class!",
+    "translation": "Xin chào! Tên tôi là Hoa. Tôi 22 tuổi và tôi đến từ Việt Nam. Tôi là sinh viên tại một trường ngoại ngữ ở Hà Nội. Các bạn cùng lớp của tôi đến từ nhiều quốc gia khác nhau, và họ rất thân thiện.\n\nGiáo viên của chúng tôi là David. Thầy ấy đến từ đâu? Thầy ấy đến từ Vương quốc Anh, nên thầy là người Anh. Thầy 35 tuổi. Vợ của thầy, Sarah, không phải người Anh. Cô ấy là người Mỹ, và cô ấy là y tá tại một bệnh viện lớn ở Hà Nội.\n\nBạn thân nhất của tôi trong lớp là Yuki. Cô ấy 24 tuổi và là người Nhật Bản. Nghề nghiệp của cô ấy là gì? Cô ấy là họa sĩ. Anh trai của cô ấy, Ken, cũng ở Việt Nam. Anh ấy 28 tuổi và là kỹ sư ở một văn phòng lớn. Một bạn cùng lớp khác là Minho. Anh ấy đến từ Hàn Quốc. Anh ấy là đầu bếp tại một nhà hàng Hàn Quốc mới gần trường chúng tôi. Chúng tôi là một lớp học vui vẻ!"
+  },
+  "listening": {
+    "title": "At the Welcome Party",
+    "context": "Linh trò chuyện với Ben tại buổi tiệc chào mừng sinh viên mới.",
+    "lines": [
+      { "speaker": "Linh", "gender": "female", "text": "Hi! I'm Linh. What's your name?" },
+      { "speaker": "Ben", "gender": "male", "text": "Hello, Linh! I'm Ben. Nice to meet you." },
+      { "speaker": "Linh", "gender": "female", "text": "Where are you from, Ben? Are you British?" },
+      { "speaker": "Ben", "gender": "male", "text": "No, I'm not. I'm from the US. I'm American." },
+      { "speaker": "Linh", "gender": "female", "text": "Oh, great! Are you a student here?" },
+      { "speaker": "Ben", "gender": "male", "text": "No, I'm not. I'm an English teacher at a school near here." },
+      { "speaker": "Linh", "gender": "female", "text": "Really? And who is that woman with the red bag?" },
+      { "speaker": "Ben", "gender": "male", "text": "Oh, that's Hana. She is my friend." },
+      { "speaker": "Linh", "gender": "female", "text": "Where is she from? Is she Korean?" },
+      { "speaker": "Ben", "gender": "male", "text": "No, she isn't. She's from Japan. She's Japanese." },
+      { "speaker": "Linh", "gender": "female", "text": "What's her job?" },
+      { "speaker": "Ben", "gender": "male", "text": "She's a doctor at a hospital. And how old is she? She's 29." },
+      { "speaker": "Linh", "gender": "female", "text": "Wow, a doctor! What about you, Ben? How are you today?" },
+      { "speaker": "Ben", "gender": "male", "text": "I'm great, thank you! This party is fun." }
+    ]
+  },
+  "writing": {
+    "prompt": "Write a short paragraph introducing yourself and two other people (friends or family members). Mention their country, nationality, age, and job.",
+    "promptVi": "Viết một đoạn văn ngắn giới thiệu bản thân và hai người khác (bạn bè hoặc người thân). Nêu rõ quốc gia, quốc tịch, tuổi và nghề nghiệp của họ.",
+    "minWords": 40,
+    "checklist": [
+      "Giới thiệu tên, tuổi, quốc tịch và nghề nghiệp của bản thân",
+      "Giới thiệu thêm 2 người khác cùng nghề nghiệp và nơi làm việc hoặc quốc gia của họ",
+      "Dùng đúng mạo từ a/an trước tên nghề nghiệp (a doctor, an engineer...)",
+      "Viết hoa đúng tên quốc gia và quốc tịch"
+    ],
+    "usefulPhrases": [
+      "I am from Vietnam. I am Vietnamese.",
+      "I am a student / an engineer.",
+      "My friend is from ...",
+      "He / She is a ... at a hospital / school / restaurant.",
+      "He / She is ... years old.",
+      "We are ..."
+    ],
+    "sampleAnswer": "Hello! My name is Minh, and I am 20 years old. I am from Vietnam, so I am Vietnamese. I am a student. My father is 48 years old, and he is a driver. My friend Emma is from the UK. She is British, and she is a teacher at my school."
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A person from Japan is ___.",
+      "options": ["Japanese", "Korean", "British", "Vietnamese"],
+      "answer": 0,
+      "explanation": "Người đến từ Japan (Nhật Bản) có quốc tịch là 'Japanese'."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A doctor and a nurse are at a ___.",
+      "options": ["restaurant", "hospital", "school", "office"],
+      "answer": 1,
+      "explanation": "Bác sĩ (doctor) và y tá (nurse) làm việc ở bệnh viện ('hospital')."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A person from the UK is ___.",
+      "options": ["American", "Korean", "British", "Japanese"],
+      "answer": 2,
+      "explanation": "Người đến từ the UK (Vương quốc Anh) có quốc tịch là 'British'."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "A chef and a waiter are at a ___.",
+      "options": ["hospital", "school", "office", "restaurant"],
+      "answer": 3,
+      "explanation": "Đầu bếp (chef) và nhân viên phục vụ (waiter) làm việc tại nhà hàng ('restaurant')."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "What does 'engineer' mean in Vietnamese?",
+      "options": ["kỹ sư", "cảnh sát", "tài xế", "họa sĩ"],
+      "answer": 0,
+      "explanation": "'engineer' có nghĩa là kỹ sư."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Sarah is from the US. She is ___.",
+      "options": ["British", "American", "Korean", "Vietnamese"],
+      "answer": 1,
+      "explanation": "Người đến từ the US (nước Mỹ) có quốc tịch là 'American'."
+    },
+    {
+      "type": "mcq",
+      "skill": "vocab",
+      "question": "Which word is a job?",
+      "options": ["country", "hospital", "police officer", "office"],
+      "answer": 2,
+      "explanation": "'police officer' (cảnh sát) là nghề nghiệp; các từ còn lại là địa điểm/quốc gia."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My brother is a ___ (đầu bếp) at a big restaurant.",
+      "answer": "chef",
+      "accept": ["chef"],
+      "hint": "Từ có 4 chữ cái, bắt đầu bằng c",
+      "explanation": "'chef' có nghĩa là đầu bếp."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "Minho is from ___ (Hàn Quốc).",
+      "answer": "Korea",
+      "accept": ["Korea", "South Korea"],
+      "hint": "Viết hoa chữ cái đầu",
+      "explanation": "'Korea' là nước Hàn Quốc."
+    },
+    {
+      "type": "fill",
+      "skill": "vocab",
+      "question": "My mother is a ___ (giáo viên) at a school.",
+      "answer": "teacher",
+      "accept": ["teacher"],
+      "hint": "Bắt đầu bằng chữ t",
+      "explanation": "'teacher' có nghĩa là giáo viên."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ are you from? – I'm from Vietnam.",
+      "options": ["Who", "Where", "What", "How old"],
+      "answer": 1,
+      "explanation": "Dùng 'Where ... from?' để hỏi ai đó đến từ đâu."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ is that man? – He is my teacher.",
+      "options": ["Where", "How", "Who", "What"],
+      "answer": 2,
+      "explanation": "Dùng 'Who' để hỏi về người (Ai)."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "___ is your sister? – She is 24 years old.",
+      "options": ["What", "Where", "Who", "How old"],
+      "answer": 3,
+      "explanation": "Dùng 'How old' để hỏi tuổi."
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Choose the correct question:",
+      "options": ["What is your job?", "What your job is?", "Is what your job?", "Your job is what?"],
+      "answer": 0,
+      "explanation": "Trật tự câu hỏi Wh- với 'to be': Wh- + is/are + chủ ngữ? → What is your job?"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Are you from Japan? – Yes, ___.",
+      "options": ["I'm", "I am", "you are", "I is"],
+      "answer": 1,
+      "explanation": "Câu trả lời ngắn khẳng định không viết tắt: 'Yes, I am.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "Is Ken a doctor? – No, ___.",
+      "options": ["he is", "he aren't", "he isn't", "it isn't"],
+      "answer": 2,
+      "explanation": "Ken là nam số ít (he), câu trả lời ngắn phủ định là 'No, he isn't.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "grammar",
+      "question": "My uncle is ___ engineer.",
+      "options": ["a", "are", "is", "an"],
+      "answer": 3,
+      "explanation": "'engineer' bắt đầu bằng nguyên âm /e/, nên dùng mạo từ 'an'."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ is your name? – My name is Hoa.",
+      "answer": "What",
+      "accept": ["What"],
+      "hint": "Từ để hỏi tên",
+      "explanation": "Dùng 'What' để hỏi tên: What is your name?"
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Where ___ (be) they from?",
+      "answer": "are",
+      "accept": ["are"],
+      "hint": "Chủ ngữ 'they' đi với to be số nhiều",
+      "explanation": "Chủ ngữ 'they' đi với 'are': Where are they from?"
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Are they British? – No, they ___.",
+      "answer": "aren't",
+      "accept": ["aren't", "are not"],
+      "hint": "Dạng phủ định của are",
+      "explanation": "Câu trả lời ngắn phủ định với 'they': No, they aren't."
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "___ are you today? – I'm fine, thank you.",
+      "answer": "How",
+      "accept": ["How"],
+      "hint": "Hỏi thăm sức khỏe/tình trạng",
+      "explanation": "Dùng 'How' để hỏi thăm: How are you today?"
+    },
+    {
+      "type": "fill",
+      "skill": "grammar",
+      "question": "Is Sarah American? – Yes, she ___.",
+      "answer": "is",
+      "accept": ["is"],
+      "hint": "Không viết tắt ở câu trả lời Yes",
+      "explanation": "Câu trả lời ngắn khẳng định với 'she': Yes, she is."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where is David from?",
+      "options": ["the UK", "the US", "Japan", "Korea"],
+      "answer": 0,
+      "explanation": "Trong bài đọc: 'Our teacher is David. Where is he from? He is from the UK'."
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is Sarah's job?",
+      "options": ["a teacher", "a nurse", "a doctor", "an artist"],
+      "answer": 1,
+      "explanation": "Trong bài đọc: 'She is American, and she is a nurse at a big hospital in Hanoi.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "What is Yuki's job?",
+      "options": ["an engineer", "a chef", "an artist", "a student"],
+      "answer": 2,
+      "explanation": "Trong bài đọc: 'What is her job? She is an artist.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "reading",
+      "question": "Where is Minho from?",
+      "options": ["Vietnam", "Japan", "the US", "Korea"],
+      "answer": 3,
+      "explanation": "Trong bài đọc: 'Another classmate is Minho. He is from Korea.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Hoa is 22 years old and she is Vietnamese.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nói: 'My name is Hoa. I am 22 years old, and I am from Vietnam.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Sarah is British.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: 'His wife, Sarah, is not British. She is American'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Ken is Yuki's brother and he is an engineer.",
+      "answer": true,
+      "explanation": "Đúng. Bài đọc nói: 'Her brother, Ken, is in Vietnam too. He is 28, and he is an engineer'."
+    },
+    {
+      "type": "truefalse",
+      "skill": "reading",
+      "statement": "Minho is a waiter at a Japanese restaurant.",
+      "answer": false,
+      "explanation": "Sai. Bài đọc nói: 'He is a chef at a new Korean restaurant near our school.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "Where is Ben from?",
+      "options": ["the UK", "the US", "Vietnam", "Japan"],
+      "answer": 1,
+      "explanation": "Ben nói: 'I'm from the US. I'm American.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "What is Ben's job?",
+      "options": ["a student", "a doctor", "an English teacher", "a chef"],
+      "answer": 2,
+      "explanation": "Ben nói: 'I'm an English teacher at a school near here.'"
+    },
+    {
+      "type": "mcq",
+      "skill": "listening",
+      "question": "How old is Hana?",
+      "options": ["22", "24", "28", "29"],
+      "answer": 3,
+      "explanation": "Ben nói: 'And how old is she? She's 29.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Hana is from Korea.",
+      "answer": false,
+      "explanation": "Sai. Ben nói: 'No, she isn't. She's from Japan. She's Japanese.'"
+    },
+    {
+      "type": "truefalse",
+      "skill": "listening",
+      "statement": "Hana is a doctor at a hospital.",
+      "answer": true,
+      "explanation": "Đúng. Ben nói: 'She's a doctor at a hospital.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Where are you from?",
+      "explanation": "Câu hỏi quê quán cơ bản: 'Where are you from?' (Bạn đến từ đâu?)"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "She is a doctor at a hospital.",
+      "explanation": "Câu giới thiệu nghề nghiệp và nơi làm việc: 'She is a doctor at a hospital.'"
+    },
+    {
+      "type": "dictation",
+      "skill": "listening",
+      "text": "Who is that woman?",
+      "explanation": "Câu hỏi với Who: 'Who is that woman?' (Người phụ nữ kia là ai?)"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Bạn đến từ đâu?",
+      "words": ["from?", "Where", "you", "are"],
+      "answer": "Where are you from?",
+      "explanation": "Trật tự câu hỏi Wh-: Where + are + you + from?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Nghề nghiệp của cô ấy là gì?",
+      "words": ["job?", "is", "her", "What"],
+      "answer": "What is her job?",
+      "explanation": "Trật tự câu hỏi Wh-: What + is + her job?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh trai của bạn bao nhiêu tuổi?",
+      "words": ["your", "old", "How", "brother?", "is"],
+      "answer": "How old is your brother?",
+      "explanation": "Trật tự câu hỏi tuổi: How old + is + your brother?"
+    },
+    {
+      "type": "order",
+      "skill": "writing",
+      "vi": "Anh ấy là một kỹ sư người Nhật Bản.",
+      "words": ["engineer.", "a", "He", "Japanese", "is"],
+      "answer": "He is a Japanese engineer.",
+      "explanation": "Chủ ngữ (He) + is + a + quốc tịch (Japanese) + nghề nghiệp (engineer)."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Cô ấy đến từ Nhật Bản.",
+      "answer": "She is from Japan.",
+      "accept": ["She is from Japan.", "She's from Japan."],
+      "explanation": "Cấu trúc 'be from + quốc gia': She is from Japan."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Tôi là một giáo viên.",
+      "answer": "I am a teacher.",
+      "accept": ["I am a teacher.", "I'm a teacher."],
+      "explanation": "Nhớ dùng mạo từ 'a' trước nghề nghiệp số ít: I am a teacher."
+    },
+    {
+      "type": "translate",
+      "skill": "writing",
+      "vi": "Người đàn ông kia là ai?",
+      "answer": "Who is that man?",
+      "accept": ["Who is that man?", "Who's that man?"],
+      "explanation": "Câu hỏi với Who: Who is that man?"
+    }
+  ]
+}
